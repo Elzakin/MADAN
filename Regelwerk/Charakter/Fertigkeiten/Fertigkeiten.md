@@ -1,6 +1,6 @@
 ---
 type: regelwerk
-status: entwurf
+status: in arbeit
 chapter: 3
 subchapter: 0
 ---
@@ -65,7 +65,7 @@ useWikilinks: true
 - [[Regelwerk/Charakter/Fertigkeiten/Athletics.md|Athletics]] <span class="fv-link-list-item"></span>
 - [[Regelwerk/Charakter/Fertigkeiten/Computing.md|Computing]] <span class="fv-link-list-item"></span>
 - [[Regelwerk/Charakter/Fertigkeiten/Control.md|Control]] <span class="fv-link-list-item"></span>
-- [[Regelwerk/Charakter/Fertigkeiten/Culture.md|Culture]] <span class="fv-link-list-item"></span>
+- [[Regelwerk/Charakter/Fertigkeiten/Society.md|Society]] <span class="fv-link-list-item"></span>
 - [[Regelwerk/Charakter/Fertigkeiten/Defend.md|Defend]] <span class="fv-link-list-item"></span>
 - [[Regelwerk/Charakter/Fertigkeiten/Electronics.md|Electronics]] <span class="fv-link-list-item"></span>
 - [[Regelwerk/Charakter/Fertigkeiten/Engineering.md|Engineering]] <span class="fv-link-list-item"></span>

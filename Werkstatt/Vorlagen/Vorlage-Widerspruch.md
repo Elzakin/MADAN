@@ -1,6 +1,6 @@
 ---
 type: contradiction
-status: entwurf
+status: to do
 sources: []
 chapter: 9
 subchapter: 0

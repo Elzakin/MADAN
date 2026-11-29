@@ -1,8 +1,7 @@
 ---
 type: skill
 category: Fertigkeit
-status: abgestimmter entwurf
-domains-status: abgestimmter entwurf
+status: in arbeit
 abgestimmt: 2026-11-24
 chapter: 3
 subchapter: 10
@@ -14,22 +13,10 @@ Search ist die Grundfertigkeit für das aktive Absuchen von Personen, Orten und 
 
 ## Abgestimmte Domains
 
-- **Investigation** – Hinweise miteinander verbinden, Widersprüche erkennen und Vorgänge oder Tatabläufe rekonstruieren. Der genaue Skill Tree ist noch offen.
-- **Sensor Operations** – mit geeigneter Sensorausrüstung gezielt nach verborgenen Signaturen oder Informationen suchen. Die Ausrüstung selbst bleibt erforderlich; der genaue Skill Tree ist noch offen.
+### Investigation
 
-## Ältere Vorschlagsliste
+Hinweise miteinander verbinden, Widersprüche erkennen und Vorgänge oder Tatabläufe rekonstruieren. Der genaue Skill Tree ist noch offen.
 
-Die folgenden Begriffe und die Kurzbeschreibung stammen aus dem früheren Investigate-Entwurf. Sie bleiben als Herkunftsnachweis erhalten und sind nicht automatisch zusätzlich als Domains bestätigt.
+### Sensor Operations
 
-> “You treat every conversation like cross-examination and somehow still wonder why people avoid you.”
-
-- Investigation
-- Crime Scene Analysis
-- Pattern Recognition
-- Interrogation
-- Observation
-- Forensics
-
-## Regelbezug
-
-Siehe [[Regelwerk/Charakter/Fertigkeiten/Fertigkeiten]] und den offenen Klärungsfall [[Werkstatt/Widersprüche/Widersprüche#W-014]].
+Mit geeigneter Sensorausrüstung gezielt nach verborgenen Signaturen oder Informationen suchen. Die Ausrüstung selbst bleibt erforderlich; der genaue Skill Tree ist noch offen.

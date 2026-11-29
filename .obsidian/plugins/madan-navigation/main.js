@@ -54,16 +54,72 @@ function patchView(view, readMetadata, isActive = () => true) {
 
 module.exports = { numeric, metadataFor, sortItems, patchView };
 },
+"./status-colors.js": function (require, module, exports) {
+"use strict";
+const { metadataFor } = require("./ordering.js");
+
+const statusNames = {
+  "to do": "to-do",
+  "in arbeit": "in-arbeit",
+  "abzustimmen": "abzustimmen",
+  "abgeschlossen": "abgeschlossen"
+};
+
+function statusFor(file, app) {
+  const value = metadataFor(file, app).status;
+  return typeof value === "string" ? statusNames[value.trim().toLowerCase()] : undefined;
+}
+
+function paintTitles(root, app) {
+  if (!root?.querySelectorAll) return;
+  const titles = root.querySelectorAll(".nav-file-title[data-path], .nav-folder-title[data-path]");
+  for (const title of titles) {
+    const path = title.getAttribute("data-path");
+    const file = path ? app.vault.getAbstractFileByPath(path) : null;
+    const status = statusFor(file, app);
+    if (status) title.setAttribute("data-madan-status", status);
+    else title.removeAttribute("data-madan-status");
+  }
+}
+
+function observeStatusColors(view, app) {
+  const root = view.containerEl;
+  if (!root?.querySelectorAll || typeof MutationObserver === "undefined") return null;
+  let queued = false;
+  const refresh = () => paintTitles(root, app);
+  const observer = new MutationObserver(mutations => {
+    if (!mutations.some(mutation => mutation.type === "childList") || queued) return;
+    queued = true;
+    queueMicrotask(() => {
+      queued = false;
+      refresh();
+    });
+  });
+  observer.observe(root, { childList: true, subtree: true });
+  refresh();
+  return {
+    refresh,
+    stop() {
+      observer.disconnect();
+      for (const title of root.querySelectorAll("[data-madan-status]")) title.removeAttribute("data-madan-status");
+    }
+  };
+}
+
+module.exports = { statusFor, paintTitles, observeStatusColors };
+},
 "./plugin.js": function (require, module, exports) {
 // Source entry. Build main.js with: node .obsidian/build-plugins.cjs
 "use strict";
 const { Plugin, Notice } = require("obsidian");
 const { metadataFor, patchView } = require("./ordering.js");
+const { observeStatusColors } = require("./status-colors.js");
 
 module.exports = class MadanNavigation extends Plugin {
   onload() {
     this.active = true;
     this.patches = new Map();
+    this.colorObservers = new Map();
     this.register(() => {
       this.active = false;
       this.removePatches();
@@ -91,7 +147,17 @@ module.exports = class MadanNavigation extends Plugin {
         this.patches.delete(view);
       }
     }
+    for (const [view, colors] of this.colorObservers) {
+      if (!views.has(view)) {
+        colors.stop();
+        this.colorObservers.delete(view);
+      }
+    }
     for (const view of views) {
+      if (!this.colorObservers.has(view)) {
+        const colors = observeStatusColors(view, this.app);
+        if (colors) this.colorObservers.set(view, colors);
+      } else if (resort) this.colorObservers.get(view).refresh();
       if (this.patches.has(view)) {
         if (resort) view.requestSort?.();
         continue;
@@ -107,6 +173,8 @@ module.exports = class MadanNavigation extends Plugin {
   }
 
   removePatches() {
+    for (const colors of this.colorObservers.values()) colors.stop();
+    this.colorObservers.clear();
     for (const [view, restore] of this.patches) {
       restore();
       view.requestSort?.();

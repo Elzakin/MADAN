@@ -1,0 +1,23 @@
+/* Sachliche, leicht technische Überschriften für den Madan-Vault. */
+body {
+  --h1-font: "Bahnschrift", "Segoe UI", sans-serif;
+  --h2-font: "Bahnschrift", "Segoe UI", sans-serif;
+  --h3-font: "Bahnschrift", "Segoe UI", sans-serif;
+  --h4-font: "Bahnschrift", "Segoe UI", sans-serif;
+  --h5-font: "Bahnschrift", "Segoe UI", sans-serif;
+  --h6-font: "Bahnschrift", "Segoe UI", sans-serif;
+  --inline-title-font: "Bahnschrift", "Segoe UI", sans-serif;
+}
+
+.markdown-rendered h1,
+.markdown-rendered h2,
+.markdown-rendered h3,
+.markdown-rendered h4,
+.markdown-rendered h5,
+.markdown-rendered h6,
+.markdown-source-view.mod-cm6 .cm-header,
+.inline-title {
+  font-family: "Bahnschrift", "Segoe UI", sans-serif;
+  font-stretch: semi-condensed;
+  letter-spacing: 0.025em;
+}

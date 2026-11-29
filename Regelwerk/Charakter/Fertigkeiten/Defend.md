@@ -1,8 +1,7 @@
 ---
 type: skill
 category: Fertigkeit
-status: abgestimmter entwurf
-domains-status: vorschlag
+status: in arbeit
 abgestimmt: 2026-11-24
 chapter: 3
 subchapter: 6
@@ -10,35 +9,26 @@ subchapter: 6
 
 # Defend
 
-> “Not necessarily winning. Mostly just surviving slightly longer than the other idiot.”
+## Grundanwendungen
 
-## Zwei Richtungen
+Defend umfasst gewöhnliches Blocken, Ausweichen und das Abfangen von Angriffen. Dafür ist keine Domain nötig. Deckung wird unter [[Regelwerk/Kernregeln/Combat/Deckung|Deckung]] geregelt und ist keine eigene Domain. Auch ein ausgerüsteter Energieschild ist zunächst Ausrüstung; besondere Techniken können über einen Skill Tree hinzukommen.
 
-Defend hat zwei grundlegende Richtungen, aus denen später Skill-Tree-Zweige entstehen können:
+## Domains und Skill Trees
 
-- **Schützen:** Sich zwischen eine Gefahr und eine andere Person stellen, Angriffe abfangen oder für sie blocken.
-- **Ausweichen:** Sich selbst einem Angriff durch Bewegung entziehen.
+### Guardian
 
-Ob diese Richtungen Domains oder Zweige eines gemeinsamen Defend-Skill-Trees werden, ist noch offen. Der vorläufige Oberbegriff „Active Defense“ wird dafür nicht benötigt.
+Andere schützen und im Kampf defensiv unterstützen. Das kann Angriffe abfangen, sich zwischen eine Gefahr und eine andere Person stellen oder unterstützende Schutzaktionen umfassen. Welche konkreten Fähigkeiten der Skill Tree eröffnet, ist noch offen.
 
-## Weitere Vorschläge
+### Dodge
 
-- **Energy Shields:** Umgang mit zusätzlich ausgerüsteten Energieschilden; die Abgrenzung zu den Ausrüstungsregeln ist offen.
-- **Armor Usage:** Als weitere Spezialisierung vorgeschlagen, noch nicht entschieden.
+Sich Angriffen durch Bewegung entziehen. Der eigene Skill Tree entwickelt besondere Ausweichmöglichkeiten; gewöhnliches Ausweichen bleibt Grundanwendung von Defend.
 
-Taking Cover gehört zur [[Regelwerk/Kernregeln/Combat/Deckung|Deckungsregel]] und ist keine eigene Domain.
+### Bulwark
 
-## Ältere Vorschlagsliste
+Besondere Techniken mit ausgerüsteten Energieschilden. Die Domain beschreibt nicht bloß den Besitz oder die normale Nutzung eines Schildes. Konkrete Fähigkeiten und die Grenze zu den Ausrüstungsregeln sind noch offen.
 
-Die Begriffe aus dem früheren Entwurf bleiben zur Nachvollziehbarkeit erhalten:
+## Möglicher vierter Skill Tree
 
-- Blocking
-- Dodging
-- Taking Cover
-- Shield Techniques
-- Defensive Stances
-- Damage Resistance
+### Titan
 
-## Regelbezug
-
-Siehe [[Regelwerk/Charakter/Fertigkeiten/Fertigkeiten]] und den offenen Klärungsfall [[Werkstatt/Widersprüche/Widersprüche#W-014]].
+Kampfstil mit einer angetriebenen Energierüstung. Der Tree könnte besondere Nutzung ihrer Bewegungs-, Schutz- und Bordsysteme erschließen; konkrete Fähigkeiten und die Grenze zu Shoot, Control oder Electronics sind noch offen. Das bloße Tragen einer Rüstung bleibt keine Domain-Fähigkeit. Als Namen stehen auch **Ironclad** für einen stärker defensiven Stil und **Juggernaut** für einen wuchtigen Stil zur Wahl.

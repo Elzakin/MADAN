@@ -1,9 +1,9 @@
 {
   "id": "madan-navigation",
-  "name": "Kapitel-Sortierung",
-  "version": "2.0.0",
+  "name": "Madan Navigation",
+  "version": "2.1.0",
   "minAppVersion": "1.7.2",
-  "description": "Sortiert Dateien und Ordner nach den Properties chapter und subchapter. Ordner verwenden ihre Folder Note.",
+  "description": "Sortiert Dateien und Ordner nach Kapiteln und färbt Titel nach dem Arbeitsstand ihrer Notizen.",
   "author": "Projekt Madan",
   "isDesktopOnly": false
 }

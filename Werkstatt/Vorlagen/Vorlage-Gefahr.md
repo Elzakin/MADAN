@@ -1,6 +1,6 @@
 ---
 type: hazard-template
-status: entwurf
+status: to do
 sources: []
 chapter: 6
 subchapter: 0

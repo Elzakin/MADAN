@@ -1,6 +1,6 @@
 ---
 type: character-template
-status: entwurf
+status: to do
 sources: []
 chapter: 3
 subchapter: 0
@@ -24,4 +24,4 @@ subchapter: 0
 
 ## Offene Quellenfragen
 
-> Werte nur aus einem abgestimmten Entwurf oder einer finalisierten Regelfassung uebernehmen; Prototypbeispiele als solche markieren.
+> Werte nur aus gemeinsam bestätigten Regelentscheidungen übernehmen; Prototypbeispiele als solche markieren.

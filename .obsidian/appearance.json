@@ -2,5 +2,8 @@
   "showRibbon": true,
   "showViewHeader": true,
   "cssTheme": "Things",
-  "theme": "obsidian"
+  "theme": "obsidian",
+  "enabledCssSnippets": [
+    "madan-headings"
+  ]
 }

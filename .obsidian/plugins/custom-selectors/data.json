@@ -3,20 +3,10 @@
     {
       "name": "status",
       "options": [
-        "vorschlag",
-        "entwurf",
-        "abgestimmter entwurf",
-        "finalisiert"
-      ],
-      "defaultFirst": false
-    },
-    {
-      "name": "domains-status",
-      "options": [
-        "vorschlag",
-        "entwurf",
-        "abgestimmter entwurf",
-        "finalisiert"
+        "to do",
+        "in arbeit",
+        "abzustimmen",
+        "abgeschlossen"
       ],
       "defaultFirst": false
     }

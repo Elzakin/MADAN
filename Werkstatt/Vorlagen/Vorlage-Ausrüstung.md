@@ -1,6 +1,6 @@
 ---
 type: equipment-template
-status: entwurf
+status: to do
 sources: []
 chapter: 2
 subchapter: 0

@@ -3,7 +3,7 @@ const fs = require("node:fs");
 const path = require("node:path");
 
 const packages = {
-  "madan-navigation": ["ordering.js", "plugin.js"],
+  "madan-navigation": ["ordering.js", "status-colors.js", "plugin.js"],
   "madan-wuerfel": ["engine.js", "widget.js", "plugin.js"]
 };
 

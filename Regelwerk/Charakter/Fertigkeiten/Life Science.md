@@ -1,16 +1,13 @@
 ---
 type: skill
 category: Fertigkeit
-status: abgestimmter entwurf
-domains-status: vorschlag
+status: in arbeit
 abgestimmt: 2026-11-24
 chapter: 3
 subchapter: 11
 ---
 
 # Life Science
-
-> “Studying life in great detail while forgetting to drink water yourself.”
 
 ## Grundanwendungen
 
@@ -20,23 +17,14 @@ Ob Genetics eine eigenständige Medicine-Domain sein soll und wie sie sich von d
 
 ## Mögliche Domains
 
-- **Mutation** – Mutationen erkennen, ihre Folgen einschätzen und möglicherweise gezielt beeinflussen. Ob und wie Eingriffe möglich sind, ist noch offen; die Grenze zur medizinischen Genetics-Domain muss geklärt werden.
-- **Xenologie (Xenology)** – fremde Lebensformen gezielt untersuchen, unbekannte biologische Merkmale deuten und Hypothesen über ihre Funktionsweise bilden.
+### Mutation
 
-Weitere eigenständige Domains sind noch nicht festgelegt. Sie sollen besondere spielerische Möglichkeiten eröffnen, statt die Grundgebiete der Biologie lediglich aufzuzählen.
+Mutationen erkennen, ihre Folgen einschätzen und möglicherweise gezielt beeinflussen. Ob und wie Eingriffe möglich sind, ist noch offen; die Grenze zur medizinischen Genetics-Domain muss geklärt werden.
 
-## Ältere Vorschlagsliste
+### Xenologie (Xenology)
 
-Die folgenden Begriffe wurden früher als Domains aufgeführt und bleiben zur Nachvollziehbarkeit erhalten. Ihre Nennung ist keine aktuelle Festlegung als Spezialisierung.
+Fremde Lebensformen gezielt untersuchen, unbekannte biologische Merkmale deuten und Hypothesen über ihre Funktionsweise bilden.
 
-- Biology
-- Flora
-- Fauna
-- Evolution
-- Genetics
-- Ecology
-- Environmental Science
+### Pflanzenmanipulation
 
-## Regelbezug
-
-Siehe [[Regelwerk/Charakter/Fertigkeiten/Fertigkeiten]] und den offenen Klärungsfall [[Werkstatt/Widersprüche/Widersprüche#W-014]].
+Lebende Pflanzen gezielt beeinflussen und für einen Zweck nutzbar machen: etwa Wachstum und Wuchsform lenken oder besondere Eigenschaften wie Widerstandsfähigkeit, Giftwirkung oder Biolumineszenz fördern. Daraus könnten Fähigkeiten für lebende Deckung, Pflanzenfallen oder die Gewinnung ungewöhnlicher Stoffe entstehen. Pflanzen erkennen und ihre natürlichen Eigenschaften verstehen bleibt eine Grundanwendung von Life Science. Ob die Manipulation Zeit, Werkzeuge oder vorbereitete Organismen erfordert und ob unmittelbare Veränderungen möglich sind, ist noch offen; ebenso die Abgrenzung zu Mutation und Psionics.

@@ -1,0 +1,19 @@
+.nav-file-title[data-madan-status="to-do"] .nav-file-title-content,
+.nav-folder-title[data-madan-status="to-do"] .nav-folder-title-content {
+  color: var(--text-muted);
+}
+
+.nav-file-title[data-madan-status="in-arbeit"] .nav-file-title-content,
+.nav-folder-title[data-madan-status="in-arbeit"] .nav-folder-title-content {
+  color: var(--color-blue);
+}
+
+.nav-file-title[data-madan-status="abzustimmen"] .nav-file-title-content,
+.nav-folder-title[data-madan-status="abzustimmen"] .nav-folder-title-content {
+  color: var(--color-red);
+}
+
+.nav-file-title[data-madan-status="abgeschlossen"] .nav-file-title-content,
+.nav-folder-title[data-madan-status="abgeschlossen"] .nav-folder-title-content {
+  color: var(--color-green);
+}

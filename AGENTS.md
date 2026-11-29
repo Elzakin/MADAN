@@ -45,12 +45,12 @@
 - Glossareinträge verlinken zurück auf die Regelwerksseite, die ihre Anwendung erklärt.
 - Aktualisiere bei Verschiebungen und Umbenennungen sämtliche Wikilinks, Markdown-Links und relevanten Frontmatter-Pfade.
 
-## Notizstatus
+## Arbeitsstand der Notizen
 
-- Verwende für `status` und `domains-status` ausschließlich `vorschlag`, `entwurf`, `abgestimmter entwurf` und `finalisiert`.
-- Ein abgestimmter Entwurf ist eine gemeinsam vereinbarte Arbeitsgrundlage und darf weiterentwickelt werden. Er ist noch keine finalisierte Fassung.
-- Setze `finalisiert` nur nach ausdrücklicher Freigabe. Überführe frühere Werte wie `beschlossen` in `abgestimmter entwurf`.
-- Halte unterschiedliche Arbeitsstände von Fertigkeit und Domains getrennt fest. Quellenbezug, Lücken und offene Fragen gehören in den Inhalt, nicht in zusätzliche Statuswerte.
+- Verwende für `status` ausschließlich `to do`, `in arbeit`, `abzustimmen` und `abgeschlossen`.
+- `to do`: Das Thema ist noch nicht bearbeitet. `in arbeit`: Der Inhalt wird entwickelt. `abzustimmen`: Ein konkreter Entwurf oder eine Entscheidung liegt zur gemeinsamen Klärung vor. `abgeschlossen`: Das Thema ist für den aktuellen Umfang gemeinsam geklärt; spätere Änderungen können es erneut öffnen.
+- Setze `abgeschlossen` erst nach ausdrücklicher gemeinsamer Klärung. Ein beschlossener Teil einer Notiz macht die ganze Notiz nicht automatisch abgeschlossen.
+- Nutze einen Arbeitsstand pro Notiz. Halte den Stand einzelner Domains, Quellenbezug, Lücken und offene Fragen im Inhalt fest.
 
 ## Importablauf
 

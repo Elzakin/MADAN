@@ -2,11 +2,13 @@
 "use strict";
 const { Plugin, Notice } = require("obsidian");
 const { metadataFor, patchView } = require("./ordering.js");
+const { observeStatusColors } = require("./status-colors.js");
 
 module.exports = class MadanNavigation extends Plugin {
   onload() {
     this.active = true;
     this.patches = new Map();
+    this.colorObservers = new Map();
     this.register(() => {
       this.active = false;
       this.removePatches();
@@ -34,7 +36,17 @@ module.exports = class MadanNavigation extends Plugin {
         this.patches.delete(view);
       }
     }
+    for (const [view, colors] of this.colorObservers) {
+      if (!views.has(view)) {
+        colors.stop();
+        this.colorObservers.delete(view);
+      }
+    }
     for (const view of views) {
+      if (!this.colorObservers.has(view)) {
+        const colors = observeStatusColors(view, this.app);
+        if (colors) this.colorObservers.set(view, colors);
+      } else if (resort) this.colorObservers.get(view).refresh();
       if (this.patches.has(view)) {
         if (resort) view.requestSort?.();
         continue;
@@ -50,6 +62,8 @@ module.exports = class MadanNavigation extends Plugin {
   }
 
   removePatches() {
+    for (const colors of this.colorObservers.values()) colors.stop();
+    this.colorObservers.clear();
     for (const [view, restore] of this.patches) {
       restore();
       view.requestSort?.();
