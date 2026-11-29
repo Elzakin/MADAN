@@ -1,6 +1,6 @@
 ---
 type: character-template
-status: to do
+status: in arbeit
 sources: []
 chapter: 3
 subchapter: 0

@@ -1,6 +1,6 @@
 ---
 type: contradiction
-status: to do
+status: in arbeit
 sources: []
 chapter: 9
 subchapter: 0

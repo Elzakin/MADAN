@@ -1,6 +1,6 @@
 ---
 type: regelwerk
-status: in arbeit
+status: to do
 chapter: 1
 subchapter: 7
 ---

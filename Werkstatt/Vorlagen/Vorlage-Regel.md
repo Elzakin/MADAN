@@ -1,6 +1,6 @@
 ---
 type: rule
-status: to do
+status: in arbeit
 sources: []
 chapter: 8
 subchapter: 0

@@ -1,13 +1,13 @@
 ---
 type: werkstatt
 status: in arbeit
-chapter: 2
+chapter: 3
 subchapter: 0
 ---
 
 # Navigation und Sortierung
 
-Die Erweiterung **Kapitel-Sortierung** ordnet Dokumente und Ordner im Obsidian-Dateibaum nach zwei numerischen Properties:
+Die Erweiterung **Madan Navigation** ordnet Dokumente und Ordner im Obsidian-Dateibaum nach zwei numerischen Properties und färbt ihre Titel nach dem Arbeitsstand:
 
 ```yaml
 chapter: 2
@@ -35,13 +35,13 @@ Fehlende oder ungültige Angaben werden nachgeordnet. Bei gleichen Angaben bleib
 
 ## Bedienung
 
-Die Properties können direkt in Obsidian geändert werden. Änderungen werden automatisch übernommen. Bei Bedarf lässt sich der Befehl **Kapitel-Sortierung: Kapitelsortierung aktualisieren** ausführen.
+Die Properties können direkt in Obsidian geändert werden. Änderungen werden automatisch übernommen. Bei Bedarf lässt sich der Befehl **Madan Navigation: Kapitelsortierung aktualisieren** ausführen.
 
 Die bisherige Projektstruktur wurde in chapter/subchapter übertragen. Originalquellen unter `Archiv/Quellen` bleiben unverändert. Die alte Pfadliste in der Erweiterung wird nicht mehr verwendet.
 
 ## Technische Prüfung
 
-Obsidian lädt die gebündelte `main.js`; die Quelldateien sind `plugin.js` und `ordering.js` unter `.obsidian/plugins/madan-navigation/`. Die bestehende Erweiterungs-ID bleibt für bereits aktivierte Installationen erhalten. Beim Deaktivieren wird die ursprüngliche Sortierung wiederhergestellt.
+Obsidian lädt die gebündelte `main.js`; die Quelldateien sind `plugin.js`, `ordering.js` und `status-colors.js` unter `.obsidian/plugins/madan-navigation/`. `styles.css` enthält die Titelfarben. Die bestehende Erweiterungs-ID bleibt für bereits aktivierte Installationen erhalten. Beim Deaktivieren werden Sortierung und Titelfarben zurückgenommen.
 
 Bauen und Prüfen vom Repository-Verzeichnis aus:
 

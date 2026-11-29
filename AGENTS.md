@@ -33,6 +33,7 @@
 - `Welt/`: das Universum des Spiels mit Geschichte, Orten, Kulturen, Fraktionen und Personen.
 - `Glossar/`: ausführliche Einzeleinträge zu nachschlagbaren Begriffen. Fertigkeiten und ihre einzelnen Skill-Notizen liegen gemeinsam unter `Regelwerk/Charakter/Fertigkeiten`.
 - `Werkstatt/`: aktive Entwürfe, Auswertungen, Vorlagen und offene Widersprüche. Inhalte hier gelten nicht automatisch als beschlossene Regeln.
+- `Werkstatt/Würfelmechanik/`: die gesamte noch unfertige Würfelmechanik einschließlich Proben, Pools, Seitenwertungen, Freischaltungen, Mathematik und Rechner. Diese Inhalte bleiben Werkstattentwürfe und werden im Regelwerk nur als solche verlinkt.
 - `Archiv/Quellen/`: unveränderte Originale, Exporte und quellennahe Dokumente.
 - `Archiv/Bilder/`: Bilder und andere visuelle Medien des Vaults.
 
@@ -48,8 +49,8 @@
 ## Arbeitsstand der Notizen
 
 - Verwende für `status` ausschließlich `to do`, `in arbeit`, `abzustimmen` und `abgeschlossen`.
-- `to do`: Das Thema ist noch nicht bearbeitet. `in arbeit`: Der Inhalt wird entwickelt. `abzustimmen`: Ein konkreter Entwurf oder eine Entscheidung liegt zur gemeinsamen Klärung vor. `abgeschlossen`: Das Thema ist für den aktuellen Umfang gemeinsam geklärt; spätere Änderungen können es erneut öffnen.
-- Setze `abgeschlossen` erst nach ausdrücklicher gemeinsamer Klärung. Ein beschlossener Teil einer Notiz macht die ganze Notiz nicht automatisch abgeschlossen.
+- `to do`: Das Thema ist noch nicht als gemeinsame Arbeitsgrundlage übernommen. `in arbeit`: Der Inhalt wird entwickelt. `abzustimmen`: Ein konkreter Entwurf oder eine Entscheidung liegt zur gemeinsamen Klärung vor. `abgeschlossen`: Der bisherige Stand wurde gemeinsam abgestimmt; offene Erweiterungen bleiben im Inhalt sichtbar und können den Arbeitsstand später wieder öffnen.
+- Überführe frühere Werte so: `vorschlag` → `to do`, `entwurf` → `in arbeit`, `abgestimmter entwurf` → `abgeschlossen`. Setze `abgeschlossen` bei neuen Entscheidungen erst nach ausdrücklicher gemeinsamer Klärung.
 - Nutze einen Arbeitsstand pro Notiz. Halte den Stand einzelner Domains, Quellenbezug, Lücken und offene Fragen im Inhalt fest.
 
 ## Importablauf

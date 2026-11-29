@@ -1,6 +1,6 @@
 ---
 type: equipment-template
-status: to do
+status: in arbeit
 sources: []
 chapter: 2
 subchapter: 0

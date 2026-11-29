@@ -31,15 +31,15 @@ Weitere Einzelheiten stehen unter [[Werkstatt/Importstatus-und-Lücken]].
 
 ## Notizstatus
 
-Die Property `status` beschreibt den nächsten Arbeitsschritt einer Notiz. In den Properties kann sie mit Custom Selectors aus einer Liste gewählt werden. Die Farbe des Dateititels in der linken Leiste zeigt denselben Arbeitsstand.
+Die Property `status` beschreibt den Arbeitsstand einer Notiz. In den Properties kann sie mit Custom Selectors aus einer Liste gewählt werden. Die Farbe des Dateititels in der linken Leiste zeigt denselben Arbeitsstand.
 
 | Status | Bedeutung |
 |---|---|
-| `to do` | Grau: Thema noch nicht bearbeitet. |
-| `in arbeit` | Blau: Inhalt wird entwickelt. |
-| `abzustimmen` | Rot: Konkreter Entwurf oder Entscheidung wartet auf gemeinsame Klärung. |
-| `abgeschlossen` | Grün: Für den aktuellen Umfang gemeinsam geklärt; kann später wieder geöffnet werden. |
+| `to do` | Gedämpftes Grau: Thema noch nicht als gemeinsame Arbeitsgrundlage übernommen. |
+| `in arbeit` | Gedämpftes Blau: Inhalt wird entwickelt. |
+| `abzustimmen` | Gedämpftes Rot: Konkreter Entwurf oder Entscheidung wartet auf gemeinsame Klärung. |
+| `abgeschlossen` | Gedämpftes Grün: Der bisherige Stand ist gemeinsam abgestimmt; weitere Fragen können offen bleiben. |
 
-Der Arbeitsstand gilt für die gesamte Notiz. Bereits geklärte und noch offene Domains bleiben im Inhalt voneinander unterscheidbar; ihre Entscheidungen werden nicht aus der Titelfarbe abgeleitet. Die bisherigen Statuswerte wurden vorsichtig nach `in arbeit` übertragen, Vorlagen nach `to do`. Eine konkrete Abstimmung oder ein Abschluss wird einzeln gesetzt.
+Der Arbeitsstand gilt für die gesamte Notiz. Bereits geklärte und noch offene Domains bleiben im Inhalt voneinander unterscheidbar; ihre Entscheidungen werden nicht aus der Titelfarbe abgeleitet. Die früheren Werte wurden so übertragen: `vorschlag` → `to do`, `entwurf` → `in arbeit`, `abgestimmter entwurf` → `abgeschlossen`. Ein späterer neuer Entwurf kann den Arbeitsstand erneut öffnen.
 
 Die Property `type` beschreibt dagegen die Art der Notiz. Sie ist eine frei festgelegte Kategorie fuer Suche, Filter und Uebersichten und aendert allein keine Spielfunktion. Fuer die Uebersicht [[Regelwerk/Charakter/Fertigkeiten/Fertigkeiten|Fertigkeiten]] verwenden wir `regelwerk`, fuer die einzelnen Skills `skill`.

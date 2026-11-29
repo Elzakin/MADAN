@@ -1,7 +1,7 @@
 ---
 type: skill
 category: Fertigkeit
-status: in arbeit
+status: abzustimmen
 abgestimmt: 2026-11-24
 chapter: 3
 subchapter: 17
