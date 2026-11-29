@@ -7,7 +7,7 @@ subchapter: 0
 
 # Würfelmechanik
 
-Die gesamte Würfelmechanik ist noch unfertig und liegt hier mit **Status Entwurf**. Würfelpools, Seitenwertungen, Spezialisierungen, Freischaltungen, Zielwerte und Erschwerungen werden hier erprobt und abgestimmt.
+Die gesamte Würfelmechanik ist noch unfertig und hat den Arbeitsstand **in arbeit**. Würfelpools, Seitenwertungen, Spezialisierungen, Freischaltungen, Zielwerte und Erschwerungen werden hier erprobt und abgestimmt.
 
 ## Arbeitsstände
 

@@ -1,14 +1,14 @@
 .theme-light {
   --madan-status-todo: #707681;
-  --madan-status-working: #567998;
-  --madan-status-review: #a65e69;
+  --madan-status-working: #287f88;
+  --madan-status-review: #b44755;
   --madan-status-done: #4f8066;
 }
 
 .theme-dark {
   --madan-status-todo: #a6abb4;
-  --madan-status-working: #a5bdd4;
-  --madan-status-review: #d9a7ad;
+  --madan-status-working: #63c4c8;
+  --madan-status-review: #ef8490;
   --madan-status-done: #a9cdb7;
 }
 

@@ -53,7 +53,7 @@ module.exports = class MadanNavigation extends Plugin {
       }
       const restore = patchView(view, file => metadataFor(file, this.app), () => this.active);
       if (!restore) {
-        new Notice("Kapitel-Sortierung: Diese Version des Datei-Explorers unterstützt die Sortierung nicht.");
+        new Notice("Madan Navigation: Diese Version des Datei-Explorers unterstützt die Sortierung nicht.");
         continue;
       }
       this.patches.set(view, restore);

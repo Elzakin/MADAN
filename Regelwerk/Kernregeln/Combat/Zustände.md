@@ -37,3 +37,8 @@ Das DOCX nennt im Glossar eine 2W12-Probe, obwohl es an anderer Stelle W6 als au
 
 ## Quelle
 DOCX S. 21-24.
+
+## Einzeln dokumentierte Zustände
+
+- [[Regelwerk/Kernregeln/Combat/Zustände/Hidden]]
+- [[Regelwerk/Kernregeln/Combat/Zustände/Disorientated]]

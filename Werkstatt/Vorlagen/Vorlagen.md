@@ -14,3 +14,5 @@ subchapter: 0
 - [[Vorlage-Quelle]]
 - [[Vorlage-Widerspruch]]
 - [[Vorlage-Entscheidung]]
+- [[Vorlage-Skillbaum]]
+- [[Vorlage-Zustand]]
