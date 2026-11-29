@@ -1,6 +1,6 @@
 ---
 type: index
-status: entwurf
+status: in arbeit
 chapter: 2
 subchapter: 0
 ---

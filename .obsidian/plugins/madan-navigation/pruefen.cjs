@@ -3,6 +3,7 @@ const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
 const { numeric, metadataFor, sortItems, patchView } = require("./ordering.js");
+const { statusFor, paintTitles, observeStatusColors } = require("./status-colors.js");
 const a = { file: { name: "A.md", path: "A.md" } };
 const b = { file: { name: "B.md", path: "B.md" } };
 const c = { file: { name: "C.md", path: "C.md" } };
@@ -38,6 +39,56 @@ assert.equal(view.getSortedFolderItems(folder), input);
 restore();
 assert.equal(Object.hasOwn(view, "getSortedFolderItems"), false);
 assert.equal(patchView({}, read), null);
+const statusFiles = new Map([
+  ["ToDo.md", { path: "ToDo.md", name: "ToDo.md" }],
+  ["Active.md", { path: "Active.md", name: "Active.md" }],
+  ["Review.md", { path: "Review.md", name: "Review.md" }],
+  ["Done.md", { path: "Done.md", name: "Done.md" }]
+]);
+const statuses = new Map([
+  ["ToDo.md", "to do"], ["Active.md", "in arbeit"],
+  ["Review.md", "abzustimmen"], ["Done.md", "abgeschlossen"]
+]);
+const statusApp = {
+  vault: { getAbstractFileByPath: target => statusFiles.get(target) ?? null },
+  metadataCache: { getFileCache: file => ({ frontmatter: { status: statuses.get(file.path) } }) }
+};
+for (const [file, expected] of [
+  [statusFiles.get("ToDo.md"), "to-do"], [statusFiles.get("Active.md"), "in-arbeit"],
+  [statusFiles.get("Review.md"), "abzustimmen"], [statusFiles.get("Done.md"), "abgeschlossen"]
+]) assert.equal(statusFor(file, statusApp), expected);
+assert.equal(statusFor(null, statusApp), undefined);
+function title(path) {
+  const attributes = new Map([["data-path", path]]);
+  return {
+    getAttribute: name => attributes.get(name) ?? null,
+    setAttribute: (name, value) => attributes.set(name, value),
+    removeAttribute: name => attributes.delete(name)
+  };
+}
+const titles = [...statusFiles.keys()].map(title);
+const colorRoot = {
+  querySelectorAll: selector => selector === "[data-madan-status]"
+    ? titles.filter(item => item.getAttribute("data-madan-status")) : titles
+};
+paintTitles(colorRoot, statusApp);
+assert.deepEqual(titles.map(item => item.getAttribute("data-madan-status")),
+  ["to-do", "in-arbeit", "abzustimmen", "abgeschlossen"]);
+statuses.delete("Review.md");
+paintTitles(colorRoot, statusApp);
+assert.equal(titles[2].getAttribute("data-madan-status"), null, "Entfernte Statuswerte entfernen alte Farben");
+const OriginalMutationObserver = global.MutationObserver;
+let disconnected = false;
+global.MutationObserver = class {
+  observe(root, options) { assert.equal(root, colorRoot); assert.equal(options.childList, true); }
+  disconnect() { disconnected = true; }
+};
+const colors = observeStatusColors({ containerEl: colorRoot }, statusApp);
+assert.ok(colors);
+colors.stop();
+assert.ok(disconnected);
+assert.ok(titles.every(item => item.getAttribute("data-madan-status") === null));
+global.MutationObserver = OriginalMutationObserver;
 class Plugin {
   constructor(app) { this.app = app; this.cleanups = []; this.commands = []; }
   register(callback) { this.cleanups.push(callback); }
@@ -84,3 +135,4 @@ ready();
 assert.equal(plugin.patches.size, 0);
 console.log("Chapter/Subchapter numerisch, beliebige Pfade, Folder Notes, fehlende Angaben und Gleichstände geprüft.");
 console.log("Metadatenänderungen, sofortiges Neusortieren und rückstandsfreies Entladen unter Obsidian-Ladebedingungen geprüft.");
+console.log("Arbeitsstandfarben, Statusänderungen und Bereinigung beim Entladen geprüft.");

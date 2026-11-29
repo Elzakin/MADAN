@@ -1,8 +1,7 @@
 ---
 type: skill
 category: Fertigkeit
-status: abgestimmter entwurf
-domains-status: abgestimmter entwurf
+status: abzustimmen
 abgestimmt: 2026-11-24
 chapter: 3
 subchapter: 3
@@ -10,17 +9,11 @@ subchapter: 3
 
 # Computing
 
-> “You can hack military infrastructure but still lose passwords immediately.”
-
 ## Grundanwendungen
 
 Computing deckt ohne Domain den Umgang mit Computern und bekannter Software, einfache Skripte, gewöhnliche Softwarekonfiguration, grundlegende Netzwerkarbeit und alltägliche Datenverarbeitung ab. Ungewöhnlich komplexe Aufgaben werden über die Schwierigkeitsstufe geregelt.
 
 ## Domains
-
-- Data Analysis
-- Digital Warfare
-- Artificial Intelligence
 
 ### Data Analysis
 
@@ -33,7 +26,3 @@ Digitale Systeme angreifen, verteidigen und untersuchen. Hacking, Security und D
 ### Artificial Intelligence
 
 Künstliche Intelligenzen erschaffen, trainieren, konfigurieren, verstehen und kontrollieren. Mögliche Skill-Tree-Zweige umfassen Model Training, Agent Design, Synthetic Cognition, Autonomy sowie Alignment und Containment.
-
-## Regelbezug
-
-Siehe [[Regelwerk/Charakter/Fertigkeiten/Fertigkeiten]] und den offenen Klärungsfall [[Werkstatt/Widersprüche/Widersprüche#W-014]].

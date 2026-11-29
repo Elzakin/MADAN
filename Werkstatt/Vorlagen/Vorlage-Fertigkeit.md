@@ -1,6 +1,6 @@
 ---
 type: skill-candidate
-status: vorschlag
+status: to do
 sources: []
 aliases: []
 chapter: 5
@@ -10,7 +10,7 @@ subchapter: 0
 # Skillname
 
 > [!warning] Status
-> Diese Notiz dokumentiert einen Fertigkeitsvorschlag. `abgestimmter entwurf` kennzeichnet eine gemeinsam vereinbarte Arbeitsgrundlage; `finalisiert` eine geprüfte und ausdrücklich freigegebene Fassung. Verlinke die zugehörige Entscheidung.
+> Diese Vorlage dient auch für Fertigkeitsvorschläge. Setze `status` nach dem nächsten Arbeitsschritt und halte bereits geklärte oder noch offene Domains im Text fest. Verlinke die zugehörige Entscheidung.
 
 ## Belegter Inhalt
 Was die Quelle ausdruecklich zu diesem Skill sagt. Keine Mechanik ergaenzen.

@@ -1,6 +1,6 @@
 ---
 type: decision
-status: vorschlag
+status: to do
 created:
 participants: []
 sources: []

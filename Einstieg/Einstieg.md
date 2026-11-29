@@ -1,6 +1,6 @@
 ---
 type: index
-status: entwurf
+status: in arbeit
 chapter: 1
 subchapter: 0
 ---
@@ -31,15 +31,15 @@ Weitere Einzelheiten stehen unter [[Werkstatt/Importstatus-und-Lücken]].
 
 ## Notizstatus
 
-Die Property `status` beschreibt den Bearbeitungs- und Entscheidungsstand. In den Properties kann sie mit Custom Selectors aus einer Liste gewaehlt werden.
+Die Property `status` beschreibt den Arbeitsstand einer Notiz. In den Properties kann sie mit Custom Selectors aus einer Liste gewählt werden. Die Farbe des Dateititels in der linken Leiste zeigt denselben Arbeitsstand.
 
 | Status | Bedeutung |
 |---|---|
-| `vorschlag` | Idee oder Option, die noch nicht in den gemeinsamen Entwurf übernommen wurde. |
-| `entwurf` | Arbeitsstand, der ausgearbeitet und noch abgestimmt wird. |
-| `abgestimmter entwurf` | Gemeinsam vereinbarte Arbeitsgrundlage, die weiterentwickelt werden kann. |
-| `finalisiert` | Fertig ausgearbeitete, geprüfte und ausdrücklich freigegebene Fassung. |
+| `to do` | Gedämpftes Grau: Thema noch nicht als gemeinsame Arbeitsgrundlage übernommen. |
+| `in arbeit` | Gedämpftes Blau: Inhalt wird entwickelt. |
+| `abzustimmen` | Gedämpftes Rot: Konkreter Entwurf oder Entscheidung wartet auf gemeinsame Klärung. |
+| `abgeschlossen` | Gedämpftes Grün: Der bisherige Stand ist gemeinsam abgestimmt; weitere Fragen können offen bleiben. |
 
-Dieselben Werte gelten für `domains-status`, damit eine Fertigkeit bereits abgestimmt sein kann, während ihre Domains noch Vorschläge sind. Quellenbezug und offene Fragen stehen im Inhalt und bilden keine zusätzlichen Statuswerte.
+Der Arbeitsstand gilt für die gesamte Notiz. Bereits geklärte und noch offene Domains bleiben im Inhalt voneinander unterscheidbar; ihre Entscheidungen werden nicht aus der Titelfarbe abgeleitet. Die früheren Werte wurden so übertragen: `vorschlag` → `to do`, `entwurf` → `in arbeit`, `abgestimmter entwurf` → `abgeschlossen`. Ein späterer neuer Entwurf kann den Arbeitsstand erneut öffnen.
 
 Die Property `type` beschreibt dagegen die Art der Notiz. Sie ist eine frei festgelegte Kategorie fuer Suche, Filter und Uebersichten und aendert allein keine Spielfunktion. Fuer die Uebersicht [[Regelwerk/Charakter/Fertigkeiten/Fertigkeiten|Fertigkeiten]] verwenden wir `regelwerk`, fuer die einzelnen Skills `skill`.

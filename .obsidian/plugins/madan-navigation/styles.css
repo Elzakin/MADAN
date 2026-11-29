@@ -1,0 +1,33 @@
+.theme-light {
+  --madan-status-todo: #707681;
+  --madan-status-working: #567998;
+  --madan-status-review: #a65e69;
+  --madan-status-done: #4f8066;
+}
+
+.theme-dark {
+  --madan-status-todo: #a6abb4;
+  --madan-status-working: #a5bdd4;
+  --madan-status-review: #d9a7ad;
+  --madan-status-done: #a9cdb7;
+}
+
+.nav-file-title[data-madan-status="to-do"] .nav-file-title-content,
+.nav-folder-title[data-madan-status="to-do"] .nav-folder-title-content {
+  color: var(--madan-status-todo);
+}
+
+.nav-file-title[data-madan-status="in-arbeit"] .nav-file-title-content,
+.nav-folder-title[data-madan-status="in-arbeit"] .nav-folder-title-content {
+  color: var(--madan-status-working);
+}
+
+.nav-file-title[data-madan-status="abzustimmen"] .nav-file-title-content,
+.nav-folder-title[data-madan-status="abzustimmen"] .nav-folder-title-content {
+  color: var(--madan-status-review);
+}
+
+.nav-file-title[data-madan-status="abgeschlossen"] .nav-file-title-content,
+.nav-folder-title[data-madan-status="abgeschlossen"] .nav-folder-title-content {
+  color: var(--madan-status-done);
+}

@@ -1,6 +1,6 @@
 ---
 type: regelwerk
-status: entwurf
+status: in arbeit
 chapter: 3
 subchapter: 0
 ---
@@ -51,6 +51,7 @@ hideFolderOverview: false
 useWikilinks: true
 ```
 <span class="fv-link-list-start" id="bd614695-ea16-450d-bd1c-b37b722132a3"></span>
+<<<<<<< HEAD
 - [[MADAN/Regelwerk/Charakter/Fertigkeiten/Arts.md|Arts]] <span class="fv-link-list-item"></span>
 - [[MADAN/Regelwerk/Charakter/Fertigkeiten/Athletics.md|Athletics]] <span class="fv-link-list-item"></span>
 - [[MADAN/Regelwerk/Charakter/Fertigkeiten/Computing.md|Computing]] <span class="fv-link-list-item"></span>
@@ -73,4 +74,28 @@ useWikilinks: true
 - [[MADAN/Regelwerk/Charakter/Fertigkeiten/Strike.md|Strike]] <span class="fv-link-list-item"></span>
 - [[MADAN/Regelwerk/Charakter/Fertigkeiten/Survival.md|Survival]] <span class="fv-link-list-item"></span>
 - [[MADAN/Regelwerk/Charakter/Fertigkeiten/Thievery.md|Thievery]] <span class="fv-link-list-item"></span>
+=======
+- [[Regelwerk/Charakter/Fertigkeiten/Arts.md|Arts]] <span class="fv-link-list-item"></span>
+- [[Regelwerk/Charakter/Fertigkeiten/Athletics.md|Athletics]] <span class="fv-link-list-item"></span>
+- [[Regelwerk/Charakter/Fertigkeiten/Computing.md|Computing]] <span class="fv-link-list-item"></span>
+- [[Regelwerk/Charakter/Fertigkeiten/Control.md|Control]] <span class="fv-link-list-item"></span>
+- [[Regelwerk/Charakter/Fertigkeiten/Society.md|Society]] <span class="fv-link-list-item"></span>
+- [[Regelwerk/Charakter/Fertigkeiten/Defend.md|Defend]] <span class="fv-link-list-item"></span>
+- [[Regelwerk/Charakter/Fertigkeiten/Electronics.md|Electronics]] <span class="fv-link-list-item"></span>
+- [[Regelwerk/Charakter/Fertigkeiten/Engineering.md|Engineering]] <span class="fv-link-list-item"></span>
+- [[Regelwerk/Charakter/Fertigkeiten/Influence.md|Influence]] <span class="fv-link-list-item"></span>
+- [[Regelwerk/Charakter/Fertigkeiten/Search.md|Search]] <span class="fv-link-list-item"></span>
+- [[Regelwerk/Charakter/Fertigkeiten/Life Science.md|Life Science]] <span class="fv-link-list-item"></span>
+- [[Regelwerk/Charakter/Fertigkeiten/Medicine.md|Medicine]] <span class="fv-link-list-item"></span>
+- [[Regelwerk/Charakter/Fertigkeiten/Mysteries.md|Mysteries]] <span class="fv-link-list-item"></span>
+- [[Regelwerk/Charakter/Fertigkeiten/Physical Science.md|Physical Science]] <span class="fv-link-list-item"></span>
+- [[Regelwerk/Charakter/Fertigkeiten/Piloting.md|Piloting]] <span class="fv-link-list-item"></span>
+- [[Regelwerk/Charakter/Fertigkeiten/Psionics.md|Psionics]] <span class="fv-link-list-item"></span>
+- [[Regelwerk/Charakter/Fertigkeiten/Shoot.md|Shoot]] <span class="fv-link-list-item"></span>
+- [[Regelwerk/Charakter/Fertigkeiten/Stealth.md|Stealth]] <span class="fv-link-list-item"></span>
+- [[Regelwerk/Charakter/Fertigkeiten/Streetwise.md|Streetwise]] <span class="fv-link-list-item"></span>
+- [[Regelwerk/Charakter/Fertigkeiten/Strike.md|Strike]] <span class="fv-link-list-item"></span>
+- [[Regelwerk/Charakter/Fertigkeiten/Survival.md|Survival]] <span class="fv-link-list-item"></span>
+- [[Regelwerk/Charakter/Fertigkeiten/Thievery.md|Thievery]] <span class="fv-link-list-item"></span>
+>>>>>>> origin/main
 <span class="fv-link-list-end" id="bd614695-ea16-450d-bd1c-b37b722132a3"></span>

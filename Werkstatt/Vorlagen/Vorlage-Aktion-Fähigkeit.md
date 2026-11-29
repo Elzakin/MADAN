@@ -1,6 +1,6 @@
 ---
 type: ability-template
-status: entwurf
+status: in arbeit
 sources: []
 chapter: 1
 subchapter: 0
@@ -9,7 +9,7 @@ subchapter: 0
 # Name der Aktion oder Faehigkeit
 
 ## Status
-`vorschlag` / `entwurf` / `abgestimmter entwurf` / `finalisiert`
+`to do` / `in arbeit` / `abzustimmen` / `abgeschlossen`
 
 ## Voraussetzungen
 

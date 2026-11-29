@@ -3,8 +3,13 @@ const fs = require("node:fs");
 const path = require("node:path");
 
 const packages = {
+<<<<<<< HEAD
   "madan-navigation": ["ordering.js", "plugin.js"],
   "madan-wuerfel": ["engine.js", "six-engine.js", "slider.js", "six-chart.js", "six-widget.js", "widget.js", "plugin.js"]
+=======
+  "madan-navigation": ["ordering.js", "status-colors.js", "plugin.js"],
+  "madan-wuerfel": ["engine.js", "six-engine.js", "slider.js", "six-widget.js", "widget.js", "plugin.js"]
+>>>>>>> origin/main
 };
 
 function bundle(directory, files) {

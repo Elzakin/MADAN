@@ -1,7 +1,7 @@
 ---
 type: source-analysis
 source: "[[Archiv/Quellen/Discord/Unbenannt]]"
-status: entwurf
+status: in arbeit
 chapter: 3
 subchapter: 0
 ---
