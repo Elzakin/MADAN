@@ -28,7 +28,7 @@ Eine gleichnamige Übersichtsseite innerhalb eines Ordners, die als dessen Einst
 _Avoid_: Index Page
 
 **Reihenfolge im Dateibaum**:
-Die Erweiterung Kapitel-Sortierung sortiert Dokumente numerisch nach `chapter`, danach `subchapter`. Ordner verwenden dafür ihre gleichnamige Folder Note. Die bisherige Reihenfolge ist in den Notiz-Properties hinterlegt. Die Pflege ist unter [[Werkstatt/Navigation-und-Sortierung]] beschrieben.
+Die Erweiterung Madan Navigation sortiert Dokumente numerisch nach `chapter`, danach `subchapter` und färbt ihre Titel nach dem Arbeitsstand. Ordner verwenden dafür ihre gleichnamige Folder Note. Die bisherige Reihenfolge ist in den Notiz-Properties hinterlegt. Die Pflege ist unter [[Werkstatt/Navigation-und-Sortierung]] beschrieben.
 
 ## Regelbegriffe
 

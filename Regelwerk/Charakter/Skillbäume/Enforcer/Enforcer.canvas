@@ -1,0 +1,74 @@
+{
+  "edges": [],
+  "nodes": [
+    {
+      "height": 500,
+      "x": 0,
+      "label": "Tier I",
+      "type": "group",
+      "y": 0,
+      "id": "fa1ff848e19d4c699da751acea20eabc",
+      "color": "1",
+      "width": 1500
+    },
+    {
+      "height": 500,
+      "x": 0,
+      "label": "Tier II",
+      "type": "group",
+      "y": 600,
+      "id": "7e1c4fadb3524aaf8c73f85fedfd2471",
+      "color": "2",
+      "width": 1500
+    },
+    {
+      "height": 500,
+      "x": 0,
+      "label": "Tier III",
+      "type": "group",
+      "y": 1200,
+      "id": "81e6be59472d4bf68885a07fd98761c2",
+      "color": "3",
+      "width": 1500
+    },
+    {
+      "height": 500,
+      "x": 0,
+      "label": "Tier IV",
+      "type": "group",
+      "y": 1800,
+      "id": "f545735044084c1fbdcc51880162dbc0",
+      "color": "4",
+      "width": 1500
+    },
+    {
+      "height": 500,
+      "x": 0,
+      "label": "Tier V",
+      "type": "group",
+      "y": 2400,
+      "id": "c81768664b3d41989b762cba8fa80734",
+      "color": "5",
+      "width": 1500
+    },
+    {
+      "height": 500,
+      "x": 1800,
+      "label": "Nicht zugeordnet",
+      "type": "group",
+      "y": 0,
+      "id": "4a157045cf384fff8fca04a2e99566d0",
+      "color": "6",
+      "width": 900
+    },
+    {
+      "id": "9c61718fe79148f4a962c3fbf3c1fdab",
+      "file": "Regelwerk/Charakter/Fertigkeiten/Strike.md",
+      "x": 1950,
+      "y": 180,
+      "height": 240,
+      "type": "file",
+      "width": 600
+    }
+  ]
+}

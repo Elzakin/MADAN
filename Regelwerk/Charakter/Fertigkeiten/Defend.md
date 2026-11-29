@@ -32,3 +32,9 @@ Besondere Techniken mit ausgerüsteten Energieschilden. Die Domain beschreibt ni
 ### Titan
 
 Kampfstil mit einer angetriebenen Energierüstung. Der Tree könnte besondere Nutzung ihrer Bewegungs-, Schutz- und Bordsysteme erschließen; konkrete Fähigkeiten und die Grenze zu Shoot, Control oder Electronics sind noch offen. Das bloße Tragen einer Rüstung bleibt keine Domain-Fähigkeit. Als Namen stehen auch **Ironclad** für einen stärker defensiven Stil und **Juggernaut** für einen wuchtigen Stil zur Wahl.
+
+## Skillbaum-Notizen
+
+- [[Regelwerk/Charakter/Skillbäume/Guardian/Guardian]]
+- [[Regelwerk/Charakter/Skillbäume/Dodge/Dodge]]
+- [[Regelwerk/Charakter/Skillbäume/Bulwark/Bulwark]]

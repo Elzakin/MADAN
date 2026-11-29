@@ -1,0 +1,74 @@
+{
+  "edges": [],
+  "nodes": [
+    {
+      "height": 500,
+      "x": 0,
+      "label": "Tier I",
+      "type": "group",
+      "y": 0,
+      "id": "3c85451cac2a43349bf46edafb2beae3",
+      "color": "1",
+      "width": 1500
+    },
+    {
+      "height": 500,
+      "x": 0,
+      "label": "Tier II",
+      "type": "group",
+      "y": 600,
+      "id": "78a97d4dcd374cb5a2af9e7f31233393",
+      "color": "2",
+      "width": 1500
+    },
+    {
+      "height": 500,
+      "x": 0,
+      "label": "Tier III",
+      "type": "group",
+      "y": 1200,
+      "id": "ff01f7d1795d48a2a8b81564bde745a7",
+      "color": "3",
+      "width": 1500
+    },
+    {
+      "height": 500,
+      "x": 0,
+      "label": "Tier IV",
+      "type": "group",
+      "y": 1800,
+      "id": "1b3c40eb65e244e0a34d6d39ab5fb1e3",
+      "color": "4",
+      "width": 1500
+    },
+    {
+      "height": 500,
+      "x": 0,
+      "label": "Tier V",
+      "type": "group",
+      "y": 2400,
+      "id": "9e5d891caab1457daa24e204d9c4cfb4",
+      "color": "5",
+      "width": 1500
+    },
+    {
+      "height": 500,
+      "x": 1800,
+      "label": "Nicht zugeordnet",
+      "type": "group",
+      "y": 0,
+      "id": "a6b65b36a0d942179c65db8ce799117d",
+      "color": "6",
+      "width": 900
+    },
+    {
+      "id": "4f9ac203f85b4d08ab2393fabbb5ddc8",
+      "file": "Regelwerk/Charakter/Fertigkeiten/Stealth.md",
+      "x": 1950,
+      "y": 180,
+      "height": 240,
+      "type": "file",
+      "width": 600
+    }
+  ]
+}

@@ -7,7 +7,7 @@ subchapter: 2
 
 # Würfelmathematik
 
-Mathematisches Arbeitsblatt zu den [[Werkstatt/Würfelmechanik/Würfel-und-Fertigkeitsproben|Würfel- und Fertigkeitsproben]]: **1–10 tatsächlich geworfene Fertigkeitswürfel** gegen **Zielwerte 1–5**. Die dargestellten Modelle gehören zur unfertigen [[Werkstatt/Würfelmechanik/Würfelmechanik|Würfelmechanik]] und haben **Status Entwurf**.
+Mathematisches Arbeitsblatt zu den [[Werkstatt/Würfelmechanik/Würfel-und-Fertigkeitsproben|Würfel- und Fertigkeitsproben]]: **1–10 tatsächlich geworfene Fertigkeitswürfel** gegen **Zielwerte 1–5**. Die dargestellten Modelle gehören zur unfertigen [[Werkstatt/Würfelmechanik/Würfelmechanik|Würfelmechanik]] mit dem Arbeitsstand **in arbeit**.
 
 Die festen Tabellen dokumentieren den bisherigen Zielwertentwurf. Der [[Werkstatt/Würfelmechanik/Würfelrechner-frei|frei konfigurierbare Vergleichsrechner]] vergleicht zusätzlich Standard-, Fokus- und Risikowürfel mit und ohne variable Zielwerte. Die neueste additive Variante mit Erfolg nur auf der 6 steht im [[Werkstatt/Würfelmechanik/Würfelrechner|W6-Poolrechner]].
 

@@ -32,3 +32,8 @@ Möglicher Skill Tree für waffenlosen Kampf. Die besonderen Techniken sind noch
 Mögliche eigene Domain für Stabkampf statt für waffenlosen Kampf. Welche Stabwaffen und Kampftechniken dazugehören, ist noch offen.
 
 Street Samurai und Enforcer sind als Richtungen gesetzt. Brawler und Street Monk werden noch geprüft; insbesondere der Stabkampf ist eine neue Idee, keine festgelegte Domain.
+
+## Skillbaum-Notizen
+
+- [[Regelwerk/Charakter/Skillbäume/Street Samurai/Street Samurai]]
+- [[Regelwerk/Charakter/Skillbäume/Enforcer/Enforcer]]
