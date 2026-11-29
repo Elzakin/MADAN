@@ -137,13 +137,14 @@ module.exports = { KINDS, MAX_POOL, MAX_RISK, MAX_TARGET, MAX_FACE, DEFAULT_FACE
 "./six-engine.js": function (require, module, exports) {
 "use strict";
 
-const MIN_SKILL = 1;
+const BASE_DICE = 2;
+const MIN_SKILL = 0;
 const MAX_SKILL = 5;
-const MAX_SPECIALIZATION = 5;
 const MAX_EQUIPMENT = 10;
 const MAX_PENALTY = 10;
 const MAX_CONDITION = 10;
-const MAX_POOL = MAX_SKILL + MAX_SPECIALIZATION + MAX_EQUIPMENT + MAX_CONDITION;
+const MAX_POOL = 10;
+const MAX_CHAOS = Number.MAX_SAFE_INTEGER - MAX_POOL;
 
 function integer(value, fallback, max, min = 0) {
   const number = Number(value);
@@ -154,10 +155,11 @@ function normalize(input = {}) {
   return {
     variante: "sechser",
     skill: integer(input.skill ?? MIN_SKILL, MIN_SKILL, MAX_SKILL, MIN_SKILL),
-    spezialisierung: integer(input.spezialisierung ?? 5, 5, MAX_SPECIALIZATION),
-    ausruestung: integer(input.ausruestung ?? 0, 0, MAX_EQUIPMENT),
+    domaene: input.domaene === true || input.domaene === "true" || input.domaene === "ja" || input.domaene === 1,
+    ausruestung: integer(input.ausruestung ?? 0, 0, MAX_EQUIPMENT, -MAX_EQUIPMENT),
     schwierigkeit: integer(input.schwierigkeit ?? 0, 0, MAX_PENALTY),
-    zustaende: integer(input.zustaende ?? 0, 0, MAX_CONDITION, -MAX_CONDITION)
+    zustaende: integer(input.zustaende ?? 0, 0, MAX_CONDITION, -MAX_CONDITION),
+    chaos: integer(input.chaos ?? 0, 0, MAX_CHAOS)
   };
 }
 
@@ -171,13 +173,116 @@ function chance(dice) {
 
 function calculate(input = {}) {
   const state = normalize(input);
-  const before = state.skill + state.spezialisierung + state.ausruestung + Math.max(0, state.zustaende);
-  const penalty = state.schwierigkeit + Math.max(0, -state.zustaende);
-  const dice = Math.max(0, before - penalty);
-  return { state, before, penalty, possible: dice > 0, ...chance(dice) };
+  const skillDice = state.skill * (state.domaene ? 2 : 1);
+  const before = BASE_DICE + skillDice + Math.max(0, state.ausruestung) + Math.max(0, state.zustaende);
+  const penalty = state.schwierigkeit + Math.max(0, -state.ausruestung) + Math.max(0, -state.zustaende);
+  const raw = before - penalty;
+  const dice = Math.min(MAX_POOL, Math.max(0, raw));
+  return { state, skillDice, before, penalty, raw, capped: raw > MAX_POOL, possible: dice > 0, ...chance(dice) };
 }
 
-module.exports = { MIN_SKILL, MAX_SKILL, MAX_SPECIALIZATION, MAX_EQUIPMENT, MAX_PENALTY, MAX_CONDITION, MAX_POOL, normalize, chance, calculate };
+// Beide Domänenfälle für dieselbe Fertigkeit und dieselben Modifikatoren.
+// Auf der Bonusachse variiert die Summe aus Ausrüstung und Zuständen.
+function comparison(input = {}, axis = "schwierigkeit") {
+  const state = normalize(input);
+  const bonus = state.ausruestung + state.zustaende;
+  const axes = {
+    schwierigkeit: { label: "Schwierigkeit", min: 0, max: MAX_PENALTY, current: state.schwierigkeit },
+    skill: { label: "Fertigkeitsstufe", min: MIN_SKILL, max: MAX_SKILL, current: state.skill },
+    bonus: { label: "Gesamtbonus / Abzug", min: -MAX_EQUIPMENT - MAX_CONDITION, max: MAX_EQUIPMENT + MAX_CONDITION, current: bonus }
+  };
+  if (!Object.hasOwn(axes, axis)) throw new TypeError("Graphachse schwierigkeit, skill oder bonus erwartet.");
+  const config = axes[axis];
+  const rows = [];
+  for (let x = config.min; x <= config.max; x++) {
+    const scenario = { ...state };
+    if (axis === "bonus") {
+      // Jeder Gesamtmodifikator im Bereich −20…20 lässt sich auf die
+      // beiden regulären Eingabefelder verteilen; nur ihre Summe zählt.
+      scenario.ausruestung = Math.max(-MAX_EQUIPMENT, Math.min(MAX_EQUIPMENT, x));
+      scenario.zustaende = x - scenario.ausruestung;
+    } else scenario[axis] = x;
+    const without = calculate({ ...scenario, domaene: false });
+    const withDomain = calculate({ ...scenario, domaene: true });
+    rows.push({ x, without: { dice: without.dice, success: without.success }, with: { dice: withDomain.dice, success: withDomain.success } });
+  }
+  return { axis, ...config, state, bonus, rows };
+}
+
+function chaosChance(chaos) {
+  if (!Number.isSafeInteger(chaos) || chaos < 0) throw new RangeError("Chaos muss eine nichtnegative ganze Zahl sein.");
+  const badFaces = Math.min(6, chaos);
+  return { safe: (6 - badFaces) / 6, catastrophe: badFaces / 6 };
+}
+
+// Gemeinsame Verteilung von Sechsen und Einsen. Die vier anderen Seiten
+// zählen weder als Erfolg noch als Chaos; die Prüfung ist ein weiterer W6.
+function riskChance(dice, chaos = 0) {
+  chance(dice);
+  chaosChance(chaos);
+  let distribution = new Map([["0,0", 1n]]);
+  for (let i = 0; i < dice; i++) {
+    const next = new Map();
+    for (const [key, count] of distribution) {
+      const [sixes, ones] = key.split(",").map(Number);
+      for (const [s, c, weight] of [[sixes + 1, ones, 1n], [sixes, ones + 1, 1n], [sixes, ones, 4n]]) {
+        const target = s + "," + c;
+        next.set(target, (next.get(target) || 0n) + count * weight);
+      }
+    }
+    distribution = next;
+  }
+  const total = 6n ** BigInt(dice + 1);
+  let catastrophe = 0n;
+  let successAndSafe = 0n;
+  for (const [key, count] of distribution) {
+    const [sixes, ones] = key.split(",").map(Number);
+    const bad = BigInt(Math.min(6, chaos + ones));
+    catastrophe += count * bad;
+    if (sixes > 0) successAndSafe += count * (6n - bad);
+  }
+  const success = (6n ** BigInt(dice) - 5n ** BigInt(dice)) * 6n;
+  return {
+    dice, chaos, success: Number(success) / Number(total),
+    catastrophe: Number(catastrophe) / Number(total),
+    successAndSafe: Number(successAndSafe) / Number(total),
+    increase: chance(dice).success,
+    expectedIncrease: dice / 6,
+    exact: { total, success, catastrophe, successAndSafe }
+  };
+}
+
+function rollDice(dice, random = Math.random) {
+  chance(dice);
+  return Array.from({ length: dice }, () => {
+    const value = random();
+    if (!Number.isFinite(value) || value < 0 || value >= 1) throw new RangeError("Ungültige Zufallszahl.");
+    return Math.floor(value * 6) + 1;
+  });
+}
+
+function successes(faces) { return faces.filter(face => face === 6).length; }
+
+function push(faces, selected, chaos = 0, random = Math.random) {
+  if (!Array.isArray(faces) || faces.length === 0 || faces.length > MAX_POOL || faces.some(face => !Number.isInteger(face) || face < 1 || face > 6)) throw new RangeError("Ungültiger Ausgangswurf.");
+  if (!Array.isArray(selected) || selected.length === 0 || new Set(selected).size !== selected.length || selected.some(i => !Number.isInteger(i) || i < 0 || i >= faces.length)) throw new RangeError("Wähle unterschiedliche Würfel aus dem vorhandenen Pool.");
+  chaosChance(chaos);
+  const rerolled = rollDice(selected.length, random);
+  const result = faces.slice();
+  selected.forEach((index, i) => { result[index] = rerolled[i]; });
+  const addedChaos = rerolled.filter(face => face === 1).length;
+  if (!Number.isSafeInteger(chaos + addedChaos)) throw new RangeError("Chaoswert ist zu groß.");
+  return { faces: result, rerolled, selected: selected.slice(), successes: successes(result), addedChaos, chaos: chaos + addedChaos };
+}
+
+function checkChaos(chaos, random = Math.random) {
+  chaosChance(chaos);
+  const die = rollDice(1, random)[0];
+  const safe = die > chaos;
+  return { die, safe, before: chaos, chaos: safe ? chaos : 0 };
+}
+
+module.exports = { BASE_DICE, MIN_SKILL, MAX_SKILL, MAX_EQUIPMENT, MAX_PENALTY, MAX_CONDITION, MAX_POOL, MAX_CHAOS, normalize, chance, calculate, comparison, chaosChance, riskChance, rollDice, successes, push, checkChaos };
 },
 "./slider.js": function (require, module, exports) {
 "use strict";
@@ -234,17 +339,187 @@ function create(doc, parent, prefix, options, listen) {
 
 module.exports = { create };
 },
+"./six-chart.js": function (require, module, exports) {
+"use strict";
+const Six = require("./six-engine.js");
+const { percent } = require("./engine.js");
+
+function mount(parent, prefix) {
+  const doc = parent.ownerDocument;
+  const cleanup = [];
+  let axis = "skill";
+  let input = {};
+  let model;
+  let inspected;
+  let signature = "";
+  let lastWidth = 0;
+  function el(tag, text, cls, container) {
+    const node = doc.createElement(tag);
+    if (text != null) node.textContent = text;
+    if (cls) node.className = cls;
+    if (container) container.appendChild(node);
+    return node;
+  }
+  function listen(node, event, callback) {
+    node.addEventListener(event, callback);
+    cleanup.push(() => node.removeEventListener(event, callback));
+  }
+  const root = el("figure", null, "madan-dice-chart", parent);
+  el("figcaption", "Erfolgschance mit und ohne Domäne", "madan-dice-chart-heading", root);
+  const axes = el("fieldset", null, "madan-dice-target", root);
+  el("legend", "X-Achse", null, axes);
+  const buttons = [];
+  for (const [value, label] of [["schwierigkeit", "Schwierigkeit"], ["skill", "Fertigkeit"], ["bonus", "Bonus / Abzug"]]) {
+    const button = el("button", label, null, axes);
+    button.type = "button";
+    button.dataset.chartAxis = value;
+    listen(button, "click", () => { axis = value; signature = ""; update(input); });
+    buttons.push(button);
+  }
+  const context = el("p", null, "madan-dice-footnote madan-dice-chart-context", root);
+  const legend = el("div", null, "madan-dice-chart-legend", root);
+  for (const [kind, label] of [["without", "Ohne Domäne"], ["with", "Mit Domäne (Spezialisierung)"]]) {
+    const item = el("span", null, "madan-dice-chart-key", legend);
+    el("span", null, "madan-dice-chart-swatch is-" + kind, item).setAttribute("aria-hidden", "true");
+    el("span", label, null, item);
+  }
+  const plot = el("div", null, "madan-dice-chart-plot", root);
+  const svg = doc.createElementNS("http://www.w3.org/2000/svg", "svg");
+  svg.setAttribute("role", "img");
+  svg.setAttribute("aria-labelledby", prefix + "-graph-title " + prefix + "-graph-desc");
+  plot.appendChild(svg);
+  const inspectRow = el("div", null, "madan-dice-chart-inspect", root);
+  const label = el("label", "Wert im Graphen", null, inspectRow);
+  label.setAttribute("for", prefix + "-graph-point");
+  const select = el("select", null, null, inspectRow);
+  select.id = prefix + "-graph-point";
+  select.dataset.control = "graph-point";
+  listen(select, "change", () => { inspected = Number(select.value); render(); });
+  const readout = el("p", null, "madan-dice-chart-readout", root);
+  readout.setAttribute("aria-live", "polite");
+  el("p", "Mindestens eine 6 beim ersten Wurf · Pool nach allen Modifikatoren auf 0–10 W6 begrenzt.", "madan-dice-footnote", root);
+  const values = el("details", null, null, root);
+  el("summary", "Graphwerte als Tabelle", null, values);
+  const table = el("table", null, "madan-dice-table", el("div", null, "madan-dice-table-wrap", values));
+  const header = el("tr", null, null, el("thead", null, null, table));
+  const axisHeader = el("th", "", null, header);
+  axisHeader.setAttribute("scope", "col");
+  for (const text of ["Ohne Domäne", "Mit Domäne"]) el("th", text, null, header).setAttribute("scope", "col");
+  const body = el("tbody", null, null, table);
+
+  function signed(value) { return value > 0 ? "+" + value : String(value).replace("-", "−"); }
+  function tick(value) { return axis === "bonus" ? signed(value) : String(value); }
+  function svgEl(tag, attrs, text, container = svg) {
+    const node = doc.createElementNS("http://www.w3.org/2000/svg", tag);
+    for (const [key, value] of Object.entries(attrs)) node.setAttribute(key, String(value));
+    if (text != null) node.textContent = text;
+    container.appendChild(node);
+    return node;
+  }
+  function describe(row) {
+    return model.label + " " + tick(row.x) + ": ohne Domäne " + percent(row.without.success) + " (" + row.without.dice + " W6), mit Domäne " + percent(row.with.success) + " (" + row.with.dice + " W6).";
+  }
+  function render() {
+    if (!model) return;
+    const width = Math.max(240, Math.round(plot.clientWidth || root.clientWidth || 640));
+    lastWidth = width;
+    const height = 280;
+    const left = 48, right = width - 14, top = 26, bottom = height - 46;
+    const x = value => left + (value - model.min) / (model.max - model.min) * (right - left);
+    const y = value => bottom - value * (bottom - top);
+    const selected = model.rows.find(row => row.x === inspected) || model.rows.find(row => row.x === model.current);
+    inspected = selected.x;
+    select.value = String(inspected);
+    readout.textContent = describe(selected);
+    svg.textContent = "";
+    svg.setAttribute("viewBox", "0 0 " + width + " " + height);
+    svgEl("title", { id: prefix + "-graph-title" }, "Erfolgschance nach " + model.label + ", mit und ohne passende Domäne");
+    svgEl("desc", { id: prefix + "-graph-desc" }, context.textContent + ". Y-Achse: 0 bis 100 Prozent. " + describe(selected) + " Alle Werte stehen zusätzlich in der Tabelle.");
+    svgEl("text", { x: left, y: 14, class: "madan-dice-chart-label" }, "Erfolg (%)");
+    for (const value of [0, 0.25, 0.5, 0.75, 1]) {
+      svgEl("line", { x1: left, x2: right, y1: y(value), y2: y(value), class: "madan-dice-chart-grid" });
+      svgEl("text", { x: left - 9, y: y(value) + 4, "text-anchor": "end", class: "madan-dice-chart-label" }, String(value * 100));
+    }
+    const step = axis === "bonus" ? (width < 440 ? 10 : 5) : axis === "schwierigkeit" && width < 440 ? 2 : 1;
+    for (let value = model.min; value <= model.max; value += step) {
+      svgEl("text", { x: x(value), y: bottom + 21, "text-anchor": "middle", class: "madan-dice-chart-label" }, tick(value));
+    }
+    svgEl("text", { x: (left + right) / 2, y: height - 3, "text-anchor": "middle", class: "madan-dice-chart-label" }, model.label);
+    svgEl("line", { x1: x(inspected), x2: x(inspected), y1: top, y2: bottom, class: "madan-dice-chart-reference" });
+    // Die gestrichelte Kurve zuletzt zeichnen: Bei gleichen Werten sind beide erkennbar.
+    for (const kind of ["with", "without"]) {
+      svgEl("polyline", { points: model.rows.map(row => x(row.x) + "," + y(row[kind].success)).join(" "), fill: "none", class: "madan-dice-chart-line is-" + kind });
+    }
+    for (const kind of ["with", "without"]) {
+      const attrs = { class: "madan-dice-chart-mark is-" + kind };
+      if (kind === "with") svgEl("rect", { ...attrs, x: x(inspected) - 5, y: y(selected[kind].success) - 5, width: 10, height: 10 });
+      else svgEl("circle", { ...attrs, cx: x(inspected), cy: y(selected[kind].success), r: 3.5 });
+    }
+    for (const row of model.rows) {
+      const band = (right - left) / (model.max - model.min);
+      const hit = svgEl("rect", { x: Math.max(left, x(row.x) - band / 2), y: top, width: Math.min(right, x(row.x) + band / 2) - Math.max(left, x(row.x) - band / 2), height: bottom - top, class: "madan-dice-chart-hit" });
+      svgEl("title", {}, describe(row), hit);
+    }
+  }
+  listen(svg, "click", event => {
+    if (!model) return;
+    const bounds = svg.getBoundingClientRect();
+    const value = model.min + (event.clientX - bounds.left - 48) / (lastWidth - 62) * (model.max - model.min);
+    inspected = Math.min(model.max, Math.max(model.min, Math.round(value)));
+    render();
+  });
+  function update(state) {
+    input = { ...state };
+    model = Six.comparison(input, axis);
+    const nextSignature = JSON.stringify([axis, model.state.skill, model.state.ausruestung, model.state.zustaende, model.state.schwierigkeit]);
+    if (nextSignature !== signature) {
+      inspected = model.current;
+      signature = nextSignature;
+    }
+    for (const button of buttons) button.setAttribute("aria-pressed", String(button.dataset.chartAxis === axis));
+    const fixed = [];
+    if (axis !== "skill") fixed.push("Fertigkeit " + model.state.skill);
+    if (axis !== "bonus") fixed.push("Ausrüstung " + signed(model.state.ausruestung), "Zustände " + signed(model.state.zustaende));
+    if (axis !== "schwierigkeit") fixed.push("Schwierigkeit " + model.state.schwierigkeit);
+    context.textContent = fixed.join(" · ") + (axis === "bonus" ? " · Gesamtbonus = Ausrüstung + Zustände" : "");
+    select.textContent = "";
+    body.textContent = "";
+    axisHeader.textContent = model.label;
+    for (const row of model.rows) {
+      const option = el("option", tick(row.x), null, select);
+      option.value = String(row.x);
+      const tr = el("tr", null, null, body);
+      tr.dataset.graphX = String(row.x);
+      el("th", tick(row.x), null, tr).setAttribute("scope", "row");
+      for (const kind of ["without", "with"]) el("td", percent(row[kind].success) + " · " + row[kind].dice + " W6", null, tr);
+    }
+    render();
+  }
+  const Observer = doc.defaultView?.ResizeObserver;
+  const observer = Observer ? new Observer(entries => {
+    if (Math.abs(entries[0].contentRect.width - lastWidth) > 1) render();
+  }) : null;
+  if (observer) observer.observe(plot);
+  return { update, destroy: () => { observer?.disconnect(); cleanup.forEach(remove => remove()); root.remove(); } };
+}
+
+module.exports = { mount };
+},
 "./six-widget.js": function (require, module, exports) {
 "use strict";
 const Six = require("./six-engine.js");
 const { percent } = require("./engine.js");
 const Slider = require("./slider.js");
+const Chart = require("./six-chart.js");
 let instance = 0;
 
 function mount(container, initial = {}) {
   const doc = container.ownerDocument;
   let state = Six.normalize(initial);
   const defaults = Six.normalize(initial);
+  let roll = null;
+  let selected = [];
+  let riskDice = 0;
   const cleanup = [];
   const prefix = "dice-six-" + (++instance);
   function el(tag, text, cls, parent) {
@@ -258,65 +533,211 @@ function mount(container, initial = {}) {
     node.addEventListener(event, callback);
     cleanup.push(() => node.removeEventListener(event, callback));
   }
+  function button(text, action, parent, callback) {
+    const node = el("button", text, null, parent);
+    node.type = "button";
+    node.dataset.action = action;
+    listen(node, "click", callback);
+    return node;
+  }
   const root = el("section", null, "madan-dice madan-dice-six", container);
-  root.setAttribute("aria-label", "W6-Rechner: Skill und Spezialisierung addieren");
-  el("p", "Erster Wurf · nur die 6 ist ein Erfolg", "madan-dice-faces", root);
+  root.setAttribute("aria-label", "W6-Rechner mit Domäne, Risiko-Push und Chaos");
+  el("p", "2 Basiswürfel · Fertigkeit 0–5 · maximal 10 W6 · nur die 6 zählt", "madan-dice-faces", root);
   const controls = el("div", null, "madan-dice-controls", root);
   const sliders = {};
   for (const [name, label, max, min = 0] of [
-    ["skill", "Skill", Six.MAX_SKILL, Six.MIN_SKILL],
-    ["spezialisierung", "Spezialisierung · zusätzliche Würfel", Six.MAX_SPECIALIZATION],
-    ["ausruestung", "Ausrüstung · Bonuswürfel", Six.MAX_EQUIPMENT],
-    ["schwierigkeit", "Schwierigkeit · Würfelabzug", Six.MAX_PENALTY],
-    ["zustaende", "Zustände · − Debuff / + Buff", Six.MAX_CONDITION, -Six.MAX_CONDITION]
+    ["skill", "Fertigkeit", Six.MAX_SKILL, Six.MIN_SKILL],
+    ["ausruestung", "Ausrüstung · Abzug / Bonus", Six.MAX_EQUIPMENT, -Six.MAX_EQUIPMENT],
+    ["zustaende", "Zustände · − Debuff / + Buff", Six.MAX_CONDITION, -Six.MAX_CONDITION],
+    ["schwierigkeit", "Schwierigkeit · Würfelabzug", Six.MAX_PENALTY]
   ]) {
     sliders[name] = Slider.create(doc, controls, prefix, {
       name, label, max, min, value: state[name],
-      onInput: value => { state[name] = value; update(); }
+      onInput: value => { if (pendingChaos()) return; state[name] = value; roll = null; selected = []; update(); }
     }, listen);
   }
+  const domainLabel = el("label", null, "madan-dice-check", root);
+  const domain = el("input", null, null, domainLabel);
+  domain.type = "checkbox";
+  domain.dataset.control = "domaene";
+  el("span", "Passende Domäne · Fertigkeitswürfel zählen doppelt", null, domainLabel);
+  listen(domain, "change", () => { if (pendingChaos()) return; state.domaene = domain.checked; roll = null; selected = []; update(); });
   const summary = el("div", null, "madan-dice-summary", root);
   summary.setAttribute("aria-live", "polite");
   const equation = el("p", null, "madan-dice-equation", summary);
   const requirement = el("p", null, "madan-dice-requirement", summary);
   const result = el("p", null, "madan-dice-result", summary);
   const detail = el("p", null, "madan-dice-detail", summary);
-  const table = el("table", null, "madan-dice-table", el("div", null, "madan-dice-table-wrap", root));
-  el("caption", "Vergleich nach Boni und Abzügen · mindestens eine 6", null, table);
+  const chart = Chart.mount(root, prefix);
+  cleanup.push(() => chart.destroy());
+
+  const play = el("fieldset", null, "madan-dice-play", root);
+  el("legend", "Würfeln und pushen", null, play);
+  const first = button("Pool würfeln", "roll", play, () => {
+    if (pendingChaos()) return;
+    const count = Six.calculate(state).dice;
+    if (!count) return;
+    const faces = Six.rollDice(count);
+    roll = { initial: faces.slice(), faces, pushed: false, check: null };
+    selected = faces.flatMap((face, i) => face === 6 ? [] : [i]);
+    riskDice = selected.length;
+    update();
+  });
+  const rollResult = el("p", null, "madan-dice-roll-result", play);
+  rollResult.setAttribute("aria-live", "polite");
+  const diceRow = el("div", null, "madan-dice-rolls", play);
+  diceRow.setAttribute("role", "group");
+  diceRow.setAttribute("aria-label", "Würfel für den Push auswählen");
+  const diceButtons = Array.from({ length: Six.MAX_POOL }, (_, index) => button("", "die-" + index, diceRow, () => {
+    if (!roll || roll.pushed || index >= roll.faces.length) return;
+    selected = selected.includes(index) ? selected.filter(i => i !== index) : [...selected, index].sort((a, b) => a - b);
+    riskDice = selected.length;
+    update();
+  }));
+  const riskSlider = Slider.create(doc, play, prefix, {
+    name: "push", label: "Würfel für den Risiko-Push", max: Six.MAX_POOL, value: 0,
+    onInput: value => {
+      if (roll?.pushed) return;
+      const available = availableDice();
+      riskDice = Math.min(available.length, Math.max(0, Math.trunc(value)));
+      selected = available.slice(0, riskDice);
+      update();
+    }
+  }, listen);
+  const pushChance = el("p", null, "madan-dice-push-chance", play);
+  const pushButton = button("Ausgewählte Würfel pushen", "push", play, () => {
+    if (!roll || roll.pushed || selected.length === 0) return;
+    const pushed = Six.push(roll.faces, selected, state.chaos);
+    roll = { ...roll, ...pushed, pushed: true };
+    state.chaos = pushed.chaos;
+    update();
+  });
+  el("p", "Nach dem ersten Wurf kannst du einmal beliebige Würfel auswählen und pushen, auch Sechsen. Nur ausgewählte Ergebnisse werden ersetzt. Nicht ausgewählte Erfolge bleiben; jede neue 1 erhöht Chaos um 1.", "madan-dice-footnote", play);
+
+  const chaosBox = el("fieldset", null, "madan-dice-play", root);
+  el("legend", "Chaos", null, chaosBox);
+  const chaosLabel = el("label", "Aktueller Chaoswert", "madan-dice-label", chaosBox);
+  chaosLabel.setAttribute("for", prefix + "-chaos");
+  const chaosInput = el("input", null, null, chaosBox);
+  chaosInput.id = prefix + "-chaos";
+  chaosInput.type = "number";
+  chaosInput.min = "0";
+  chaosInput.max = String(Six.MAX_CHAOS);
+  chaosInput.step = "1";
+  chaosInput.dataset.control = "chaos";
+  listen(chaosInput, "input", () => {
+    if (roll && !roll.check) return;
+    if (chaosInput.value.trim() === "" || !Number.isFinite(Number(chaosInput.value))) return;
+    state.chaos = Number(chaosInput.value);
+    roll = null;
+    selected = [];
+    update();
+  });
+  listen(chaosInput, "change", () => { chaosInput.value = String(state.chaos); });
+  const chaosDetail = el("p", null, "madan-dice-chaos-detail", chaosBox);
+  const checkButton = button("Chaos mit 1W6 prüfen", "check-chaos", chaosBox, () => {
+    if (!pendingChaos()) return;
+    roll.check = Six.checkChaos(state.chaos);
+    state.chaos = roll.check.chaos;
+    update();
+  });
+  const chaosResult = el("p", null, "madan-dice-chaos-result", chaosBox);
+  chaosResult.setAttribute("aria-live", "polite");
+  el("p", "Nach jedem Push: 1W6 muss Chaos überwürfeln. Bei Erfolg passiert nichts und Chaos bleibt. Bei Gleichstand oder darunter geschieht etwas Schlimmes und Chaos wird 0.", "madan-dice-footnote", chaosBox);
+
+  const comparison = el("details", null, null, root);
+  el("summary", "Erfolgschancen für 0–10 W6 vergleichen", null, comparison);
+  const table = el("table", null, "madan-dice-table", el("div", null, "madan-dice-table-wrap", comparison));
+  el("caption", "Pool nach allen Boni und Abzügen · mindestens eine 6", null, table);
   const header = el("tr", null, null, el("thead", null, null, table));
   for (const label of ["Verbleibende W6", "Erfolg beim ersten Wurf"]) el("th", label, null, header).setAttribute("scope", "col");
   const body = el("tbody", null, null, table);
-  const reset = el("button", "Startwerte wiederherstellen", "madan-dice-example", root);
-  reset.type = "button";
-  listen(reset, "click", () => { state = { ...defaults }; update(); });
+  const reset = button("Startwerte wiederherstellen", "reset", root, () => {
+    if (pendingChaos()) return;
+    state = { ...defaults, chaos: state.chaos };
+    roll = null;
+    selected = [];
+    riskDice = 0;
+    update();
+  });
+  reset.className = "madan-dice-example";
+  el("p", "Chaos wird in dieser geöffneten Rechnerinstanz über neue Proben und das Zurücksetzen der Pool-Einstellungen hinweg fortgeführt. Vor dem Schließen bei Bedarf notieren.", "madan-dice-footnote", root);
 
+  function pendingChaos() { return Boolean(roll?.pushed && !roll.check); }
+  function availableDice() {
+    if (!roll) return Array.from({ length: Six.calculate(state).dice }, (_, i) => i);
+    // Beim Regler zuerst Würfel ohne Erfolg auswählen; einzeln ist jeder Würfel wählbar.
+    return roll.initial.flatMap((face, i) => face === 6 ? [] : [i]).concat(roll.initial.flatMap((face, i) => face === 6 ? [i] : []));
+  }
+  function signed(value, label) { return (value < 0 ? " − " + Math.abs(value) : " + " + value) + " " + label; }
   function update() {
     const outcome = Six.calculate(state);
     state = outcome.state;
-    for (const [name, slider] of Object.entries(sliders)) slider.set(state[name]);
-    const condition = state.zustaende < 0 ? " − " + Math.abs(state.zustaende) + " Zustände (Debuff)" : " + " + state.zustaende + " Zustände" + (state.zustaende > 0 ? " (Buff)" : "");
-    equation.textContent = state.skill + " Skill + " + state.spezialisierung + " Spezialisierung + " + state.ausruestung + " Ausrüstung − " + state.schwierigkeit + " Schwierigkeit" + condition + " = " + outcome.dice + " W6" + (outcome.penalty > outcome.before ? " (auf 0 begrenzt)" : "");
-    requirement.textContent = outcome.possible ? "Mindestens eine 6 besteht die Probe. Die Augenzahlen 1–5 geben keine Erfolge." : "0 verbleibende Würfel: Die Handlung ist nicht machbar.";
+    chart.update(state);
+    const pending = pendingChaos();
+    for (const [name, slider] of Object.entries(sliders)) {
+      slider.set(state[name]);
+      slider.input.disabled = pending;
+      slider.range.disabled = pending;
+    }
+    domain.checked = state.domaene;
+    domain.disabled = pending;
+    equation.textContent = "2 Basis + " + state.skill + " Fertigkeit" + (state.domaene ? " × 2 (Domäne)" : "") + signed(state.ausruestung, "Ausrüstung") + signed(state.zustaende, "Zustände") + " − " + state.schwierigkeit + " Schwierigkeit = " + outcome.raw + " → " + outcome.dice + " W6" + (outcome.capped ? " (Maximum 10)" : outcome.raw < 0 ? " (Minimum 0)" : "");
+    requirement.textContent = outcome.possible ? "Jede 6 gibt einen Erfolg. Mindestens eine 6 besteht die Probe." : "0 verbleibende Würfel: Die Handlung ist nicht machbar; kein Push verfügbar.";
     result.textContent = outcome.possible ? percent(outcome.success) + " Erfolgschance beim ersten Wurf" : "Nicht machbar · 0 W6";
     detail.textContent = outcome.possible ? "Kein Erfolg beim ersten Wurf: " + percent(outcome.failure) : "Es wird kein Wurf ausgeführt.";
+    first.textContent = roll ? "Neue Probe würfeln" : "Pool würfeln";
+    first.disabled = !outcome.possible || pending;
+    reset.disabled = pending;
+    rollResult.textContent = !roll ? "Noch nicht gewürfelt." : "Erster Wurf: " + roll.initial.join(" · ") + " — " + Six.successes(roll.initial) + " Erfolge." + (roll.pushed ? " Push: " + roll.rerolled.join(" · ") + " — insgesamt " + roll.successes + " Erfolge; +" + roll.addedChaos + " Chaos." : " Wähle die Würfel für den Push.");
+    diceRow.hidden = !roll;
+    diceButtons.forEach((node, i) => {
+      const face = roll?.faces[i];
+      node.hidden = face == null;
+      node.textContent = String(face ?? "");
+      node.disabled = !roll || roll.pushed;
+      node.classList.toggle("is-success", face === 6);
+      node.classList.toggle("is-chaos", Boolean(roll?.pushed && roll.selected.includes(i) && face === 1));
+      node.setAttribute("aria-pressed", String(Boolean(roll && !roll.pushed && selected.includes(i))));
+      node.setAttribute("aria-label", "Würfel " + (i + 1) + ": " + (face ?? "") + (roll?.pushed ? ", Endergebnis" : selected.includes(i) ? ", zum Push ausgewählt" : ", wird behalten"));
+    });
+    const available = availableDice();
+    riskDice = Math.min(riskDice, available.length);
+    riskSlider.set(riskDice, available.length);
+    riskSlider.input.disabled = Boolean(roll?.pushed) || !outcome.possible;
+    riskSlider.range.disabled = riskSlider.input.disabled;
+    pushButton.disabled = !roll || roll.pushed || selected.length === 0;
+    if (roll?.pushed) {
+      pushChance.textContent = pending ? "Push abgeschlossen. Jetzt ist die Chaosprüfung fällig." : "Push und Chaosprüfung abgeschlossen.";
+    } else if (riskDice > 0) {
+      const risk = Six.riskChance(riskDice, state.chaos);
+      pushChance.textContent = riskDice + " W6: " + percent(risk.success) + " für mindestens eine 6 beim Push · " + percent(risk.catastrophe) + " für eine schlimme Folge nach der Chaosprüfung.";
+    } else {
+      pushChance.textContent = roll ? "Kein Würfel ausgewählt. Du kannst bis zu " + available.length + " Würfel pushen; nicht ausgewählte Ergebnisse bleiben." : "Wähle bis zu " + available.length + " Würfel für eine Risikovorschau. Würfle den Pool, um anschließend zu pushen.";
+    }
+    chaosInput.value = String(state.chaos);
+    chaosInput.disabled = Boolean(roll && !roll.check);
+    const chaos = Six.chaosChance(state.chaos);
+    chaosDetail.textContent = "Chaos " + state.chaos + ": " + percent(chaos.safe) + " ohne Folge · " + percent(chaos.catastrophe) + " schlimme Folge bei der Prüfung.";
+    checkButton.disabled = !pending;
+    chaosResult.textContent = !roll?.check ? (pending ? "Chaosprüfung ausstehend." : "") : "Chaoswurf " + roll.check.die + " gegen Chaos " + roll.check.before + ": " + (roll.check.safe ? "überwürfelt; nichts geschieht. Chaos bleibt " + roll.check.chaos + "." : "nicht überwürfelt; etwas Schlimmes geschieht. Chaos wurde auf 0 gesetzt.");
     body.textContent = "";
-    const rows = Array.from({ length: 21 }, (_, i) => i);
-    if (outcome.dice > 20) rows.push(outcome.dice);
-    for (const dice of rows) {
+    for (let dice = 0; dice <= Six.MAX_POOL; dice++) {
       const tr = el("tr", null, null, body);
       tr.dataset.pool = String(dice);
-      const selected = dice === outcome.dice;
-      tr.classList.toggle("is-pool", selected);
+      const current = dice === outcome.dice;
+      tr.classList.toggle("is-pool", current);
       el("th", String(dice), null, tr).setAttribute("scope", "row");
       const cell = el("td", dice === 0 ? "Nicht machbar" : percent(Six.chance(dice).success), null, tr);
-      cell.classList.toggle("is-selected", selected);
-      if (selected) cell.setAttribute("aria-current", "true");
+      cell.classList.toggle("is-selected", current);
+      if (current) cell.setAttribute("aria-current", "true");
     }
   }
   update();
   return {
     getState: () => ({ ...state }),
-    setState: input => { state = Six.normalize(input); update(); },
+    getRoll: () => roll ? JSON.parse(JSON.stringify(roll)) : null,
+    setState: input => { if (pendingChaos()) throw new Error("Zuerst die ausstehende Chaosprüfung abschließen."); state = Six.normalize(input); roll = null; selected = []; riskDice = 0; update(); },
     destroy: () => { cleanup.forEach(remove => remove()); root.remove(); }
   };
 }

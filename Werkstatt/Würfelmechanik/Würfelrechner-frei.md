@@ -11,7 +11,7 @@ Ein frei konfigurierbarer Wahrscheinlichkeitsrechner für **Standard-, Fokus- un
 
 Der Rechner ist ein Werkzeug für die noch unfertige [[Werkstatt/Würfelmechanik/Würfelmechanik|Würfelmechanik]]. Seine Startwerte und Auswertungsvarianten sind **Entwürfe zum Testen**.
 
-Dies ist der bisherige Vergleichsrechner mit Fokus als Ersatz für Standardwürfel. Die neue additive Variante mit Erfolg nur auf der 6 steht unter [[Werkstatt/Würfelmechanik/Würfelrechner|W6-Poolrechner]]. Alle Würfelanzahlen lassen sich hier ebenfalls über Schieberegler oder Zahlenfelder einstellen.
+Dies ist der bisherige Vergleichsrechner mit Fokus als Ersatz für Standardwürfel. Die aktuelle Variante mit 2 Basiswürfeln, Domänenverdopplung, maximal 10 W6, Erfolg auf der 6 sowie Risiko-Push und Chaos steht unter [[Werkstatt/Würfelmechanik/Würfelrechner|W6-Poolrechner]]. Alle Würfelanzahlen lassen sich hier ebenfalls über Schieberegler oder Zahlenfelder einstellen.
 
 ```w6-pool
 variante: frei

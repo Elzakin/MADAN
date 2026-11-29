@@ -62,6 +62,44 @@
 .madan-dice .madan-dice-table .is-pool { background: var(--background-secondary); }
 .madan-dice .madan-dice-table .is-selected { background: var(--interactive-accent); color: var(--text-on-accent); }
 .madan-dice .madan-dice-table .is-target { color: var(--text-accent); }
+.madan-dice .madan-dice-play {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  min-width: 0;
+  margin: 0;
+  padding: 1rem;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 0.5rem;
+}
+.madan-dice .madan-dice-play > button { align-self: flex-start; white-space: normal; height: auto; min-height: 2.5rem; }
+.madan-dice .madan-dice-rolls { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.madan-dice .madan-dice-rolls button { width: 2.75rem; height: 2.75rem; font-size: 1.3em; font-weight: 600; }
+.madan-dice .madan-dice-rolls .is-success { color: var(--text-success, var(--text-accent)); border: 2px solid currentColor; opacity: 1; }
+.madan-dice .madan-dice-rolls .is-chaos { color: var(--text-error); border: 2px solid currentColor; opacity: 1; }
+.madan-dice .madan-dice-roll-result,
+.madan-dice .madan-dice-chaos-result { font-weight: 600; overflow-wrap: anywhere; }
+.madan-dice details > summary { cursor: pointer; margin-bottom: 0.75rem; }
+.madan-dice .madan-dice-chart { display: flex; flex-direction: column; gap: 0.75rem; min-width: 0; margin: 0; }
+.madan-dice .madan-dice-chart-heading { font-weight: 600; }
+.madan-dice .madan-dice-chart-legend { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; }
+.madan-dice .madan-dice-chart-key { display: inline-flex; align-items: center; gap: 0.5rem; }
+.madan-dice .madan-dice-chart-swatch { display: inline-block; width: 1.75rem; border-top: 3px solid; }
+.madan-dice .madan-dice-chart .is-without { color: var(--text-accent); stroke: var(--text-accent); }
+.madan-dice .madan-dice-chart .is-with { color: var(--color-green, var(--text-normal)); stroke: var(--color-green, var(--text-normal)); }
+.madan-dice .madan-dice-chart-swatch.is-without { border-top-style: dashed; }
+.madan-dice .madan-dice-chart-plot { width: 100%; min-width: 0; }
+.madan-dice .madan-dice-chart-plot svg { display: block; width: 100%; height: 280px; overflow: visible; }
+.madan-dice .madan-dice-chart-label { fill: var(--text-muted); font-family: inherit; font-size: 12px; }
+.madan-dice .madan-dice-chart-grid { stroke: var(--background-modifier-border); stroke-width: 1; }
+.madan-dice .madan-dice-chart-reference { stroke: var(--text-faint, var(--text-muted)); stroke-width: 1; }
+.madan-dice .madan-dice-chart-line { stroke-width: 2.5; stroke-linejoin: round; }
+.madan-dice .madan-dice-chart-line.is-without { stroke-dasharray: 6 4; }
+.madan-dice .madan-dice-chart-mark { fill: var(--background-primary, var(--background-secondary)); stroke-width: 2; }
+.madan-dice .madan-dice-chart-hit { fill: transparent; cursor: crosshair; }
+.madan-dice .madan-dice-chart-inspect { display: flex; align-items: center; flex-wrap: wrap; gap: 0.5rem 1rem; }
+.madan-dice .madan-dice-chart-inspect select { min-width: 4rem; }
+.madan-dice .madan-dice-chart-readout { font-variant-numeric: tabular-nums; }
 @media (max-width: 480px) {
   .madan-dice .madan-dice-controls { grid-template-columns: minmax(0, 1fr); }
   .madan-dice .madan-dice-table th,
@@ -69,6 +107,7 @@
   .madan-dice .madan-dice-detail { overflow-wrap: anywhere; }
 }
 @media (pointer: coarse) {
+  .madan-dice .madan-dice-chart-inspect select { min-height: 44px; }
   .madan-dice .madan-dice-slider-row input,
   .madan-dice .madan-dice-target button,
   .madan-dice .madan-dice-check,

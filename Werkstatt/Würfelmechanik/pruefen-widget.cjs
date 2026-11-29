@@ -37,7 +37,7 @@ class Element {
   removeEventListener(type, callback) { this.listeners.get(type)?.delete(callback); }
   dispatch(type) { for (const callback of this.listeners.get(type) || []) callback({ target: this, type }); }
 }
-const doc = { createElement: tag => new Element(tag, doc) };
+const doc = { createElement: tag => new Element(tag, doc), createElementNS: (_, tag) => new Element(tag, doc) };
 const nodes = root => [root, ...root.children.flatMap(nodes)];
 const find = (root, predicate) => nodes(root).find(predicate);
 const control = (root, name) => find(root, node => node.dataset.control === name);
@@ -103,66 +103,146 @@ assert.equal(second.children.length, 0);
 widget.destroy();
 assert.equal(host.children.length, 0);
 
-// Neue additive Ansicht über denselben Einstieg wie in Obsidian.
+// Neue Sechser-Ansicht über denselben Einstieg wie in Obsidian.
 const sixHost = doc.createElement("main");
-const sixWidget = Widget.mount(sixHost, { variante: "sechser", skill: 5, spezialisierung: 5 });
+const sixWidget = Widget.mount(sixHost, { variante: "sechser", skill: 5, domaene: true });
 const sixResult = () => textOf(sixHost, "madan-dice-result");
+const action = name => find(sixHost, node => node.dataset.action === name);
+const graphAxis = name => find(sixHost, node => node.dataset.chartAxis === name);
 function sixInput(name, value, isSlider = false) {
   const node = isSlider ? slider(sixHost, name) : control(sixHost, name);
   node.value = String(value);
   node.dispatch("input");
 }
-assert.equal(sixResult(), "83,85 % Erfolgschance beim ersten Wurf");
-assert.equal(nodes(sixHost).filter(node => node.type === "range").length, 5);
-assert.equal(control(sixHost, "pool"), undefined);
-assert.equal(control(sixHost, "fokus"), undefined);
-assert.equal(control(sixHost, "risiko_aktiv"), undefined);
-assert.equal(slider(sixHost, "skill").min, "1");
-assert.equal(control(sixHost, "skill").min, "1");
-for (const name of ["ausruestung", "schwierigkeit", "zustaende"]) {
-  assert.equal(slider(sixHost, name).max, "10");
-  assert.equal(control(sixHost, name).max, "10");
+function sixToggle(name, value) {
+  const node = control(sixHost, name);
+  node.checked = value;
+  node.dispatch("change");
 }
-assert.equal(slider(sixHost, "zustaende").min, "-10");
-assert.equal(control(sixHost, "zustaende").min, "-10");
-sixInput("ausruestung", 2, true);
-sixInput("schwierigkeit", 3);
-sixInput("zustaende", -1, true);
-assert.equal(sixResult(), "76,74 % Erfolgschance beim ersten Wurf");
-assert.equal(control(sixHost, "ausruestung").value, "2");
-assert.equal(slider(sixHost, "schwierigkeit").value, "3");
-assert.match(textOf(sixHost, "madan-dice-equation"), /5 Skill \+ 5 Spezialisierung \+ 2 Ausrüstung − 3 Schwierigkeit − 1 Zustände \(Debuff\) = 8 W6/);
-assert.equal(find(sixHost, node => node.getAttribute("aria-current") === "true").parent.dataset.pool, "8");
-sixInput("zustaende", 1);
-assert.equal(slider(sixHost, "zustaende").value, "1");
+function withDice(faces, callback) {
+  const original = Math.random;
+  let index = 0;
+  Math.random = () => { assert.ok(index < faces.length, "Zu viele Zufallszahlen angefordert"); return (faces[index++] - 0.5) / 6; };
+  try { callback(); assert.equal(index, faces.length); }
+  finally { Math.random = original; }
+}
 assert.equal(sixResult(), "83,85 % Erfolgschance beim ersten Wurf");
-assert.match(textOf(sixHost, "madan-dice-equation"), /\+ 1 Zustände \(Buff\) = 10 W6/);
-sixInput("zustaende", -999);
-assert.equal(slider(sixHost, "zustaende").value, "-10");
-sixInput("schwierigkeit", 30, true);
-assert.equal(control(sixHost, "schwierigkeit").value, "10");
+assert.equal(graphAxis("skill").getAttribute("aria-pressed"), "true");
+assert.match(textOf(sixHost, "madan-dice-chart-readout"), /Fertigkeitsstufe 5: ohne Domäne 72,09 % \(7 W6\), mit Domäne 83,85 % \(10 W6\)/);
+assert.equal(nodes(sixHost).filter(node => node.tagName === "polyline").length, 2);
+graphAxis("schwierigkeit").dispatch("click");
+assert.equal(graphAxis("schwierigkeit").getAttribute("aria-pressed"), "true");
+assert.equal(nodes(sixHost).filter(node => node.dataset.graphX != null).length, 11);
+control(sixHost, "graph-point").value = "4";
+control(sixHost, "graph-point").dispatch("change");
+assert.match(textOf(sixHost, "madan-dice-chart-readout"), /Schwierigkeit 4: ohne Domäne 42,13 % \(3 W6\), mit Domäne 76,74 % \(8 W6\)/);
+assert.equal(sixWidget.getState().schwierigkeit, 0); // Reines Erkunden ändert die Probe nicht.
+graphAxis("bonus").dispatch("click");
+assert.equal(nodes(sixHost).filter(node => node.dataset.graphX != null).length, 41);
+control(sixHost, "graph-point").value = "-20";
+control(sixHost, "graph-point").dispatch("change");
+assert.match(textOf(sixHost, "madan-dice-chart-readout"), /ohne Domäne 0 % \(0 W6\), mit Domäne 0 % \(0 W6\)/);
+graphAxis("skill").dispatch("click");
+assert.equal(nodes(sixHost).filter(node => node.type === "range").length, 5);
+assert.equal(control(sixHost, "spezialisierung"), undefined);
+assert.equal(control(sixHost, "pool"), undefined);
+assert.equal(slider(sixHost, "skill").min, "0");
+assert.equal(control(sixHost, "skill").min, "0");
+assert.equal(control(sixHost, "ausruestung").min, "-10");
+assert.equal(control(sixHost, "ausruestung").max, "10");
+assert.equal(control(sixHost, "zustaende").min, "-10");
+sixInput("schwierigkeit", 4);
+assert.equal(sixResult(), "76,74 % Erfolgschance beim ersten Wurf");
+assert.match(textOf(sixHost, "madan-dice-equation"), /2 Basis \+ 5 Fertigkeit × 2 \(Domäne\).*− 4 Schwierigkeit = 8 → 8 W6/);
+assert.equal(find(sixHost, node => node.getAttribute("aria-current") === "true").parent.dataset.pool, "8");
+sixInput("ausruestung", 2, true);
+assert.equal(control(sixHost, "ausruestung").value, "2");
+assert.equal(sixResult(), "83,85 % Erfolgschance beim ersten Wurf");
+sixToggle("domaene", false);
+assert.equal(sixResult(), "59,81 % Erfolgschance beim ersten Wurf");
+sixInput("skill", -4);
+assert.equal(slider(sixHost, "skill").value, "0");
 assert.equal(sixResult(), "Nicht machbar · 0 W6");
-assert.match(textOf(sixHost, "madan-dice-requirement"), /nicht machbar/);
+assert.equal(action("roll").disabled, true);
+action("roll").dispatch("click");
+assert.equal(sixWidget.getRoll(), null);
 sixInput("skill", 999);
 assert.equal(control(sixHost, "skill").value, "5");
-sixInput("skill", -4);
-assert.equal(slider(sixHost, "skill").value, "1");
 sixInput("skill", "");
-assert.equal(sixWidget.getState().skill, 1);
 control(sixHost, "skill").dispatch("change");
-assert.equal(control(sixHost, "skill").value, "1");
-find(sixHost, node => node.classList.contains("madan-dice-example")).dispatch("click");
+assert.equal(control(sixHost, "skill").value, "5");
+sixInput("zustaende", -999);
+assert.equal(slider(sixHost, "zustaende").value, "-10");
+action("reset").dispatch("click");
 assert.equal(sixResult(), "83,85 % Erfolgschance beim ersten Wurf");
-sixWidget.setState({ skill: 5, spezialisierung: 5, ausruestung: 999, zustaende: 999 });
+sixWidget.setState({ skill: 5, domaene: true, ausruestung: 999, zustaende: 999 });
 assert.equal(control(sixHost, "ausruestung").value, "10");
-assert.equal(slider(sixHost, "zustaende").value, "10");
-assert.equal(find(sixHost, node => node.getAttribute("aria-current") === "true").parent.dataset.pool, "30");
+assert.equal(find(sixHost, node => node.getAttribute("aria-current") === "true").parent.dataset.pool, "10");
+assert.equal(nodes(sixHost).filter(node => node.dataset.pool != null).length, 11);
+
+// Vollständiger Ablauf: Ergebnisse sehen, frei wählen, Push, Chaosprüfung.
+sixWidget.setState({ skill: 2, chaos: 2 });
+assert.equal(action("push").disabled, true);
+sixInput("push", 4);
+assert.match(textOf(sixHost, "madan-dice-push-chance"), /4 W6/);
+withDice([6, 2, 1, 4], () => action("roll").dispatch("click"));
+assert.deepEqual(sixWidget.getRoll().initial, [6, 2, 1, 4]);
+assert.equal(sixWidget.getState().chaos, 2); // Die erste 1 erhöht Chaos nicht.
+assert.equal(slider(sixHost, "push").max, "4");
+assert.equal(control(sixHost, "push").value, "3");
+assert.equal(action("die-0").disabled, false); // Auch eine 6 darf ausgewählt werden.
+assert.equal(action("die-0").getAttribute("aria-pressed"), "false");
+action("die-0").dispatch("click");
+assert.equal(control(sixHost, "push").value, "4");
+action("die-0").dispatch("click");
+sixInput("push", 2, true);
+assert.equal(action("die-1").getAttribute("aria-pressed"), "true");
+assert.equal(action("die-2").getAttribute("aria-pressed"), "true");
+withDice([6, 1], () => action("push").dispatch("click"));
+assert.deepEqual(sixWidget.getRoll().faces, [6, 6, 1, 4]);
+assert.equal(sixWidget.getRoll().successes, 2);
+assert.equal(sixWidget.getState().chaos, 3);
+assert.equal(action("roll").disabled, true);
+assert.equal(action("reset").disabled, true);
+assert.equal(control(sixHost, "skill").disabled, true);
+assert.equal(control(sixHost, "chaos").disabled, true);
+assert.equal(action("check-chaos").disabled, false);
+graphAxis("schwierigkeit").dispatch("click");
+assert.equal(sixWidget.getState().chaos, 3); // Graph auch während der Prüfung benutzbar.
+assert.deepEqual(sixWidget.getRoll().faces, [6, 6, 1, 4]);
+assert.throws(() => sixWidget.setState({}), /Chaosprüfung/);
+action("roll").dispatch("click");
+action("reset").dispatch("click");
+action("push").dispatch("click");
+assert.equal(sixWidget.getState().chaos, 3); // Keine Umgehung/zweiter Push.
+withDice([4], () => action("check-chaos").dispatch("click"));
+assert.equal(sixWidget.getState().chaos, 3);
+assert.match(textOf(sixHost, "madan-dice-chaos-result"), /Chaos bleibt 3/);
+assert.equal(action("check-chaos").disabled, true);
+action("check-chaos").dispatch("click");
+assert.equal(sixWidget.getState().chaos, 3);
+withDice([6, 6, 6, 6], () => action("roll").dispatch("click"));
+assert.equal(sixWidget.getState().chaos, 3);
+assert.equal(control(sixHost, "push").value, "0");
+assert.equal(action("push").disabled, true);
+action("die-0").dispatch("click");
+withDice([1], () => action("push").dispatch("click"));
+assert.equal(sixWidget.getRoll().successes, 3); // Neu geworfene 6 ersetzt, andere behalten.
+assert.equal(sixWidget.getState().chaos, 4);
+withDice([4], () => action("check-chaos").dispatch("click"));
+assert.equal(sixWidget.getState().chaos, 0); // Gleichstand ist ein Fehlschlag.
+assert.match(textOf(sixHost, "madan-dice-chaos-result"), /etwas Schlimmes.*auf 0/);
+sixInput("chaos", 7);
+assert.match(textOf(sixHost, "madan-dice-chaos-detail"), /100 % schlimme Folge/);
+action("reset").dispatch("click");
+assert.equal(sixWidget.getState().chaos, 7); // Pool-Reset löscht keinen fortlaufenden Wert.
+assert.equal(sixWidget.getState().skill, 5);
 const peerHost = doc.createElement("main");
-const peer = Widget.mount(peerHost, { variante: "sechser", skill: 1, spezialisierung: 0 });
+const peer = Widget.mount(peerHost, { variante: "sechser", skill: 0 });
 const combinedIds = nodes(sixHost).concat(nodes(peerHost)).filter(node => node.id).map(node => node.id);
 assert.equal(new Set(combinedIds).size, combinedIds.length);
-assert.equal(peer.getState().skill, 1);
-assert.equal(sixWidget.getState().skill, 5);
+assert.equal(peer.getState().chaos, 0);
+assert.equal(sixWidget.getState().chaos, 7);
 const oldSlider = slider(sixHost, "skill");
 sixWidget.destroy();
 oldSlider.value = "2";
@@ -171,6 +251,6 @@ assert.equal(sixWidget.getState().skill, 5);
 assert.equal(sixHost.children.length, 0);
 peer.destroy();
 assert.throws(() => Widget.mount(doc.createElement("main"), { variante: "unbekannt" }), /Variante/);
-console.log("18 Seitenfelder, globale C-Wertung, Moduswechsel, Fokus-Ersatz, geschützte Risiken und Eingabefehler geprüft.");
-console.log("Additive Sechser-Variante, synchrone Regler/Zahlenfelder, Buffs/Debuffs, Mindestskill, Nullpool und Eingabegrenzen geprüft.");
+console.log("Freier Vergleichsrechner: Seitenfelder, C-Wertung, Modi, Fokus, Risiken und Eingabefehler geprüft.");
+console.log("Sechser-Rechner: Basis/Skill/Domäne, 0–10-Grenzen, freie Auswahl, erhaltende/ersetzende Pushes und vollständiger Chaosablauf geprüft.");
 console.log("Mehrere Rechner, eindeutige Labels und Entfernen der Ereignisse geprüft; keine visuelle Layout-Prüfung.");

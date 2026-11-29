@@ -1,9 +1,9 @@
 {
   "id": "madan-wuerfel",
   "name": "W6-Poolrechner",
-  "version": "2.1.2",
+  "version": "2.3.0",
   "minAppVersion": "1.4.10",
-  "description": "W6-Poolrechner mit Schiebereglern: additive Skill- und Spezialisierungswürfel mit Erfolg auf der 6 sowie frei konfigurierbare Vergleichsmodelle.",
+  "description": "W6-Poolrechner mit Domänenvergleich als Graph, 2 Basiswürfeln, maximal 10 W6, Risiko-Push und fortlaufendem Chaos sowie frei konfigurierbaren Vergleichsmodellen.",
   "author": "Projekt Madan",
   "isDesktopOnly": false
 }
