@@ -17,6 +17,7 @@ Hier können Nah- und Fernkampfwaffen gesammelt werden. Sturmgewehr und Blaster 
 - [[Regelwerk/Ausrüstung/Waffen/Schrotflinten/Schrotflinten|Schrotflinten]]
 - [[Regelwerk/Ausrüstung/Waffen/Mechanische Waffen/Mechanische Waffen|Mechanische Waffen]]
 - [[Regelwerk/Ausrüstung/Waffen/Nahkampfwaffen/Nahkampfwaffen|Nahkampfwaffen]]
+- [[Regelwerk/Ausrüstung/Waffen/Wurfwaffen/Wurfwaffen|Wurfwaffen]]
 
 ## Eigenschaften und Modifikationen
 
