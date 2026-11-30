@@ -1,3 +1,6 @@
+---
+status: idee
+---
 # Projekt Madan
 
 Willkommen im Arbeitsvault. Starte bei [[Einstieg/Einstieg]].

@@ -1,4 +1,6 @@
 .theme-light {
+  --madan-status-idea: #705b18;
+  --madan-status-idea-background: #fff0b8;
   --madan-status-todo: #707681;
   --madan-status-working: #287f88;
   --madan-status-review: #b44755;
@@ -6,10 +8,18 @@
 }
 
 .theme-dark {
+  --madan-status-idea: #fff0b8;
+  --madan-status-idea-background: transparent;
   --madan-status-todo: #a6abb4;
   --madan-status-working: #63c4c8;
   --madan-status-review: #ef8490;
   --madan-status-done: #a9cdb7;
+}
+
+.nav-file-title[data-madan-status="idee"] .nav-file-title-content,
+.nav-folder-title[data-madan-status="idee"] .nav-folder-title-content {
+  color: var(--madan-status-idea);
+  background-color: var(--madan-status-idea-background);
 }
 
 .nav-file-title[data-madan-status="to-do"] .nav-file-title-content,

@@ -4,6 +4,7 @@ topic: Skills, Action-Skills und Spezialisierungen
 source-file: "[[Archiv/Quellen/Discord/Unbekannt.txt]]"
 chapter: 2
 subchapter: 0
+status: idee
 ---
 
 # Skill-System – Auswertung des Chatverlaufs

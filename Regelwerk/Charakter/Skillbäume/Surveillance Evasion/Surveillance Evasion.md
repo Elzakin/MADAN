@@ -46,4 +46,4 @@ Die Canvas-Datei zeigt nur die offene Tier-Struktur. Sie enthält keine zusätzl
 
 ## Quellen
 
-- [[Regelwerk/Charakter/Fertigkeiten/Stealth]]
+- [[Regelwerk/Charakter/Fertigkeiten/Stealth#Surveillance Evasion|Stealth: Surveillance Evasion]]

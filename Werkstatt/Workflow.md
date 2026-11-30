@@ -1,8 +1,8 @@
 ---
-
 kanban-plugin: board
 chapter: 7
 subchapter: 0
+status: idee
 ---
 
 ## 

@@ -1,6 +1,7 @@
 ---
 chapter: 3
 subchapter: 0
+status: idee
 ---
 
 # Kulturen und Gesellschaften

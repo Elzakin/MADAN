@@ -1,3 +1,6 @@
+---
+status: idee
+---
 # Projekt Madan
 
 Projekt Madan verbindet ein spielbares Pen-&-Paper-Regelwerk mit einem dazugehörigen Universum. Inhalte führen von Übersichten zu ausführlichen Einzeleinträgen.

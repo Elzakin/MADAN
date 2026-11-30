@@ -27,5 +27,12 @@
     "lucideIconPackType": "native",
     "debugMode": false,
     "useInternalPlugins": false
-  }
+  },
+  "Regelwerk/Ausrüstung/Waffen/Pistolen": "LiCrosshair",
+  "Regelwerk/Ausrüstung/Waffen/Sturmgewehre": "LiCrosshair",
+  "Regelwerk/Ausrüstung/Waffen/SMGs": "LiCrosshair",
+  "Regelwerk/Ausrüstung/Waffen/Scharfschützengewehre": "LiCrosshair",
+  "Regelwerk/Ausrüstung/Waffen/Schrotflinten": "LiCrosshair",
+  "Regelwerk/Ausrüstung/Waffen/Mechanische Waffen": "🏹",
+  "Regelwerk/Ausrüstung/Waffen/Nahkampfwaffen": "LiSword"
 }

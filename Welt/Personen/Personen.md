@@ -1,6 +1,7 @@
 ---
 chapter: 5
 subchapter: 0
+status: idee
 ---
 
 # Personen

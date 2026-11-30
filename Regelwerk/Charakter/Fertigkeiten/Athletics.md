@@ -19,7 +19,7 @@ Athletics deckt ohne Domain gewöhnliches Laufen, Springen, Klettern, Schwimmen,
 
 Komplexe Körperkontrolle, Turnen, kontrollierte Stürze, Parkour und extremes Balancieren.
 
-### Endurance
+### Endurance 
 
 Lang anhaltende Belastung, Erschöpfungsresistenz, Gewaltmärsche und körperliches Durchhalten.
 

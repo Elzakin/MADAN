@@ -1,3 +1,6 @@
+---
+status: idee
+---
 # Arbeitsregeln für den TTRPG-Vault
 
 ## Sprache und Git
@@ -6,6 +9,13 @@
 - Bewahre Originalquellen in ihrer jeweiligen Originalsprache unverändert auf.
 - Formuliere Git-Commit-Nachrichten auf Englisch.
 - Erstelle Commits ausschließlich auf ausdrücklichen Auftrag des Nutzers.
+
+## Schreibstil
+
+- Lies [VORLAGEN.md](VORLAGEN.md), wenn du Regeln, Ausrüstung, Fähigkeiten, Skillbäume oder Zustände anlegst oder umformulierst.
+- Formuliere Regeln direkt. Streiche Füllwörter, Wiederholungen und entbehrliche Überschriften. Erhalte alle regelrelevanten Angaben.
+- Setze optionale Tipps, Beispiele und Zusatzhinweise in Obsidian-Infoboxen. Regelwirkung und Voraussetzungen gehören in den Haupttext.
+- Trage die Kategorie einer Notiz in `category` ein. Setze Links im Text, wenn das Ziel eine Regel erklärt, eine Quelle belegt oder der Navigation dient. Lass Rücklinks weg, die nur die Kategorie wiederholen.
 
 ## Vollständigkeit und Quellentreue
 
@@ -48,7 +58,9 @@
 
 ## Arbeitsstand der Notizen
 
-- Verwende für `status` ausschließlich `to do`, `in arbeit`, `abzustimmen` und `abgeschlossen`.
+- Verwende für `status` ausschließlich `idee`, `to do`, `in arbeit`, `abzustimmen` und `abgeschlossen`.
+- Setze neue aktive Notizen auf `status: idee`, sofern kein anderer Arbeitsstand vorgegeben ist.
+- `idee`: Ein erster Einfall zur späteren Prüfung.
 - `to do`: Das Thema ist noch nicht als gemeinsame Arbeitsgrundlage übernommen. `in arbeit`: Der Inhalt wird entwickelt. `abzustimmen`: Ein konkreter Entwurf oder eine Entscheidung liegt zur gemeinsamen Klärung vor. `abgeschlossen`: Der bisherige Stand wurde gemeinsam abgestimmt; offene Erweiterungen bleiben im Inhalt sichtbar und können den Arbeitsstand später wieder öffnen.
 - Überführe frühere Werte so: `vorschlag` → `to do`, `entwurf` → `in arbeit`, `abgestimmter entwurf` → `abgeschlossen`. Setze `abgeschlossen` bei neuen Entscheidungen erst nach ausdrücklicher gemeinsamer Klärung.
 - Nutze einen Arbeitsstand pro Notiz. Halte den Stand einzelner Domains, Quellenbezug, Lücken und offene Fragen im Inhalt fest.

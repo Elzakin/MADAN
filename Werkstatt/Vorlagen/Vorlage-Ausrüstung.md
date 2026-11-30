@@ -1,6 +1,6 @@
 ---
 type: equipment-template
-status: in arbeit
+status: idee
 sources: []
 chapter: 2
 subchapter: 0

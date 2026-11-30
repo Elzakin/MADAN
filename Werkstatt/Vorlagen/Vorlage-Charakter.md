@@ -1,6 +1,6 @@
 ---
 type: character-template
-status: in arbeit
+status: idee
 sources: []
 chapter: 3
 subchapter: 0

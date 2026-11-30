@@ -1,7 +1,8 @@
 ---
 type: rule-extraction
 status: in arbeit
-sources: ["[[Archiv/Quellen/Google-Docs/Projekt-Madan-Quelltranskription]]"]
+sources:
+  - "[[Archiv/Quellen/Google-Docs/Projekt-Madan-Quelltranskription]]"
 chapter: 2
 subchapter: 0
 ---

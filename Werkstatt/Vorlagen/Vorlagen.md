@@ -1,6 +1,7 @@
 ---
 chapter: 5
 subchapter: 0
+status: idee
 ---
 
 # Vorlagen
@@ -15,4 +16,5 @@ subchapter: 0
 - [[Vorlage-Widerspruch]]
 - [[Vorlage-Entscheidung]]
 - [[Vorlage-Skillbaum]]
+- [[Werkstatt/Vorlagen/Skill Tree Design|Skill Tree Design]]
 - [[Vorlage-Zustand]]

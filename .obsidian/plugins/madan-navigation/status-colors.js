@@ -2,6 +2,7 @@
 const { metadataFor } = require("./ordering.js");
 
 const statusNames = {
+  "idee": "idee",
   "to do": "to-do",
   "in arbeit": "in-arbeit",
   "abzustimmen": "abzustimmen",

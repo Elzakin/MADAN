@@ -1,3 +1,6 @@
+---
+status: idee
+---
 # Eigenes TTRPG – Arbeitsvault
 
 Dieser Vault sammelt das Regelwerk, die Spielwelt und die quellengebundenen Auswertungen für Projekt Madan. Der Einstieg in die sortierte Ablage ist [[Einstieg/Einstieg]].

@@ -1,6 +1,7 @@
 ---
 chapter: 6
 subchapter: 0
+status: idee
 ---
 
 # Widerspruchsübersicht

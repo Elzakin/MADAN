@@ -3,6 +3,7 @@
     {
       "name": "status",
       "options": [
+        "idee",
         "to do",
         "in arbeit",
         "abzustimmen",

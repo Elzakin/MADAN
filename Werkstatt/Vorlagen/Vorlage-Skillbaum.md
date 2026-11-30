@@ -1,6 +1,6 @@
 ---
 type: skilltree
-status: to do
+status: idee
 chapter: 5
 subchapter: 11
 ---
@@ -11,9 +11,15 @@ subchapter: 11
 
 ## Thematische Ausrichtung
 
+Spielidentität, Stärken, Schwächen und Verhältnis von Active zu Passive.
+
 ## Allgemeine Voraussetzungen
 
+Übergeordneter Skillbaum oder Grundfertigkeit, Erwerb und Progression. Offene Werte und Zuordnungen als TBD kennzeichnen.
+
 ## Besondere Mechaniken
+
+Zustände, Equipment-Tags, Spielablauf, Synergien und Gegenmaßnahmen. Die Leitfragen stehen in [[Werkstatt/Vorlagen/Skill Tree Design]].
 
 ## Canvas
 
@@ -32,6 +38,10 @@ subchapter: 11
 ## Querverweise
 
 ## Entwicklungsnotizen
+
+- Designentscheidungen, Ideen und offene Fragen
+- Kombinationen, Aktionsökonomie und Balancing
+- Einzelskills mit [[Werkstatt/Vorlagen/Vorlage-Aktion-Fähigkeit]] dokumentieren
 
 ## Quellen
 

@@ -1,6 +1,7 @@
 ---
 chapter: 4
 subchapter: 0
+status: idee
 ---
 
 # Glossar

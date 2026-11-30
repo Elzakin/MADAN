@@ -14,6 +14,20 @@ module.exports = class MadanNavigation extends Plugin {
       this.removePatches();
     });
     this.app.workspace.onLayoutReady(() => this.refresh());
+    this.registerEvent(this.app.vault.on("create", file => {
+      if (file.extension !== "md" || file.path.startsWith("Archiv/Quellen/")) return;
+      setTimeout(async () => {
+        if (!this.active || file.path.startsWith("Archiv/Quellen/") ||
+            this.app.vault.getAbstractFileByPath(file.path) !== file) return;
+        try {
+          await this.app.fileManager.processFrontMatter(file, properties => {
+            if (!Object.hasOwn(properties, "status")) properties.status = "idee";
+          });
+        } catch (error) {
+          console.error("Madan Navigation: Startstatus konnte nicht gesetzt werden.", error);
+        }
+      }, 200);
+    }));
     this.registerEvent(this.app.workspace.on("layout-change", () => this.refresh()));
     const metadata = this.app.metadataCache;
     if (metadata?.on) {
