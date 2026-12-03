@@ -25,4 +25,4 @@ Die Formeln für Stabilität / Ausdauer, Bewegung und aktive Fähigkeitenplätze
 
 Die früheren Formeln aus dem DOCX (unter anderem Vitalität × 5 pro Verletzung, doppelte Willenskraft für Psyche und doppelter Körper für Stabilität) bleiben in [[Werkstatt/Auswertungen/Auswertung-Charaktererschaffung#Abgeleitete Werte|der Quellenextraktion]] dokumentiert. Dort steht auch die bisherige Ausweichen-Formel `1 + Ausweichen-Bonus`, für die im neuen Entwurf noch keine Änderung festgelegt wurde.
 
-Inhaltlicher Stand: Arbeitsgespräch vom 24. November 2026. Am 25. November 2026 als Sekundärwerte mit eigenen Einträgen erfasst; siehe auch [[Werkstatt/Widersprüche/Widersprüche#W-015|W-015]].
+Inhaltlicher Stand: Entwurfsstand vom 24. November 2026. Am 25. November 2026 als Sekundärwerte mit eigenen Einträgen erfasst; siehe auch [[Werkstatt/Widersprüche/Widersprüche#W-015|W-015]].

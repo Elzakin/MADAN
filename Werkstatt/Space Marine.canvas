@@ -1,0 +1,500 @@
+{
+  "nodes": [
+    {
+      "id": "titel",
+      "type": "text",
+      "x": 150,
+      "y": -150,
+      "width": 1310,
+      "height": 100,
+      "text": "# Space Marine\nVersion 0.3 · Freischaltung: Shoot 3 und Defend 3\nReihen zeigen nur TP-Kosten. Weitere Zugänge über Verbindungen; Upgrades brauchen ihre Basisfähigkeit."
+    },
+    {
+      "id": "talent-0",
+      "type": "text",
+      "x": 150,
+      "y": 0,
+      "width": 290,
+      "height": 300,
+      "color": "#356ca5",
+      "text": "![[Werkstatt/Talente/Suppressive Fire#^karte]]"
+    },
+    {
+      "id": "talent-1",
+      "type": "text",
+      "x": 490,
+      "y": 0,
+      "width": 290,
+      "height": 300,
+      "color": "#356ca5",
+      "text": "![[Werkstatt/Talente/Assault Advance#^karte]]"
+    },
+    {
+      "id": "talent-2",
+      "type": "text",
+      "x": 830,
+      "y": 0,
+      "width": 290,
+      "height": 300,
+      "color": "#356ca5",
+      "text": "![[Werkstatt/Talente/Brace for Impact#^karte]]"
+    },
+    {
+      "id": "talent-3",
+      "type": "text",
+      "x": 1170,
+      "y": 0,
+      "width": 290,
+      "height": 300,
+      "color": "#2f7d58",
+      "text": "![[Werkstatt/Talente/Combat Reload#^karte]]"
+    },
+    {
+      "id": "reihenwerte-1",
+      "type": "text",
+      "x": 0,
+      "y": 95,
+      "width": 120,
+      "height": 115,
+      "text": "**1 TP**"
+    },
+    {
+      "id": "talent-4",
+      "type": "text",
+      "x": 150,
+      "y": 325,
+      "width": 290,
+      "height": 300,
+      "color": "#356ca5",
+      "text": "![[Werkstatt/Talente/Overwatch#^karte]]"
+    },
+    {
+      "id": "talent-5",
+      "type": "text",
+      "x": 490,
+      "y": 325,
+      "width": 290,
+      "height": 300,
+      "color": "#2f7d58",
+      "text": "![[Werkstatt/Talente/Pinning Fire#^karte]]"
+    },
+    {
+      "id": "talent-6",
+      "type": "text",
+      "x": 830,
+      "y": 325,
+      "width": 290,
+      "height": 300,
+      "color": "#2f7d58",
+      "text": "![[Werkstatt/Talente/Armor Discipline#^karte]]"
+    },
+    {
+      "id": "talent-7",
+      "type": "text",
+      "x": 1170,
+      "y": 325,
+      "width": 290,
+      "height": 300,
+      "color": "#2f7d58",
+      "text": "![[Werkstatt/Talente/Close Quarters#^karte]]"
+    },
+    {
+      "id": "reihenwerte-2",
+      "type": "text",
+      "x": 0,
+      "y": 420,
+      "width": 120,
+      "height": 115,
+      "text": "**2 TP**"
+    },
+    {
+      "id": "talent-8",
+      "type": "text",
+      "x": 150,
+      "y": 650,
+      "width": 290,
+      "height": 300,
+      "color": "#2f7d58",
+      "text": "![[Werkstatt/Talente/Kill Zone#^karte]]"
+    },
+    {
+      "id": "talent-9",
+      "type": "text",
+      "x": 490,
+      "y": 650,
+      "width": 290,
+      "height": 300,
+      "color": "#356ca5",
+      "text": "![[Werkstatt/Talente/Breach and Clear#^karte]]"
+    },
+    {
+      "id": "talent-10",
+      "type": "text",
+      "x": 830,
+      "y": 650,
+      "width": 290,
+      "height": 300,
+      "color": "#356ca5",
+      "text": "![[Werkstatt/Talente/Shoulder Charge#^karte]]"
+    },
+    {
+      "id": "talent-11",
+      "type": "text",
+      "x": 1170,
+      "y": 650,
+      "width": 290,
+      "height": 300,
+      "color": "#2f7d58",
+      "text": "![[Werkstatt/Talente/Steady Aim#^karte]]"
+    },
+    {
+      "id": "reihenwerte-3",
+      "type": "text",
+      "x": 0,
+      "y": 745,
+      "width": 120,
+      "height": 115,
+      "text": "**3 TP**"
+    },
+    {
+      "id": "talent-12",
+      "type": "text",
+      "x": 150,
+      "y": 975,
+      "width": 290,
+      "height": 300,
+      "color": "#2f7d58",
+      "text": "![[Werkstatt/Talente/Walking Barrage#^karte]]"
+    },
+    {
+      "id": "talent-13",
+      "type": "text",
+      "x": 490,
+      "y": 975,
+      "width": 290,
+      "height": 300,
+      "color": "#2f7d58",
+      "text": "![[Werkstatt/Talente/Reactive Plating#^karte]]"
+    },
+    {
+      "id": "talent-14",
+      "type": "text",
+      "x": 830,
+      "y": 975,
+      "width": 290,
+      "height": 300,
+      "color": "#2f7d58",
+      "text": "![[Werkstatt/Talente/Unstoppable#^karte]]"
+    },
+    {
+      "id": "talent-15",
+      "type": "text",
+      "x": 1170,
+      "y": 975,
+      "width": 290,
+      "height": 300,
+      "color": "#2f7d58",
+      "text": "![[Werkstatt/Talente/Combat Rhythm#^karte]]"
+    },
+    {
+      "id": "reihenwerte-4",
+      "type": "text",
+      "x": 0,
+      "y": 1070,
+      "width": 120,
+      "height": 115,
+      "text": "**4 TP**"
+    },
+    {
+      "id": "talent-16",
+      "type": "text",
+      "x": 150,
+      "y": 1300,
+      "width": 290,
+      "height": 300,
+      "color": "#356ca5",
+      "text": "![[Werkstatt/Talente/Storm of Fire#^karte]]"
+    },
+    {
+      "id": "talent-17",
+      "type": "text",
+      "x": 490,
+      "y": 1300,
+      "width": 290,
+      "height": 300,
+      "color": "#356ca5",
+      "text": "![[Werkstatt/Talente/Hold the Line#^karte]]"
+    },
+    {
+      "id": "talent-18",
+      "type": "text",
+      "x": 830,
+      "y": 1300,
+      "width": 290,
+      "height": 300,
+      "color": "#356ca5",
+      "text": "![[Werkstatt/Talente/Last Stand#^karte]]"
+    },
+    {
+      "id": "talent-19",
+      "type": "text",
+      "x": 1170,
+      "y": 1300,
+      "width": 290,
+      "height": 300,
+      "color": "#2f7d58",
+      "text": "![[Werkstatt/Talente/Veteran Marine#^karte]]"
+    },
+    {
+      "id": "reihenwerte-5",
+      "type": "text",
+      "x": 0,
+      "y": 1395,
+      "width": 120,
+      "height": 115,
+      "text": "**5 TP**"
+    }
+  ],
+  "edges": [
+    {
+      "id": "linie-0",
+      "fromNode": "talent-0",
+      "fromSide": "bottom",
+      "toNode": "talent-4",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#788999"
+    },
+    {
+      "id": "linie-1",
+      "fromNode": "talent-1",
+      "fromSide": "bottom",
+      "toNode": "talent-5",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#788999"
+    },
+    {
+      "id": "linie-2",
+      "fromNode": "talent-2",
+      "fromSide": "bottom",
+      "toNode": "talent-6",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#788999"
+    },
+    {
+      "id": "linie-3",
+      "fromNode": "talent-3",
+      "fromSide": "bottom",
+      "toNode": "talent-7",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#788999"
+    },
+    {
+      "id": "linie-4",
+      "fromNode": "talent-4",
+      "fromSide": "bottom",
+      "toNode": "talent-8",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#788999"
+    },
+    {
+      "id": "linie-5",
+      "fromNode": "talent-5",
+      "fromSide": "bottom",
+      "toNode": "talent-9",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#788999"
+    },
+    {
+      "id": "linie-6",
+      "fromNode": "talent-6",
+      "fromSide": "bottom",
+      "toNode": "talent-10",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#788999"
+    },
+    {
+      "id": "linie-7",
+      "fromNode": "talent-7",
+      "fromSide": "bottom",
+      "toNode": "talent-11",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#788999"
+    },
+    {
+      "id": "linie-8",
+      "fromNode": "talent-8",
+      "fromSide": "bottom",
+      "toNode": "talent-12",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#788999"
+    },
+    {
+      "id": "linie-9",
+      "fromNode": "talent-9",
+      "fromSide": "bottom",
+      "toNode": "talent-13",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#788999"
+    },
+    {
+      "id": "linie-10",
+      "fromNode": "talent-10",
+      "fromSide": "bottom",
+      "toNode": "talent-14",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#788999"
+    },
+    {
+      "id": "linie-11",
+      "fromNode": "talent-11",
+      "fromSide": "bottom",
+      "toNode": "talent-15",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#788999"
+    },
+    {
+      "id": "linie-12",
+      "fromNode": "talent-12",
+      "fromSide": "bottom",
+      "toNode": "talent-16",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#788999"
+    },
+    {
+      "id": "linie-13",
+      "fromNode": "talent-13",
+      "fromSide": "bottom",
+      "toNode": "talent-17",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#788999"
+    },
+    {
+      "id": "linie-14",
+      "fromNode": "talent-14",
+      "fromSide": "bottom",
+      "toNode": "talent-18",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#788999"
+    },
+    {
+      "id": "linie-15",
+      "fromNode": "talent-15",
+      "fromSide": "bottom",
+      "toNode": "talent-19",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#788999"
+    },
+    {
+      "id": "linie-16",
+      "fromNode": "talent-4",
+      "fromSide": "right",
+      "toNode": "talent-5",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#788999"
+    },
+    {
+      "id": "linie-17",
+      "fromNode": "talent-6",
+      "fromSide": "right",
+      "toNode": "talent-7",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#788999"
+    },
+    {
+      "id": "linie-18",
+      "fromNode": "talent-8",
+      "fromSide": "right",
+      "toNode": "talent-9",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#788999"
+    },
+    {
+      "id": "linie-19",
+      "fromNode": "talent-9",
+      "fromSide": "right",
+      "toNode": "talent-10",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#788999"
+    },
+    {
+      "id": "linie-20",
+      "fromNode": "talent-10",
+      "fromSide": "right",
+      "toNode": "talent-11",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#788999"
+    },
+    {
+      "id": "linie-21",
+      "fromNode": "talent-13",
+      "fromSide": "right",
+      "toNode": "talent-14",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#788999"
+    },
+    {
+      "id": "linie-22",
+      "fromNode": "talent-16",
+      "fromSide": "right",
+      "toNode": "talent-17",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#788999"
+    },
+    {
+      "id": "linie-23",
+      "fromNode": "talent-18",
+      "fromSide": "right",
+      "toNode": "talent-19",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "none",
+      "color": "#788999"
+    }
+  ]
+}

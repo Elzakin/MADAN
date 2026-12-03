@@ -12,7 +12,7 @@ Diese Notiz sammelt **unfertige Arbeitsstände der Würfelmechanik**. Alle folge
 
 Der interaktive Rechner und die Wahrscheinlichkeitstabellen für 1–10 Fertigkeitswürfel gegen Zielwerte 1–5 stehen unter [[Werkstatt/Würfelmechanik/Würfelmathematik|Würfelmathematik]].
 
-Die folgenden Regeln beschreiben den bisherigen Zielwertentwurf. Seit dem Arbeitsgespräch vom 25. November 2026 wird zusätzlich ein gemischter Standard-/Fokuspool und ein Modell ohne variable Zielwerte untersucht. Der [[Werkstatt/Würfelmechanik/Würfelrechner-frei|frei konfigurierbare W6-Poolrechner]] bildet beide Modi, separate Risikowürfel und C als Fehlschlag des gesamten Wurfs ab; siehe [[Werkstatt/Widersprüche/Widersprüche#W-016|W-016]]. Die neueste additive Variante mit Erfolg nur auf der 6 und dem weiteren Push-/Chaosentwurf steht unter [[Werkstatt/Würfelmechanik/Würfelrechner|W6-Poolrechner]]; siehe [[Werkstatt/Widersprüche/Widersprüche#W-017|W-017]].
+Die folgenden Regeln beschreiben den bisherigen Zielwertentwurf. Seit dem Entwurfsstand vom 25. November 2026 wird zusätzlich ein gemischter Standard-/Fokuspool und ein Modell ohne variable Zielwerte untersucht. Der [[Werkstatt/Würfelmechanik/Würfelrechner-frei|frei konfigurierbare W6-Poolrechner]] bildet beide Modi, separate Risikowürfel und C als Fehlschlag des gesamten Wurfs ab; siehe [[Werkstatt/Widersprüche/Widersprüche#W-016|W-016]]. Die neueste additive Variante mit Erfolg nur auf der 6 und dem weiteren Push-/Chaosentwurf steht unter [[Werkstatt/Würfelmechanik/Würfelrechner|W6-Poolrechner]]; siehe [[Werkstatt/Widersprüche/Widersprüche#W-017|W-017]].
 
 ## W6-Ergebnisse
 
@@ -76,6 +76,6 @@ Im bisherigen Entwurf führt eine 1 auf einem Risikowürfel zum kritischen Misse
 Der DOCX-Glossarabschnitt nennt ausserdem eine **2W12-Probe**, waehrend der Wuerfelabschnitt W6 als ausschliesslich verwendeten Wuerfel festlegt. Das ist als Widerspruch zu klaeren; siehe [[Werkstatt/Widersprüche/Widersprüche|neuer Widerspruch W-009]].
 
 ## Fundstellen
-Aktuelle Würfelwertung, Zielwerte 1–5 und Erschwerungen als Würfelabzug: Arbeitsgespräch vom 24. November 2026. Nach der Korrektur gewährt Stufe 5 keinen automatischen Bonus: Die Wertung der 4 muss separat freigeschaltet werden. Die Meisterschaft einer Domäne verdoppelt die 6.
+Aktuelle Würfelwertung, Zielwerte 1–5 und Erschwerungen als Würfelabzug: Entwurfsstand vom 24. November 2026. Nach der Korrektur gewährt Stufe 5 keinen automatischen Bonus: Die Wertung der 4 muss separat freigeschaltet werden. Die Meisterschaft einer Domäne verdoppelt die 6.
 
 Ältere DOCX-Grundlage: S. 6-9 und S. 22; [[Archiv/Quellen/Google-Docs/Projekt-Madan-Quelltranskription]].

@@ -11,7 +11,7 @@ subchapter: 9
 
 ## Aktueller Entwurf der Primärwerte
 
-**Physis** beeinflusst **[[Regelwerk/Charakter/Sekundärwerte/Stabilität-und-Ausdauer|Stabilität / Ausdauer]]**; beide Namen werden vorerst für denselben Wert verwendet. Die Umrechnung ist noch offen. **Willenskraft** erhöht **[[Regelwerk/Charakter/Sekundärwerte/Psyche|Psyche]] im Verhältnis 1:1**. Die aktuellen Zuordnungen stehen unter [[Regelwerk/Charakter/Primärwerte|Primärwerte]] und [[Regelwerk/Charakter/Sekundärwerte/Sekundärwerte|Sekundärwerte]]. Stand: Arbeitsgespräch vom 24. November 2026, Status Entwurf.
+**Physis** beeinflusst **[[Regelwerk/Charakter/Sekundärwerte/Stabilität-und-Ausdauer|Stabilität / Ausdauer]]**; beide Namen werden vorerst für denselben Wert verwendet. Die Umrechnung ist noch offen. **Willenskraft** erhöht **[[Regelwerk/Charakter/Sekundärwerte/Psyche|Psyche]] im Verhältnis 1:1**. Die aktuellen Zuordnungen stehen unter [[Regelwerk/Charakter/Primärwerte|Primärwerte]] und [[Regelwerk/Charakter/Sekundärwerte/Sekundärwerte|Sekundärwerte]]. Stand: Entwurfsstand vom 24. November 2026, Status Entwurf.
 
 Die folgenden Abschnitte geben die **ältere DOCX-Fassung** der Ressourcen und ihrer Regeneration wieder. Die Zuordnung von Körper und die damaligen Ableitungsformeln werden durch den neuen Primärwerteentwurf überarbeitet; die übrigen Einzelmechaniken sind noch damit abzugleichen.
 

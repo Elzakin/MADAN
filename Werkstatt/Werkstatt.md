@@ -10,6 +10,15 @@ Die Werkstatt enthält aktive Arbeitsunterlagen, Auswertungen, Vorlagen und offe
 ## Bereiche
 
 - [[Auswertungen/Auswertungen|Auswertungen]]
+- [[Combat Pilot.md|Combat Pilot]] – Feuerunterstützung, Entern und Schutz im Fahrzeugkampf.
+- [[Pathfinder.md|Pathfinder]] – Routen, Sprungvorbereitung und Reisen mit dem eigenen Schiff.
+- [[Smuggler.md|Smuggler]] – unauffälliger Transport, Fracht und Flucht.
+- [[Space Marine.md|Space Marine]] – Sturmgewehr, Rüstungsfähigkeiten über Defend und offensives Vorrücken.
+- [[Talenterwerb]] – einmalige Baumfreischaltung, Talentpunkte und Verbindungen.
+- [[Pilotenregeln]] – gemeinsame Proben, Bewegung, Dauer und Erwerbsregeln.
+- [[Enterequipment]] – Enterkupplung, mechanische Verbindung und Abschütteln.
+- [[Pilotenvergleich]] – Rollen, Überschneidungen und Beispielpfade.
+- [[Talente/Talente|Talente]] – einzelne Talentdokumente zur Wiederverwendung in mehreren Bäumen.
 - [[Würfelmechanik/Würfelmechanik|Würfelmechanik]]
 - [[Navigation-und-Sortierung]]
 - [[Vorlagen/Vorlagen|Vorlagen]]

@@ -38,3 +38,7 @@ Kampfstil mit einer angetriebenen Energierüstung. Der Tree könnte besondere Nu
 - [[Regelwerk/Charakter/Skillbäume/Guardian/Guardian]]
 - [[Regelwerk/Charakter/Skillbäume/Dodge/Dodge]]
 - [[Regelwerk/Charakter/Skillbäume/Bulwark/Bulwark]]
+
+## Werkstattentwurf
+
+[[Werkstatt/Space Marine.md|Space Marine]] enthält Defend-Reaktionen mit getragener Rüstung innerhalb eines gemeinsamen Shoot-/Defend-Rollenbaums. Der Baum wird mit Shoot 3 und Defend 3 freigeschaltet; die TP-Reihen verlangen keine weiteren Fertigkeitsränge. Die konkreten Wirkungen bleiben Testvorschläge.

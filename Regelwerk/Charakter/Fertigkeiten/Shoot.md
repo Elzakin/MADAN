@@ -23,6 +23,8 @@ Pistolen.
 
 Automatische Schusswaffen, insbesondere Sturmgewehre und Maschinenpistolen (SMGs).
 
+[[Werkstatt/Space Marine.md|Space Marine]] ist ein Werkstattentwurf für einen schwer gepanzerten Sturmgewehrkämpfer mit 20 Talentknoten. Der Baum wird mit Shoot 3 und Defend 3 freigeschaltet; die einzelnen Talente werden über TP und Verbindungen erworben. Seine konkreten Fähigkeiten und Werte bleiben Werkstattentwürfe.
+
 ### Sniper Weapons
 
 Waffen für große Entfernungen und hohe Durchschlagskraft.

@@ -59,4 +59,4 @@ Die Vergleichstabelle variiert den Hauptpool vor Abzug von 1–10. Fokusanteil u
 
 Interaktive Änderungen gelten für die geöffnete Rechnerinstanz. Die Startwerte werden im `w6-pool`-Block gespeichert. Technische Eingabegrenzen: Hauptpool 0–30, Risikowürfel 0–10, Schwierigkeit 0–30, Zielwerte 1–30 und Seitenwerte −99 bis 99 oder C.
 
-Der Rechner dient dem Vergleich von Entwürfen. Das Modell ohne Zielwerte wird im Arbeitsgespräch vom **25. November 2026** erwogen. Die bisherigen festen Zielwerttabellen bleiben unter [[Werkstatt/Würfelmechanik/Würfelmathematik|Würfelmathematik]] nachvollziehbar. Hinweise zur Berechnung und Prüfung stehen unter [[Werkstatt/Würfelmechanik/Würfelmechanik|Mathematik]].
+Der Rechner dient dem Vergleich von Entwürfen. Das Modell ohne Zielwerte wird im Entwurfsstand vom **25. November 2026** erwogen. Die bisherigen festen Zielwerttabellen bleiben unter [[Werkstatt/Würfelmechanik/Würfelmathematik|Würfelmathematik]] nachvollziehbar. Hinweise zur Berechnung und Prüfung stehen unter [[Werkstatt/Würfelmechanik/Würfelmechanik|Mathematik]].

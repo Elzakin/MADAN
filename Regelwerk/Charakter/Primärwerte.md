@@ -35,4 +35,4 @@ Startpunktbudget, Steigerungskosten für den Wertebereich 0–10 und das vollst�
 
 ## Einordnung
 
-Aktueller Entwurf: Arbeitsgespräch vom 24. November 2026. Die ältere DOCX-Fassung mit den Namen Geschwindigkeit, Gedächtnis und Körper, der Obergrenze 5 und ihrer damaligen Kostentabelle bleibt in [[Werkstatt/Auswertungen/Auswertung-Charaktererschaffung#Primärwerte|der Quellenextraktion]] erhalten. Sie legt die noch offenen Regeln des neuen Entwurfs nicht fest.
+Aktueller Entwurf: Entwurfsstand vom 24. November 2026. Die ältere DOCX-Fassung mit den Namen Geschwindigkeit, Gedächtnis und Körper, der Obergrenze 5 und ihrer damaligen Kostentabelle bleibt in [[Werkstatt/Auswertungen/Auswertung-Charaktererschaffung#Primärwerte|der Quellenextraktion]] erhalten. Sie legt die noch offenen Regeln des neuen Entwurfs nicht fest.

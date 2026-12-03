@@ -7,6 +7,7 @@ subchapter: 0
 
 - [[Vorlage-Regel]]
 - [[Vorlage-Fertigkeit]]
+- [[Vorlage-Talent]] – gemeinsame Struktur für passive und aktive Talente mit Zugängen je Baum.
 - [[Vorlage-Aktion-Fähigkeit]]
 - [[Vorlage-Charakter]]
 - [[Vorlage-Ausrüstung]]

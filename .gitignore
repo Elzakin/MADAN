@@ -14,3 +14,9 @@ Desktop.ini
 # Generated Python caches
 __pycache__/
 *.py[cod]
+
+# Local workspace files
+AGENTS.md
+CONTEXT.md
+.agents/
+.codex/

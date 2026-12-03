@@ -41,6 +41,11 @@ Die bestehenden Fertigkeitsnotizen enthalten die kanonischen Einträge der Grund
 
 ## Querverweise
 
+- [[Werkstatt/Talenterwerb|Talenterwerb]] – die vier ausgearbeiteten Werkstattbäume verwenden eine einmalige Freischaltung und danach TP sowie Verbindungen; keine Rangvoraussetzungen pro Reihe.
+
+- [[Werkstatt/Space Marine.md|Space Marine]] – Crossover für Shoot / Automatic Weapons und Defend mit Rüstungsfähigkeiten.
+
+- [[Werkstatt/Combat Pilot.md|Combat Pilot]], [[Werkstatt/Pathfinder.md|Pathfinder]] und [[Werkstatt/Smuggler.md|Smuggler]] – verbundene Pilotenentwürfe mit gemeinsamen Talenten; Vergleich und Zugangsregeln in der Werkstatt.
 - [[Regelwerk/Charakter/Fertigkeiten/Fertigkeiten]]
 - [[Regelwerk/Kernregeln/Combat/Zustände/Zustände]]
 - [[Werkstatt/Vorlagen/Vorlage-Skillbaum]]

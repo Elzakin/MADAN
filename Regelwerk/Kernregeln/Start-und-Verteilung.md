@@ -23,7 +23,7 @@ Startvorrat an Primär- und Skillpunkten, Verteilungsreihenfolge und vollständi
 
 ## Quellen
 
-- Arbeitsgespräch vom 24. November 2026: aktueller Primärwerte- und Fertigkeitsentwurf.
+- Entwurfsstand vom 24. November 2026: aktueller Primärwerte- und Fertigkeitsentwurf.
 - DOCX S. 3-4, 9, 25-34.
 - [[Werkstatt/Auswertungen/Auswertung-Charaktererschaffung]] - vollstaendige quellennahe Gesamtextraktion.
 - [[Archiv/Quellen/Website/Website-Quellenauswertung]] - statische Beispielbelegung.

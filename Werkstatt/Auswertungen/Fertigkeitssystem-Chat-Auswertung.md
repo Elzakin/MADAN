@@ -10,7 +10,7 @@ subchapter: 0
 
 ## Quellenlage
 
-Der Chatverlauf ist im Quellenordner vollständig als [[Archiv/Quellen/Discord/Unbekannt.txt]] abgelegt. Die hochgeladene Datei wird im Dateibereich als „Eingefügter Text.txt“ angezeigt; der Nutzer bezeichnet sie als „Unbekannt.txt“. Das Transkript enthält 583 Zeilen und deckt mehrere Skill-Entwürfe sowie eine längere Klärung zu Spezialisierungen ab. Die Zeitangaben stehen ohne vollständige Datumsangaben im Transkript; deshalb lässt sich nicht für alle Abschnitte sicher feststellen, ob sie am selben Tag geschrieben wurden.
+Der Chatverlauf ist im Quellenordner vollständig als [[Archiv/Quellen/Discord/Unbekannt.txt]] abgelegt. Das Transkript enthält 583 Zeilen und deckt mehrere Skill-Entwürfe sowie eine längere Klärung zu Spezialisierungen ab. Die Zeitangaben stehen ohne vollständige Datumsangaben im Transkript; deshalb lässt sich nicht für alle Abschnitte sicher feststellen, ob sie am selben Tag geschrieben wurden.
 
 Diese Auswertung unterscheidet zwischen Vorschlägen, Aussagen einzelner Gesprächsteilnehmer und gemeinsam bestätigten Ergebnissen. Sie erklärt keinen der konkurrierenden Entwürfe eigenmächtig zum gültigen Regelstand.
 
