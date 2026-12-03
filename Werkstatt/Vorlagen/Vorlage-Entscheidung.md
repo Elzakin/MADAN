@@ -1,6 +1,6 @@
 ---
 type: decision
-status: to do
+status: idee
 created:
 participants: []
 sources: []

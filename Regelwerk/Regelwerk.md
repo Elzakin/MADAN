@@ -1,6 +1,7 @@
 ---
 chapter: 2
 subchapter: 0
+status: idee
 ---
 
 # Regelwerk

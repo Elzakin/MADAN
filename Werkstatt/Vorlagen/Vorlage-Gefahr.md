@@ -1,6 +1,6 @@
 ---
 type: hazard-template
-status: in arbeit
+status: idee
 sources: []
 chapter: 6
 subchapter: 0

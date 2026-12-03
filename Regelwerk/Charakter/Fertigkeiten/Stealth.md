@@ -29,3 +29,4 @@ Beide Domains erhalten eigene Skill Trees. Gruppenfähigkeiten werden in diesen 
 
 - [[Regelwerk/Charakter/Skillbäume/Surveillance Evasion/Surveillance Evasion]]
 - [[Regelwerk/Charakter/Skillbäume/Wilderness Stealth/Wilderness Stealth]]
+- [[Regelwerk/Charakter/Skillbäume/Stealth/Assassin/Assassin|Assassin]] · Draft

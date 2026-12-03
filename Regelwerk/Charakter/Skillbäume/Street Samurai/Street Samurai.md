@@ -46,4 +46,4 @@ Die Canvas-Datei zeigt nur die offene Tier-Struktur. Sie enthält keine zusätzl
 
 ## Quellen
 
-- [[Regelwerk/Charakter/Fertigkeiten/Strike]]
+- [[Regelwerk/Charakter/Fertigkeiten/Strike#Street Samurai|Strike: Street Samurai]]

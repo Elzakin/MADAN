@@ -1,6 +1,6 @@
 ---
 type: condition
-status: to do
+status: idee
 chapter: 5
 subchapter: 12
 ---

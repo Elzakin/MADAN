@@ -7,3 +7,4 @@
 | Q-003 | Projekt Madan Calculations | XLSX | Hochgeladene Datei liegt noch außerhalb des Vaults | Noch nicht ausgelesen | — |
 | Q-004 | Skill-Chatverlauf | Texttranskript, Unbekannt.txt | [[Discord/Unbekannt.txt]] | Vollständiger Transkripttext kopiert | [[Werkstatt/Auswertungen/Fertigkeitssystem-Chat-Auswertung]] |
 | Q-005 | Skill-System-Chat (Trees, Science, Skillskalierung) | Texttranskript, 434 Zeilen | [[Discord/Unbenannt]] | Vollstaendiger sachlicher Chatinhalt als Originaldatei uebernommen; Auswertung begonnen | [[Werkstatt/Auswertungen/Fertigkeitssystem-Vertiefung-Chat-Auswertung]] |
+| Q-006 | Skillbaum Assassin | ChatGPT-Gesprächsdatensatz | [[Archiv/Quellen/ChatGPT/Skillbaum Assassin.json\|Skillbaum Assassin]] | Abgerufener Gesprächsdatensatz archiviert | [[Werkstatt/Vorlagen/Skill Tree Design]] und [[Regelwerk/Charakter/Skillbäume/Stealth/Assassin/Assassin]] |

@@ -115,8 +115,32 @@ workspace.getLeavesOfType = () => [{ view: secondView }];
 let ready;
 workspace.onLayoutReady = callback => { ready = callback; };
 metadata.getFileCache = app.metadataCache.getFileCache;
-const plugin = new exported.exports({ workspace, metadataCache: metadata, vault: app.vault });
+const vault = { ...app.vault, ...eventSource() };
+const newNotes = new Map([
+  ["Neu.md", {}],
+  ["Mit Status.md", { status: "in arbeit" }],
+  ["Archiv/Quellen/Original.md", {}]
+]);
+const newFiles = new Map([...newNotes.keys()].map(path => [path, { path, extension: "md" }]));
+vault.getAbstractFileByPath = path => newFiles.get(path) ?? null;
+const fileManager = {
+  processFrontMatter: async (file, update) => update(newNotes.get(file.path))
+};
+const plugin = new exported.exports({ workspace, metadataCache: metadata, vault, fileManager });
 plugin.onload();
+const newNoteTimers = [];
+const originalSetTimeout = global.setTimeout;
+global.setTimeout = callback => newNoteTimers.push(callback);
+try {
+  for (const file of newFiles.values()) vault.callbacks.get("create")(file);
+} finally {
+  global.setTimeout = originalSetTimeout;
+}
+assert.equal(newNoteTimers.length, 2);
+for (const callback of newNoteTimers) callback();
+assert.deepEqual(newNotes.get("Neu.md"), { status: "idee" });
+assert.deepEqual(newNotes.get("Mit Status.md"), { status: "in arbeit" });
+assert.deepEqual(newNotes.get("Archiv/Quellen/Original.md"), {});
 ready();
 assert.equal(plugin.patches.size, 1);
 const once = secondView.getSortedFolderItems;

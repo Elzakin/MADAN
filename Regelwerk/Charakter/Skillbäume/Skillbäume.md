@@ -35,6 +35,10 @@ Die Quellen belegen bislang keine Fertigkeiten, die innerhalb der Skillbäume de
 | [[Street Samurai/Street Samurai]] | [[Regelwerk/Charakter/Fertigkeiten/Strike]] | Richtung als gesetzt beschrieben; Fähigkeiten offen |
 | [[Enforcer/Enforcer]] | [[Regelwerk/Charakter/Fertigkeiten/Strike]] | Richtung als gesetzt beschrieben; Fähigkeiten offen |
 
+## Skillbaum-Entwürfe
+
+- [[Regelwerk/Charakter/Skillbäume/Stealth/Assassin/Assassin|Assassin]] · Draft zur Grundfertigkeit [[Regelwerk/Charakter/Fertigkeiten/Stealth]]. Die Entwurfsübersicht liegt unter [[Regelwerk/Charakter/Skillbäume/Stealth/Stealth|Stealth]].
+
 ## Nicht zugeordnete Fertigkeiten
 
 Die bestehenden Fertigkeitsnotizen enthalten die kanonischen Einträge der Grundfertigkeiten. Wo eine Fertigkeit bislang keinem der sieben Bäume eindeutig zugeordnet ist, bleibt sie dort dokumentiert. Domains, die in den Quellen nicht ausdrücklich als Skillbäume bezeichnet sind, werden nicht automatisch zu Bäumen erklärt.

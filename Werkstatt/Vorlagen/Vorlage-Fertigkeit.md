@@ -2,7 +2,7 @@
 type: skill-candidate
 skilltree:
 tier:
-status: to do
+status: idee
 skill_type:
 prerequisites: []
 sources: []

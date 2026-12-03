@@ -1,6 +1,6 @@
 ---
 type: rule
-status: in arbeit
+status: idee
 sources: []
 chapter: 8
 subchapter: 0

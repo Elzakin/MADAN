@@ -46,4 +46,4 @@ Die Canvas-Datei zeigt nur die offene Tier-Struktur. Sie enthält keine zusätzl
 
 ## Quellen
 
-- [[Regelwerk/Charakter/Fertigkeiten/Defend]]
+- [[Regelwerk/Charakter/Fertigkeiten/Defend#Dodge|Defend: Dodge]]
