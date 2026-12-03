@@ -23,7 +23,7 @@ Die Ausrüstung wird unter [[Regelwerk/Ausrüstung/Systeme|Systeme]] sowie [[Reg
 
 ## Quellen
 
-- Arbeitsgespräch vom 24. November 2026 - aktueller Primärwerte-, Lebens- und Wundentwurf.
+- Entwurfsstand vom 24. November 2026 - aktueller Primärwerte-, Lebens- und Wundentwurf.
 - [[Archiv/Quellen/Google-Docs/Projekt-Madan-Quelltranskription]] - DOCX, besonders S. 25-34.
 - [[Archiv/Quellen/Website/Website-Quellenauswertung]] - Website-Prototyp und Beispielwerte.
 - [[Werkstatt/Auswertungen/Auswertung-Charaktererschaffung]] - bisherige vollständige, quellennahe Gesamtextraktion.

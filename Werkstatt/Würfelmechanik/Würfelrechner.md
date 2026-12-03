@@ -80,7 +80,7 @@ Chaos kann zu Beginn im Zahlenfeld eingetragen werden. Der Rechner führt den We
 
 Der [[Werkstatt/Würfelmechanik/Würfelrechner-frei|frei konfigurierbare Vergleichsrechner]] bleibt als früherer Entwurf erreichbar. Er enthält Standard-, Fokus- und zusätzliche Risikowürfel, frei editierbare Seitenwerte einschließlich C und den Wechsel zwischen Zielwert und Würfelabzug. Fokus ersetzt dort Standardwürfel. Die vorliegende Variante verwendet stattdessen einen gemeinsamen Pool mit Domänenverdopplung und einen Push vorhandener Würfel. Die bisherigen Arbeitsstände und die aktuelle Präzisierung sind in [[Werkstatt/Widersprüche/Widersprüche#W-017|W-017]] nachvollziehbar.
 
-Quelle: Nutzer, Arbeitsgespräch vom **28. November 2026**, einschließlich der Klarstellung zur freien Würfelauswahl und zum Behalten bisheriger Erfolge. Die früher diskutierten Talentvarianten mit mehreren Chaosprüfwürfeln sind hier nicht Teil der aktuellen W6-Regel.
+Quelle: Entwurfsstand vom **28. November 2026**, einschließlich der Klarstellung zur freien Würfelauswahl und zum Behalten bisheriger Erfolge. Die früher diskutierten Talentvarianten mit mehreren Chaosprüfwürfeln sind hier nicht Teil der aktuellen W6-Regel.
 
 Die Startwerte stehen im `w6-pool`-Block. Der frühere Schlüssel `spezialisierung` wird nicht mehr ausgewertet; die passende Domäne wird mit `domaene: true` eingeschaltet. Diese Rechnerfassung bleibt ein Werkstattentwurf; die allgemeine Fertigkeitsskala im Charakterkapitel wird dadurch nicht automatisch geändert.
 

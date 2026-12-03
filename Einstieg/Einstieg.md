@@ -16,7 +16,6 @@ Projekt Madan verbindet ein spielbares Pen-&-Paper-Regelwerk mit einem eigenen U
 - [[Glossar/Glossar|Glossar]] – ausführliche Einzeleinträge zum Nachschlagen.
 - [[Werkstatt/Werkstatt|Werkstatt]] – Auswertungen, Vorlagen und offene Widersprüche.
 - [[Archiv/Archiv|Archiv]] – unveränderte Quellen und Bilder.
-- [[AGENTS|Arbeitsregeln]] – Ablage, Quellentreue, Sprache und Git-Konventionen.
 
 ## Importstand
 
