@@ -11,13 +11,11 @@ subchapter: 11
 
 ## Thematische Ausrichtung
 
-<<<<<<< HEAD
+Spielidentität, Stärken, Schwächen und Verhältnis von Active zu Passive.
+
 ## Freischaltung
 
 Einmalige Einstiegsbedingung für den ganzen Baum. Weitere Fertigkeitsanforderungen pro Reihe entfallen; siehe [[Werkstatt/Talenterwerb]].
-=======
-Spielidentität, Stärken, Schwächen und Verhältnis von Active zu Passive.
->>>>>>> origin/main
 
 ## Allgemeine Voraussetzungen
 
