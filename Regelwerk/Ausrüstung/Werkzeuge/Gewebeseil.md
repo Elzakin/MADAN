@@ -10,4 +10,4 @@ status: idee
 Ein gewöhnliches Kletterseil mit zehn Karabinern.
 
 - **Länge** 60 m (ca. 200 Fuß)
-- **Traglast** 400 kg
+- **Traglast** 6000 kg

@@ -1,11 +1,11 @@
 ---
 type: talententwurf
 status: in arbeit
-version: '0.5'
+version: "0.5"
 chapter: 3
 subchapter: 3
 cssclasses:
-- talentnetz
+  - talentnetz
 freischaltung: Piloting 1
 ---
 

@@ -1,13 +1,13 @@
 ---
 type: talent
 art: passiv
-verbessert: '[[Werkstatt/Talente/Conceal Cargo|Conceal Cargo]]'
+verbessert: "[[Werkstatt/Talente/Conceal Cargo|Conceal Cargo]]"
 shared: false
 status: in arbeit
 chapter: 1
 subchapter: 46
 bäume:
-- '[[Werkstatt/Smuggler.md|Smuggler]]'
+  - "[[Werkstatt/Smuggler.md|Smuggler]]"
 wirkt_auf: Search · Conceal Cargo (Abzugsmaximum)
 ---
 

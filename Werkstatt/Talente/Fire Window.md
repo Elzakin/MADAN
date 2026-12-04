@@ -7,7 +7,7 @@ status: in arbeit
 chapter: 1
 subchapter: 24
 bäume:
-- '[[Werkstatt/Combat Pilot.md|Combat Pilot]]'
+  - "[[Werkstatt/Combat Pilot.md|Combat Pilot]]"
 probe: Piloting
 ---
 

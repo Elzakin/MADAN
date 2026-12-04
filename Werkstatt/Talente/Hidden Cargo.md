@@ -2,13 +2,13 @@
 type: talent
 art: passiv
 bonusgruppen:
-- 'Stealth: Fracht'
+  - "Stealth: Fracht"
 shared: false
 status: in arbeit
 chapter: 1
 subchapter: 40
 bäume:
-- '[[Werkstatt/Smuggler.md|Smuggler]]'
+  - "[[Werkstatt/Smuggler.md|Smuggler]]"
 wirkt_auf: Stealth (Fracht)
 ---
 

@@ -7,7 +7,7 @@ status: in arbeit
 chapter: 1
 subchapter: 22
 bäume:
-- '[[Werkstatt/Pathfinder.md|Pathfinder]]'
+  - "[[Werkstatt/Pathfinder.md|Pathfinder]]"
 probe: Piloting
 ---
 

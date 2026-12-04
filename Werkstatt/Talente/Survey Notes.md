@@ -1,13 +1,13 @@
 ---
 type: talent
 art: passiv
-verbessert: '[[Werkstatt/Talente/Route Survey|Route Survey]]'
+verbessert: "[[Werkstatt/Talente/Route Survey|Route Survey]]"
 shared: false
 status: in arbeit
 chapter: 1
 subchapter: 17
 bäume:
-- '[[Werkstatt/Pathfinder.md|Pathfinder]]'
+  - "[[Werkstatt/Pathfinder.md|Pathfinder]]"
 wirkt_auf: gewählte Crew-Fertigkeit · Route-Survey-Bonus
 ---
 

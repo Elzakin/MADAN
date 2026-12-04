@@ -1,13 +1,13 @@
 ---
 type: talent
 art: passiv
-verbessert: '[[Werkstatt/Talente/Improvised Jump|Improvised Jump]]'
+verbessert: "[[Werkstatt/Talente/Improvised Jump|Improvised Jump]]"
 shared: false
 status: in arbeit
 chapter: 1
 subchapter: 21
 bäume:
-- '[[Werkstatt/Pathfinder.md|Pathfinder]]'
+  - "[[Werkstatt/Pathfinder.md|Pathfinder]]"
 wirkt_auf: Piloting · Improvised Jump
 ---
 

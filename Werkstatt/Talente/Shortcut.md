@@ -7,8 +7,8 @@ status: in arbeit
 chapter: 1
 subchapter: 10
 bäume:
-- '[[Werkstatt/Pathfinder.md|Pathfinder]]'
-- '[[Werkstatt/Smuggler.md|Smuggler]]'
+  - "[[Werkstatt/Pathfinder.md|Pathfinder]]"
+  - "[[Werkstatt/Smuggler.md|Smuggler]]"
 probe: Piloting
 ---
 

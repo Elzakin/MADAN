@@ -7,7 +7,7 @@ status: idee
 # Werkzeuge
 
 - [[Regelwerk/Ausrüstung/Werkzeuge/Motorsäge|Motorsäge]]
-- [[Regelwerk/Ausrüstung/Werkzeuge/Impulsspitzhacke|Impulsspitzhacke]]
+- [[Hydraulikhammer|Hydraulischer Gesteinshammer]]
 - [[Regelwerk/Ausrüstung/Werkzeuge/Gewebeseil|Gewebeseil]]
 - [[Regelwerk/Ausrüstung/Werkzeuge/Magnetanker|Magnetanker]]
 - [[Regelwerk/Ausrüstung/Werkzeuge/Kletterset|Kletterset]]

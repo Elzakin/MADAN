@@ -1,11 +1,11 @@
 ---
 type: talententwurf
 status: in arbeit
-version: '0.3'
+version: "0.3"
 chapter: 4
 subchapter: 1
 cssclasses:
-- talentnetz
+  - talentnetz
 freischaltung: Shoot 3 und Defend 3
 ---
 

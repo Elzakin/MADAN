@@ -6,7 +6,7 @@ status: in arbeit
 chapter: 1
 subchapter: 1
 bäume:
-- '[[Werkstatt/Smuggler.md|Smuggler]]'
+  - "[[Werkstatt/Smuggler.md|Smuggler]]"
 wirkt_auf: Piloting-Push (Erfolgswertung)
 ---
 

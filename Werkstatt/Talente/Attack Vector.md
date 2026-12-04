@@ -1,13 +1,13 @@
 ---
 type: talent
 art: passiv
-verbessert: '[[Werkstatt/Talente/Fire Window|Fire Window]]'
+verbessert: "[[Werkstatt/Talente/Fire Window|Fire Window]]"
 shared: false
 status: in arbeit
 chapter: 1
 subchapter: 25
 bäume:
-- '[[Werkstatt/Combat Pilot.md|Combat Pilot]]'
+  - "[[Werkstatt/Combat Pilot.md|Combat Pilot]]"
 wirkt_auf: Shoot/Control · Fire Window (Deckungsabzug)
 ---
 

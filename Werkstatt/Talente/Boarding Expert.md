@@ -1,13 +1,13 @@
 ---
 type: talent
 art: passiv
-verbessert: '[[Werkstatt/Talente/Boarding Window|Boarding Window]]'
+verbessert: "[[Werkstatt/Talente/Boarding Window|Boarding Window]]"
 shared: false
 status: in arbeit
 chapter: 1
 subchapter: 28
 bäume:
-- '[[Werkstatt/Combat Pilot.md|Combat Pilot]]'
+  - "[[Werkstatt/Combat Pilot.md|Combat Pilot]]"
 wirkt_auf: Piloting · Boarding Window (Eröffnung)
 ---
 

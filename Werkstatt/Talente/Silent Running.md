@@ -1,13 +1,13 @@
 ---
 type: talent
 art: passiv
-verbessert: '[[Werkstatt/Talente/Low Profile|Low Profile]]'
+verbessert: "[[Werkstatt/Talente/Low Profile|Low Profile]]"
 shared: false
 status: in arbeit
 chapter: 1
 subchapter: 45
 bäume:
-- '[[Werkstatt/Smuggler.md|Smuggler]]'
+  - "[[Werkstatt/Smuggler.md|Smuggler]]"
 wirkt_auf: Piloting · Low Profile (Dauer)
 ---
 

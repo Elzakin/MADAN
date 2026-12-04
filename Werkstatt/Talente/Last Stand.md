@@ -6,7 +6,7 @@ status: in arbeit
 chapter: 1
 subchapter: 66
 bäume:
-- '[[Werkstatt/Space Marine.md|Space Marine]]'
+  - "[[Werkstatt/Space Marine.md|Space Marine]]"
 faehigkeitstyp: Reaktion
 probe: Shoot beim Schuss; Bewegung ohne Probe
 ---

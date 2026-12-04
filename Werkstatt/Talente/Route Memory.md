@@ -2,13 +2,13 @@
 type: talent
 art: passiv
 bonusgruppen:
-- 'Piloting: Erkundung'
+  - "Piloting: Erkundung"
 shared: false
 status: in arbeit
 chapter: 1
 subchapter: 18
 bäume:
-- '[[Werkstatt/Pathfinder.md|Pathfinder]]'
+  - "[[Werkstatt/Pathfinder.md|Pathfinder]]"
 wirkt_auf: Piloting (Navigation)
 ---
 
