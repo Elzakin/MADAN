@@ -6,7 +6,7 @@ status: in arbeit
 chapter: 1
 subchapter: 52
 bäume:
-- '[[Werkstatt/Space Marine.md|Space Marine]]'
+  - "[[Werkstatt/Space Marine.md|Space Marine]]"
 faehigkeitstyp: Feuerbereitschaft
 probe: Shoot beim Reaktionsschuss; Vorbereitung ohne Probe
 ---

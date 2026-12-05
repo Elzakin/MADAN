@@ -1,13 +1,13 @@
 ---
 type: talent
 art: passiv
-verbessert: '[[Werkstatt/Talente/Shortcut|Shortcut]]'
+verbessert: "[[Werkstatt/Talente/Shortcut|Shortcut]]"
 shared: false
 status: in arbeit
 chapter: 1
 subchapter: 14
 bäume:
-- '[[Werkstatt/Smuggler.md|Smuggler]]'
+  - "[[Werkstatt/Smuggler.md|Smuggler]]"
 wirkt_auf: Piloting · Shortcut (Fehlschlagfolge)
 ---
 

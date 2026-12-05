@@ -6,7 +6,7 @@ status: in arbeit
 chapter: 1
 subchapter: 50
 bäume:
-- '[[Werkstatt/Space Marine.md|Space Marine]]'
+  - "[[Werkstatt/Space Marine.md|Space Marine]]"
 faehigkeitstyp: Reaktion
 probe: Defend
 ---

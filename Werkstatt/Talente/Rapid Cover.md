@@ -1,13 +1,13 @@
 ---
 type: talent
 art: passiv
-verbessert: '[[Werkstatt/Talente/Interpose|Interpose]]'
+verbessert: "[[Werkstatt/Talente/Interpose|Interpose]]"
 shared: false
 status: in arbeit
 chapter: 1
 subchapter: 33
 bäume:
-- '[[Werkstatt/Combat Pilot.md|Combat Pilot]]'
+  - "[[Werkstatt/Combat Pilot.md|Combat Pilot]]"
 wirkt_auf: Piloting · Interpose (Reichweite)
 ---
 

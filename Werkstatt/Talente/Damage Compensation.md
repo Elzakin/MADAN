@@ -2,15 +2,15 @@
 type: talent
 art: passiv
 bonusgruppen:
-- 'Piloting: Beschädigung'
+  - "Piloting: Beschädigung"
 shared: true
 status: in arbeit
 chapter: 1
 subchapter: 23
 bäume:
-- '[[Werkstatt/Combat Pilot.md|Combat Pilot]]'
-- '[[Werkstatt/Pathfinder.md|Pathfinder]]'
-- '[[Werkstatt/Smuggler.md|Smuggler]]'
+  - "[[Werkstatt/Combat Pilot.md|Combat Pilot]]"
+  - "[[Werkstatt/Pathfinder.md|Pathfinder]]"
+  - "[[Werkstatt/Smuggler.md|Smuggler]]"
 wirkt_auf: Piloting (Schadensabzüge)
 ---
 

@@ -2,14 +2,14 @@
 type: talent
 art: passiv
 bonusgruppen:
-- 'Piloting: Bewegung'
+  - "Piloting: Bewegung"
 shared: true
 status: in arbeit
 chapter: 1
 subchapter: 7
 bäume:
-- '[[Werkstatt/Combat Pilot.md|Combat Pilot]]'
-- '[[Werkstatt/Smuggler.md|Smuggler]]'
+  - "[[Werkstatt/Combat Pilot.md|Combat Pilot]]"
+  - "[[Werkstatt/Smuggler.md|Smuggler]]"
 wirkt_auf: Piloting (nach Bewegung)
 ---
 

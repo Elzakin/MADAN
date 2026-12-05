@@ -6,8 +6,8 @@ status: in arbeit
 chapter: 1
 subchapter: 63
 bäume:
-- '[[Werkstatt/Space Marine.md|Space Marine]]'
-wirkt_auf: 'Marine-Cooldowns; Auslöser: Shoot'
+  - "[[Werkstatt/Space Marine.md|Space Marine]]"
+wirkt_auf: "Marine-Cooldowns; Auslöser: Shoot"
 ---
 
 # Combat Rhythm

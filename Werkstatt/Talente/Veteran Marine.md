@@ -6,8 +6,8 @@ status: in arbeit
 chapter: 1
 subchapter: 67
 bäume:
-- '[[Werkstatt/Space Marine.md|Space Marine]]'
-wirkt_auf: 'Marine-Aktiva: Shoot/Defend/Athletics (Cooldown)'
+  - "[[Werkstatt/Space Marine.md|Space Marine]]"
+wirkt_auf: "Marine-Aktiva: Shoot/Defend/Athletics (Cooldown)"
 ---
 
 # Veteran Marine

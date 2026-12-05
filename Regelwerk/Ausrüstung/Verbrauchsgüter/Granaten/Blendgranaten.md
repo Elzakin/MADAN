@@ -1,7 +1,7 @@
 ---
 chapter: 3
 subchapter: 4
-status: in arbeit
+status: idee
 ---
 
 # Blendgranaten

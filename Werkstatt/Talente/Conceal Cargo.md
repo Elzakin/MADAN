@@ -7,7 +7,7 @@ status: in arbeit
 chapter: 1
 subchapter: 42
 bäume:
-- '[[Werkstatt/Smuggler.md|Smuggler]]'
+  - "[[Werkstatt/Smuggler.md|Smuggler]]"
 probe: Stealth
 ---
 

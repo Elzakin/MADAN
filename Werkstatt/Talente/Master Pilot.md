@@ -6,9 +6,9 @@ status: in arbeit
 chapter: 1
 subchapter: 3
 bäume:
-- '[[Werkstatt/Combat Pilot.md|Combat Pilot]]'
-- '[[Werkstatt/Pathfinder.md|Pathfinder]]'
-- '[[Werkstatt/Smuggler.md|Smuggler]]'
+  - "[[Werkstatt/Combat Pilot.md|Combat Pilot]]"
+  - "[[Werkstatt/Pathfinder.md|Pathfinder]]"
+  - "[[Werkstatt/Smuggler.md|Smuggler]]"
 wirkt_auf: Piloting-Aktiva (Cooldown)
 ---
 

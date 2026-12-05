@@ -2,14 +2,14 @@
 type: talent
 art: passiv
 bonusgruppen:
-- 'Piloting: Kollision'
+  - "Piloting: Kollision"
 shared: true
 status: in arbeit
 chapter: 1
 subchapter: 13
 bäume:
-- '[[Werkstatt/Combat Pilot.md|Combat Pilot]]'
-- '[[Werkstatt/Pathfinder.md|Pathfinder]]'
+  - "[[Werkstatt/Combat Pilot.md|Combat Pilot]]"
+  - "[[Werkstatt/Pathfinder.md|Pathfinder]]"
 wirkt_auf: Piloting (Kollisionsvermeidung)
 ---
 

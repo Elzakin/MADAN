@@ -6,8 +6,8 @@ status: in arbeit
 chapter: 1
 subchapter: 53
 bäume:
-- '[[Werkstatt/Space Marine.md|Space Marine]]'
-verbessert: '[[Werkstatt/Talente/Suppressive Fire|Suppressive Fire]]'
+  - "[[Werkstatt/Space Marine.md|Space Marine]]"
+verbessert: "[[Werkstatt/Talente/Suppressive Fire|Suppressive Fire]]"
 wirkt_auf: Shoot · Suppressive Fire (Ziele)
 ---
 

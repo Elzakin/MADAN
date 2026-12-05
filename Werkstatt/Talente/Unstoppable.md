@@ -6,7 +6,7 @@ status: in arbeit
 chapter: 1
 subchapter: 62
 bäume:
-- '[[Werkstatt/Space Marine.md|Space Marine]]'
+  - "[[Werkstatt/Space Marine.md|Space Marine]]"
 wirkt_auf: eigene Position (kein Würfelbonus)
 ---
 

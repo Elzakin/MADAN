@@ -2,14 +2,14 @@
 type: talent
 art: aktiv
 bonusgruppen:
-- 'Piloting: Erkundung'
+  - "Piloting: Erkundung"
 faehigkeitstyp: Vorbereitung
 shared: false
 status: in arbeit
 chapter: 1
 subchapter: 16
 bäume:
-- '[[Werkstatt/Pathfinder.md|Pathfinder]]'
+  - "[[Werkstatt/Pathfinder.md|Pathfinder]]"
 probe: Piloting
 ---
 

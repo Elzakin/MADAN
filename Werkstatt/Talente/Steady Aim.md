@@ -6,9 +6,9 @@ status: in arbeit
 chapter: 1
 subchapter: 59
 bäume:
-- '[[Werkstatt/Space Marine.md|Space Marine]]'
+  - "[[Werkstatt/Space Marine.md|Space Marine]]"
 bonusgruppen:
-- 'Shoot: Standfeuer'
+  - "Shoot: Standfeuer"
 wirkt_auf: Shoot (Standfeuer)
 ---
 

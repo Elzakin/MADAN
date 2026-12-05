@@ -6,8 +6,8 @@ status: in arbeit
 chapter: 1
 subchapter: 54
 bäume:
-- '[[Werkstatt/Space Marine.md|Space Marine]]'
-verbessert: '[[Werkstatt/Talente/Brace for Impact|Brace for Impact]]'
+  - "[[Werkstatt/Space Marine.md|Space Marine]]"
+verbessert: "[[Werkstatt/Talente/Brace for Impact|Brace for Impact]]"
 wirkt_auf: Defend · Brace for Impact
 ---
 

@@ -2,13 +2,13 @@
 type: talent
 art: passiv
 bonusgruppen:
-- 'Piloting: Kampf'
+  - "Piloting: Kampf"
 shared: false
 status: in arbeit
 chapter: 1
 subchapter: 4
 bäume:
-- '[[Werkstatt/Combat Pilot.md|Combat Pilot]]'
+  - "[[Werkstatt/Combat Pilot.md|Combat Pilot]]"
 wirkt_auf: Piloting (Fahrzeugkampf)
 ---
 

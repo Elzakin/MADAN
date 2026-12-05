@@ -6,8 +6,8 @@ status: in arbeit
 chapter: 1
 subchapter: 56
 bäume:
-- '[[Werkstatt/Space Marine.md|Space Marine]]'
-verbessert: '[[Werkstatt/Talente/Overwatch|Overwatch]]'
+  - "[[Werkstatt/Space Marine.md|Space Marine]]"
+verbessert: "[[Werkstatt/Talente/Overwatch|Overwatch]]"
 wirkt_auf: Shoot · Overwatch
 ---
 

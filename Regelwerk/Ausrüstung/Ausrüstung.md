@@ -11,6 +11,7 @@ status: idee
 - [[Regelwerk/Ausrüstung/Waffen/Waffen|Waffen]]
 - [[Regelwerk/Ausrüstung/Rüstung/Rüstung|Rüstung]]
 - [[Regelwerk/Ausrüstung/Verbrauchsgüter/Verbrauchsgüter|Verbrauchsgüter (Consumables)]]
+- [[Regelwerk/Ausrüstung/Werkzeuge/Werkzeuge|Werkzeuge]]
 
 ## Bestehende Übersichten
 
