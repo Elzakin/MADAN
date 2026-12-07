@@ -25,4 +25,4 @@ Ermöglicht selbst geschaffenen Sichtschutz beim Agieren aus der Rauchwolke. Phy
 
 ## Quellen und offene Fragen
 
-[[Archiv/Quellen/ChatGPT/Skillbaum Assassin.json|Skillbaum Assassin]], „Smoke Edge – Mobile Concealment, Nutzerbeispiel zur Rauchgranate“ und „Bisherige Fertigkeitsideen“. Weitere Abstimmung unter [[Regelwerk/Charakter/Skillbäume/Stealth/Assassin/Open Questions|Open Questions]].
+Q-006 „Skillbaum Assassin“ (KI-Gespräch; Rohdaten im lokalen Entwicklungsarchiv), „Smoke Edge – Mobile Concealment, Nutzerbeispiel zur Rauchgranate“ und „Bisherige Fertigkeitsideen“. Weitere Abstimmung unter [[Regelwerk/Charakter/Skillbäume/Stealth/Assassin/Open Questions|Open Questions]].

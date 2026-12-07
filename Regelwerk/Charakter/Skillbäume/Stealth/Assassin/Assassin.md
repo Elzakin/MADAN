@@ -36,4 +36,4 @@ Mit Umgebung oder Equipment eine Versteckmöglichkeit schaffen, untertauchen, au
 - [[Regelwerk/Charakter/Skillbäume/Stealth/Assassin/Open Questions|Open Questions]]
 - [[Werkstatt/Vorlagen/Skill Tree Design]]
 
-Quelle [[Archiv/Quellen/ChatGPT/Skillbaum Assassin.json|Skillbaum Assassin]], Abschnitt „Anwendungsbeispiel – Assassin“ sowie die vorausgehende Diskussion. Alle Skillnamen sind Arbeitsnamen. Erwerbsvoraussetzungen, Kosten und Baumstruktur sind TBD.
+Quelle Q-006 „Skillbaum Assassin“ (KI-Gespräch; Rohdaten im lokalen Entwicklungsarchiv), Abschnitt „Anwendungsbeispiel – Assassin“ sowie die vorausgehende Diskussion. Alle Skillnamen sind Arbeitsnamen. Erwerbsvoraussetzungen, Kosten und Baumstruktur sind TBD.

@@ -36,6 +36,8 @@ Im Erkundungsmodus haben AP geringere Bedeutung, aber Zustaende, die das Maximum
 - Verteidigung: wehrt Angriffe ab oder reduziert Wirkung.
 - Spezial: aussergewoehnliche Handlungen mit eigenen Regeln, z.B. Gedankenlesen oder Telekinese.
 
+Der aktuelle Entwurf zur Auflösung von Angriffen steht unter [[Regelwerk/Kernregeln/Combat/Angriffe|Angriffe]]. Die Fähigkeit nennt die verwendete Fertigkeit; der Treffervergleich gegen den Ausweichwert gilt allgemein.
+
 ## Quelle und offene Punkte
 
 DOCX S. 13-15. Kampfaktionen zu Angriff/Bewegung werden im Inhaltsverzeichnis angekuendigt, aber die betreffenden Abschnitte S. 20-21 enthalten im Transkript nur Ueberschriften. Keine weiteren AP-Kosten oder Regelablaeufe daraus ableiten.

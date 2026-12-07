@@ -39,17 +39,4 @@ Die Properties können direkt in Obsidian geändert werden. Änderungen werden a
 
 Die bisherige Projektstruktur wurde in chapter/subchapter übertragen. Originalquellen unter `Archiv/Quellen` bleiben unverändert. Die alte Pfadliste in der Erweiterung wird nicht mehr verwendet.
 
-## Technische Prüfung
-
-Obsidian lädt die gebündelte `main.js`; die Quelldateien sind `plugin.js`, `ordering.js` und `status-colors.js` unter `.obsidian/plugins/madan-navigation/`. `styles.css` enthält die Titelfarben. Die bestehende Erweiterungs-ID bleibt für bereits aktivierte Installationen erhalten. Beim Deaktivieren werden Sortierung und Titelfarben zurückgenommen.
-
-Bauen und Prüfen vom Repository-Verzeichnis aus:
-
-```bash
-node .obsidian/build-plugins.cjs
-node .obsidian/build-plugins.cjs --check
-node .obsidian/pruefen-plugins.cjs
-node .obsidian/plugins/madan-navigation/pruefen.cjs
-```
-
-Die Kontrollen prüfen Properties, beliebige Ordnerpfade, Folder Notes, laufende Metadatenänderungen und das Entladen unter Obsidian-Ladebedingungen. Sie ersetzen keine visuelle Kontrolle im laufenden Obsidian.
+Beim Deaktivieren werden Sortierung und Titelfarben zurückgenommen.

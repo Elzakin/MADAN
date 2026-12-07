@@ -15,11 +15,15 @@ subchapter: 6
 
 ## Neue Talente
 
-1. [[Werkstatt/Vorlagen/Vorlage-Talent]] verwenden. Bei Aktiva oben die Probe und darunter Wirkung, CR, Cooldown, Dauer und Abbruchbedingungen nennen.
+1. [[Werkstatt/Vorlagen/Vorlage-Talent]] verwenden. Bei Aktiva oben die Probe und darunter Wirkung und Anwendungsbedingungen nennen. Im Strain-Entwurf stehen Zeitpunkt, Attribut und CR gemeinsam im Footer. Bei CR 0 entfällt der Footer einschließlich der sichtbaren CR-Angabe. Die Cooldown-Angabe entfällt.
 2. Bonusgruppen je Fertigkeit in `bonusgruppen` angeben. Passive Karten nennen oben `Wirkt auf`; Upgrades werden zusätzlich über `verbessert` verlinkt und gelten nur für diese Fähigkeit.
 3. Baumfreischaltung, TP und lokale Anschlüsse je Baum pflegen; Upgrades brauchen zusätzlich ihre erlernte Fähigkeit.
 4. Dieselbe Datei in Lesansicht und Canvas einbinden. Karten und gerade Verbindungen gemeinsam aktualisieren.
 5. Wiederverwendete Passiva violett markieren (`shared: true`); Aktiva bleiben blau. Keine doppelten Käufe oder Cooldowns.
+
+## Unzugeordnete Psionik-Fähigkeiten
+
+[[Werkstatt/Psioniker|Psionics – Ability Pool]] sammelt [[Werkstatt/Talente/Psionic Bolt|Psionic Bolt]], [[Werkstatt/Talente/Mind Blast|Mind Blast]], [[Werkstatt/Talente/Singularity|Singularity]], [[Werkstatt/Talente/Psionic Barrier|Psionic Barrier]], [[Werkstatt/Talente/Minor Telekinesis|Minor Telekinesis]], [[Werkstatt/Talente/Major Telekinesis|Major Telekinesis]] und [[Werkstatt/Talente/Telekinetic Push-Pull|Telekinetic Push/Pull]] als lose Karten. Diese sieben Entwürfe sind den vier bestehenden Bäumen noch nicht zugeordnet.
 
 ## Combat Pilot · Version 0.5
 

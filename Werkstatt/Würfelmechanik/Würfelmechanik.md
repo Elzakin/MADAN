@@ -22,6 +22,8 @@ Der Versuch vom 28. November 2026 verwendet **2 Basiswürfel + Fertigkeit × Dom
 
 Der [[Werkstatt/Würfelmechanik/Würfelrechner|Rechner]] zeigt Wahrscheinlichkeiten und würfelt auf Wunsch den Pool. Nach dem sichtbaren Ergebnis können beliebige Würfel einmal gepusht werden, auch Sechsen. Nur ausgewählte Ergebnisse werden ersetzt; die übrigen bleiben. Jede neue 1 beim Push gibt Chaos. Anschließend muss **1W6 Chaos strikt überbieten**: Bei Erfolg geschieht nichts und Chaos bleibt, andernfalls geschieht etwas Schlimmes und Chaos wird 0. Chaos wird in der geöffneten Instanz in weitere Proben übernommen. Die Präzisierung ersetzt im aktuellen Rechner den unabhängigen Spezialisierungswert und den Mindestskill 1 des vorherigen Versuchs; die Entwicklung bleibt in [[Werkstatt/Widersprüche/Widersprüche#W-017|W-017]] erhalten.
 
+Für **Angriffe** gilt der [[Regelwerk/Kernregeln/Combat/Angriffe|Treffervergleich gegen den Ausweichwert]] des Ziels. Die obige Mindestanforderung von einer 6 für gewöhnliche Proben ersetzt diese Treffergrenze nicht. Wie der Angriffspool gebildet und ausgewertet wird, richtet sich weiterhin nach der verwendeten Würfelvariante.
+
 ## Referenzmodelle aus bisherigen Entwürfen
 
 - Grundwertung ohne Freischaltungen: Augenzahlen 1–6 geben `−1, 0, 0, 0, 1, 1` Erfolge.
@@ -46,30 +48,9 @@ Im bisherigen Vergleichsrechner enthält der Hauptpool Standard- und Fokuswürfe
 
 Jeder Würfeltyp im bisherigen Vergleichsrechner hat sechs frei konfigurierbare Seitenwerte: ganze Zahlen oder C. Ein C auf irgendeinem geworfenen Würfel erzwingt den Fehlschlag des gesamten Wurfs. Ohne variable Zielwerte ist mindestens ein Nettoerfolg nötig; mit Zielwert muss die Nettoerfolgssumme diesen erreichen. Die Seitenwerte werden durch keine automatische Stufen- oder Meisterschaftsregel verändert.
 
-## Referenztabellen pflegen
+## Referenztabellen
 
-`berechnen.py` zählt ganzzahlige Ergebnisanzahlen und verwendet rationale Wahrscheinlichkeiten. Es benötigt nur die Python-Standardbibliothek.
-
-Vom Repository-Verzeichnis aus:
-
-```bash
-python3 Werkstatt/Würfelmechanik/berechnen.py --check
-python3 Werkstatt/Würfelmechanik/berechnen.py --write
-python3 Werkstatt/Würfelmechanik/berechnen.py --json | node Werkstatt/Würfelmechanik/pruefen.cjs
-node Werkstatt/Würfelmechanik/pruefen-widget.cjs
-node Werkstatt/Würfelmechanik/pruefen-sechser.cjs
-```
-
-`--write` ersetzt ausschließlich den markierten Tabellenbereich. `--check` prüft die Tabellen gegen die Rechnung. `--json` gibt exakte Ergebnisanzahlen für Modellvergleiche aus.
-
-Das Obsidian-Widget liegt unter `.obsidian/plugins/madan-wuerfel/`. `engine.js` zählt die Ergebnisanzahlen mit BigInt und bildet erst für die Anzeige Wahrscheinlichkeiten daraus; `widget.js` stellt die bisherigen Eingaben und Tabellen dar. `six-engine.js` berechnet die Sechser-Variante und die gemeinsame Verteilung von Erfolgen, neuen Einsen und Chaosprüfung mit ganzzahligen Ergebnisanzahlen; außerdem enthält es Würfel-, Push- und Chaosfunktionen. `six-widget.js` zeigt die Berechnung und den interaktiven Ablauf an. `six-chart.js` zeichnet den interaktiven Domänenvergleich nach Fertigkeit, Schwierigkeit oder Gesamtbonus. Seine Daten stammen aus `comparison` in `six-engine.js` und verwenden dieselbe Poolberechnung wie die Probe. `slider.js` verbindet in beiden Varianten Schieberegler und Zahlenfeld. Die vier Referenzwertungen werden für 0–10 Würfel gegen die unabhängige Python-Berechnung geprüft. Zusätzlich werden gemischte Pools durch Aufzählung aller Würfe kleiner Pools kontrolliert, einschließlich C als Fehlschlag des gesamten Wurfs und geschützter Risikowürfel. `pruefen-sechser.cjs` prüft zusätzlich die Graphdaten über alle darstellbaren Fertigkeits-, Bonus- und Schwierigkeitskombinationen sowie Poolgrenzen, freie Push-Auswahl und Chaosfortschreibung sowie die Wahrscheinlichkeiten durch unabhängige Aufzählung einschließlich aller sechs Chaosprüfergebnisse. `pruefen-widget.cjs` kontrolliert Bedienereignisse und Lebenszyklus beider Ansichten in einer DOM-Testumgebung; es ersetzt keine visuelle Prüfung im laufenden Obsidian.
-
-Obsidian lädt die gebündelte `main.js`; der Plugin-Einstieg im Quellcode steht in `plugin.js`. Nach Änderungen an den JavaScript-Quelldateien das Paket neu bauen und die Ladeprüfung ausführen:
-
-```bash
-node .obsidian/build-plugins.cjs
-node .obsidian/pruefen-plugins.cjs
-```
+Die Referenztabellen werden mit einer unabhängigen exakten Berechnung geprüft.
 
 ## Kontrollfälle
 

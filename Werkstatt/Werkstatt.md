@@ -15,6 +15,7 @@ Die Werkstatt enthält aktive Arbeitsunterlagen, Auswertungen, Vorlagen und offe
 - [[Pathfinder.md|Pathfinder]] – Routen, Sprungvorbereitung und Reisen mit dem eigenen Schiff.
 - [[Smuggler.md|Smuggler]] – unauffälliger Transport, Fracht und Flucht.
 - [[Space Marine.md|Space Marine]] – Sturmgewehr, Rüstungsfähigkeiten über Defend und offensives Vorrücken.
+- [[Psioniker.md|Psioniker – Fähigkeitsideen]] – lose Kacheln sammeln und später Archetypen zuordnen.
 - [[Talenterwerb]] – einmalige Baumfreischaltung, Talentpunkte und Verbindungen.
 - [[Pilotenregeln]] – gemeinsame Proben, Bewegung, Dauer und Erwerbsregeln.
 - [[Enterequipment]] – Enterkupplung, mechanische Verbindung und Abschütteln.

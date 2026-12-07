@@ -25,4 +25,4 @@ Nutzt selbst geschaffene Gelegenheiten zum Untertauchen. Siehe auch [[Regelwerk/
 
 ## Quellen und offene Fragen
 
-[[Archiv/Quellen/ChatGPT/Skillbaum Assassin.json|Skillbaum Assassin]], „Auswirkungen auf den Assassin, Equipment Mastery – Skillideen“ und „Bisherige Fertigkeitsideen“. Weitere Abstimmung unter [[Regelwerk/Charakter/Skillbäume/Stealth/Assassin/Open Questions|Open Questions]].
+Q-006 „Skillbaum Assassin“ (KI-Gespräch; Rohdaten im lokalen Entwicklungsarchiv), „Auswirkungen auf den Assassin, Equipment Mastery – Skillideen“ und „Bisherige Fertigkeitsideen“. Weitere Abstimmung unter [[Regelwerk/Charakter/Skillbäume/Stealth/Assassin/Open Questions|Open Questions]].

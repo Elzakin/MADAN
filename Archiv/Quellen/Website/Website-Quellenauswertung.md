@@ -10,7 +10,7 @@ source-path: C:/Development/ProjMadan/project-madan
 - project-madan/resources/js/Pages/Spacer.jsx: Charakterbogen, Beschriftungen und Beispielwerte.
 - project-madan/routes/web.php: enthält die Route /Spacer.
 - project-madan/app/Http/Controllers/PostController.php: liefert die Inertia-Seite Spacer.
-- Die drei Quelldateien wurden als Kopien unter Website/project-madan im Quellenordner abgelegt.
+- Die drei Quelldateien liegen unverändert im lokalen Entwicklungsarchiv unter `tools/prototypen/website/project-madan/`.
 
 Die Route /Spacer liefert laut Controller die React-Seite Spacer. Im geprüften lokalen Quellstand ist dies überwiegend ein statischer Charakterbogen-Prototyp; Felder und Beispielwerte sind direkt in der Komponente hinterlegt.
 

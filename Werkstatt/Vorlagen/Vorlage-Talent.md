@@ -21,7 +21,13 @@ subchapter: 0
 
 ^karte
 
-Die Wirkung steht im Kartenblock. Aktiva verwenden oben **Probe: Fertigkeit** statt **Wirkt auf** und führen CR, Cooldown und Dauer auf. `probe` beziehungsweise `wirkt_auf` in den Properties stimmt mit der Karte überein. Rüstung gehört unter Equipment und ist kein Skill.
+Die Wirkung steht im Kartenblock. Aktiva verwenden oben **Probe: Fertigkeit** statt **Wirkt auf** und führen CR sowie gegebenenfalls Dauer auf. Bei einem gegnerischen Save den würfelnden Empfänger und das Attribut nennen. `probe` beziehungsweise `wirkt_auf` in den Properties stimmt mit der Karte überein. Rüstung gehört unter Equipment und ist kein Skill. Englische Karten verwenden entsprechend **Roll**, **Target save** oder **Affects**.
+
+Psionik-Karten nennen den Aktionstyp **Major Action** oder **Reaction** vor der Probe beziehungsweise dem Save. `faehigkeitstyp` in den Properties entspricht diesem Aktionstyp.
+
+Bei Angriffen lautet die Angabe **Probe: Fertigkeit (Angriff)**. Der [[Regelwerk/Kernregeln/Combat/Angriffe|Treffervergleich gegen den Ausweichwert]] gilt allgemein und wird auf der Karte nicht wiederholt.
+
+Bei Fähigkeiten mit Strain stehen Zeitpunkt, Strain-Attribut und CR gemeinsam im Footer, etwa **After Resolution: Strain — Willpower · CR 10**. **Before Resolution:** kennzeichnet eine Probe vor der Wirkung. `strain_zeitpunkt` und `strain_attribut` in den Properties müssen zur Karte passen. **CR 0 erfordert keine Strain-Probe**; auf diesen Karten entfallen der gesamte Strain-Footer und die sichtbare CR-Angabe. Cooldown-Angaben entfallen ebenfalls. Strain-CR, Angriffsabzüge und gegnerische Save-Schwierigkeit getrennt halten. Noch keinem Baum zugeordnete Fähigkeiten erhalten `bäume: []` und keinen Abschnitt für Baumzugänge oder TP-Kosten.
 
 ## Bedingungen
 

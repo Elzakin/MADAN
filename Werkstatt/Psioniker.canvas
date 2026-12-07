@@ -1,0 +1,12 @@
+{
+	"nodes":[
+		{"id":"psionic-bolt","type":"text","x":0,"y":0,"width":340,"height":360,"color":"#356ca5","text":"![[Werkstatt/Talente/Psionic Bolt#^karte]]"},
+		{"id":"mind-blast","type":"text","x":380,"y":0,"width":340,"height":360,"color":"#356ca5","text":"![[Werkstatt/Talente/Mind Blast#^karte]]"},
+		{"id":"singularity","type":"text","x":760,"y":0,"width":340,"height":360,"color":"#356ca5","text":"![[Werkstatt/Talente/Singularity#^karte]]"},
+		{"id":"psionic-barrier","type":"text","x":0,"y":410,"width":340,"height":360,"color":"#356ca5","text":"![[Werkstatt/Talente/Psionic Barrier#^karte]]"},
+		{"id":"minor-telekinesis","type":"text","x":380,"y":410,"width":340,"height":360,"color":"#356ca5","text":"![[Werkstatt/Talente/Minor Telekinesis#^karte]]"},
+		{"id":"major-telekinesis","type":"text","x":760,"y":410,"width":340,"height":360,"color":"#356ca5","text":"![[Werkstatt/Talente/Major Telekinesis#^karte]]"},
+		{"id":"telekinetic-push-pull","type":"text","x":0,"y":820,"width":340,"height":360,"color":"#356ca5","text":"![[Werkstatt/Talente/Telekinetic Push-Pull#^karte]]"}
+	],
+	"edges":[]
+}

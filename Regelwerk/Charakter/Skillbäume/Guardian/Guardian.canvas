@@ -1,74 +1,12 @@
 {
-  "edges": [],
-  "nodes": [
-    {
-      "height": 500,
-      "x": 0,
-      "label": "Tier I",
-      "type": "group",
-      "y": 0,
-      "id": "468619a633664f4b961211704e7fb0e5",
-      "color": "1",
-      "width": 1500
-    },
-    {
-      "height": 500,
-      "x": 0,
-      "label": "Tier II",
-      "type": "group",
-      "y": 600,
-      "id": "b8e816e4e76d49b089dd4542a67d22e9",
-      "color": "2",
-      "width": 1500
-    },
-    {
-      "height": 500,
-      "x": 0,
-      "label": "Tier III",
-      "type": "group",
-      "y": 1200,
-      "id": "3737127cc87849ec9a0f6c23d72988eb",
-      "color": "3",
-      "width": 1500
-    },
-    {
-      "height": 500,
-      "x": 0,
-      "label": "Tier IV",
-      "type": "group",
-      "y": 1800,
-      "id": "4508c7621097466fae8b24fe3de83b4b",
-      "color": "4",
-      "width": 1500
-    },
-    {
-      "height": 500,
-      "x": 0,
-      "label": "Tier V",
-      "type": "group",
-      "y": 2400,
-      "id": "8bfc203978274af484dfbaaf11c40121",
-      "color": "5",
-      "width": 1500
-    },
-    {
-      "height": 500,
-      "x": 1800,
-      "label": "Nicht zugeordnet",
-      "type": "group",
-      "y": 0,
-      "id": "572d1711dea6485ca19784b0c0fcce70",
-      "color": "6",
-      "width": 900
-    },
-    {
-      "id": "c93218b0015440d5bbd11039cddaa239",
-      "file": "Regelwerk/Charakter/Fertigkeiten/Defend.md",
-      "x": 1950,
-      "y": 180,
-      "height": 240,
-      "type": "file",
-      "width": 600
-    }
-  ]
+	"edges":[],
+	"nodes":[
+		{"height":500,"x":0,"label":"Tier I","type":"group","y":0,"id":"468619a633664f4b961211704e7fb0e5","color":"1","width":1500},
+		{"height":500,"x":0,"label":"Tier II","type":"group","y":600,"id":"b8e816e4e76d49b089dd4542a67d22e9","color":"2","width":1500},
+		{"height":500,"x":0,"label":"Tier III","type":"group","y":1200,"id":"3737127cc87849ec9a0f6c23d72988eb","color":"3","width":1500},
+		{"height":500,"x":0,"label":"Tier IV","type":"group","y":1800,"id":"4508c7621097466fae8b24fe3de83b4b","color":"4","width":1500},
+		{"height":500,"x":0,"label":"Tier V","type":"group","y":2400,"id":"8bfc203978274af484dfbaaf11c40121","color":"5","width":1500},
+		{"height":500,"x":1800,"label":"Nicht zugeordnet","type":"group","y":0,"id":"572d1711dea6485ca19784b0c0fcce70","color":"6","width":900},
+		{"id":"c93218b0015440d5bbd11039cddaa239","file":"Regelwerk/Charakter/Fertigkeiten/Defend.md","x":1950,"y":180,"height":240,"type":"file","width":600}
+	]
 }

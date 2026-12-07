@@ -25,4 +25,4 @@ Erweitert die taktische Anwendung von Rauch, ohne die effektive Reichweite allei
 
 ## Quellen und offene Fragen
 
-[[Archiv/Quellen/ChatGPT/Skillbaum Assassin.json|Skillbaum Assassin]], „Smoke Shaping – Variable Flächenformen“ und „Bisherige Fertigkeitsideen“. Weitere Abstimmung unter [[Regelwerk/Charakter/Skillbäume/Stealth/Assassin/Open Questions|Open Questions]].
+Q-006 „Skillbaum Assassin“ (KI-Gespräch; Rohdaten im lokalen Entwicklungsarchiv), „Smoke Shaping – Variable Flächenformen“ und „Bisherige Fertigkeitsideen“. Weitere Abstimmung unter [[Regelwerk/Charakter/Skillbäume/Stealth/Assassin/Open Questions|Open Questions]].

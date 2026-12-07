@@ -16,7 +16,7 @@ Dieser Vault sammelt das Regelwerk, die Spielwelt und die quellengebundenen Ausw
 ## Arbeitsstand
 
 - Der DOCX-Regelentwurf liegt als vollständige Textextraktion vor; quellennahe Themen- und Regelnotizen sind begonnen.
-- Die Website-Dateien zum Spacer-Bogen und eine separate Prototyp-Auswertung liegen im Vault.
+- Die Auswertung des Spacer-Bogen-Prototyps liegt im Vault; technische Quelldateien und KI-Rohchats liegen außerhalb unter `tools/`.
 - Zwei Skill-Chats liegen vollständig unter `Archiv/Quellen/Discord` und sind separat ausgewertet.
 - Die XLSX-Datei „Projekt Madan Calculations“ ist noch nicht ausgelesen.
 - Erkannte Konflikte stehen unter [[Werkstatt/Widersprüche/Widersprüche]].

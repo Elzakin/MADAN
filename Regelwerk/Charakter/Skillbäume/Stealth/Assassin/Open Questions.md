@@ -15,4 +15,4 @@ status: in arbeit
 
 [[Regelwerk/Charakter/Skillbäume/Stealth/Assassin/Assassin|Assassin]] · [[Regelwerk/Charakter/Skillbäume/Stealth/Assassin/Design Decisions|Design Decisions]]
 
-Quelle [[Archiv/Quellen/ChatGPT/Skillbaum Assassin.json|Skillbaum Assassin]], „Offene Designfragen“, „Nächste Designentscheidung“ und die vorausgehenden Skillideen.
+Quelle Q-006 „Skillbaum Assassin“ (KI-Gespräch; Rohdaten im lokalen Entwicklungsarchiv), „Offene Designfragen“, „Nächste Designentscheidung“ und die vorausgehenden Skillideen.

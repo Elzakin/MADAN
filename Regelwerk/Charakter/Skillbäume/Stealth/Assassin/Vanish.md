@@ -25,4 +25,4 @@ Gibt dem Assassin eine aktive Möglichkeit zum erstmaligen oder erneuten Unterta
 
 ## Quellen und offene Fragen
 
-[[Archiv/Quellen/ChatGPT/Skillbaum Assassin.json|Skillbaum Assassin]], „Erste Skillideen“ und „Bisherige Fertigkeitsideen“. Weitere Abstimmung unter [[Regelwerk/Charakter/Skillbäume/Stealth/Assassin/Open Questions|Open Questions]].
+Q-006 „Skillbaum Assassin“ (KI-Gespräch; Rohdaten im lokalen Entwicklungsarchiv), „Erste Skillideen“ und „Bisherige Fertigkeitsideen“. Weitere Abstimmung unter [[Regelwerk/Charakter/Skillbäume/Stealth/Assassin/Open Questions|Open Questions]].

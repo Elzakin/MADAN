@@ -25,4 +25,4 @@ Eröffnet eine bedingte Möglichkeit, Hidden bei einem schallgedämpften Angriff
 
 ## Quellen und offene Fragen
 
-[[Archiv/Quellen/ChatGPT/Skillbaum Assassin.json|Skillbaum Assassin]], „Erste Skillideen, Balancing und Synergien“ und „Bisherige Fertigkeitsideen“. Weitere Abstimmung unter [[Regelwerk/Charakter/Skillbäume/Stealth/Assassin/Open Questions|Open Questions]].
+Q-006 „Skillbaum Assassin“ (KI-Gespräch; Rohdaten im lokalen Entwicklungsarchiv), „Erste Skillideen, Balancing und Synergien“ und „Bisherige Fertigkeitsideen“. Weitere Abstimmung unter [[Regelwerk/Charakter/Skillbäume/Stealth/Assassin/Open Questions|Open Questions]].

@@ -1,4 +1,4 @@
 # Website
 
 - [[Website-Quellenauswertung]]
-- `project-madan/` – unveränderte Quelldateien des Website-Prototyps
+- Unveränderte Quelldateien des Website-Prototyps: lokales Entwicklungsarchiv `tools/prototypen/website/project-madan/`.

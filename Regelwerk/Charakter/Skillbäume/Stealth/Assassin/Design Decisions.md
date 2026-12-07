@@ -21,4 +21,4 @@ status: in arbeit
 
 [[Regelwerk/Charakter/Skillbäume/Stealth/Assassin/Assassin|Assassin]] · [[Regelwerk/Charakter/Skillbäume/Stealth/Assassin/Open Questions|Open Questions]]
 
-Quelle [[Archiv/Quellen/ChatGPT/Skillbaum Assassin.json|Skillbaum Assassin]], „Grundmechanik – Hidden“, „Equipment Mastery – Skillideen“ und „Bisherige Designentscheidungen“.
+Quelle Q-006 „Skillbaum Assassin“ (KI-Gespräch; Rohdaten im lokalen Entwicklungsarchiv), „Grundmechanik – Hidden“, „Equipment Mastery – Skillideen“ und „Bisherige Designentscheidungen“.
